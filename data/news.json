@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:21:05.612808+00:00",
+  "updated": "2026-11-28T23:36:30.787315+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,7 +40,7 @@
   ],
   "trending": [
     {
-      "count": 6,
+      "count": 4,
       "title": "datasette-charts 0.4a0",
       "date": "2026-11-27T23:57:17+00:00",
       "sources": [
@@ -66,16 +66,26 @@
           "source": "Simon Willison",
           "title": "datasette-charts 0.2a0",
           "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "datasette-charts-pie 0.1a0",
+      "date": "2026-11-28T06:28:23+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "datasette-charts-pie 0.1a0",
+          "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
         },
         {
           "source": "Simon Willison",
           "title": "datasette-charts 0.1a0",
           "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "datasette-arrows 0.1a0",
-          "link": "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
         }
       ]
     },
@@ -259,7 +269,7 @@
     {
       "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
       "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 31 # Comments: 4",
+      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 32 # Comments: 7",
       "date": "2026-11-28T20:10:36+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -495,6 +505,14 @@
       "date": "2026-11-28T07:00:34+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Su",
+      "date": "2026-11-28T06:28:23+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
@@ -2255,14 +2273,6 @@
       "date": "2026-11-18T18:10:33+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "datasette-arrows 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those tw",
-      "date": "2026-11-18T17:09:59+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models",
