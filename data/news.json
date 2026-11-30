@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:20:34.115102+00:00",
+  "updated": "2026-11-30T17:35:55.095767+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -227,9 +227,73 @@
   ],
   "items": [
     {
+      "title": "AI and the Decentering of Disciplinary Creativity",
+      "link": "https://www.cambridge.org/core/journals/philosophy-of-science/article/ai-and-the-decentering-of-disciplinary-creativity/39ACD6B4D1C69D6083FB77E752FB9260",
+      "summary": "Article URL: https://www.cambridge.org/core/journals/philosophy-of-science/article/ai-and-the-decentering-of-disciplinary-creativity/39ACD6B4D1C69D6083FB77E752FB9260 Comments URL: https://news.ycombinator.com/item?id=50702987 Points: 1 # Comments: 0",
+      "date": "2026-11-30T17:34:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Raspberry Pi OS goes to daily images, drops bundled browsers over AI-found bugs",
+      "link": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/",
+      "summary": "Article URL: https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/ Comments URL: https://news.ycombinator.com/item?id=50702944 Points: 1 # Comments: 0",
+      "date": "2026-11-30T17:31:48+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Barthes could not have seen AI authorship coming. With no author, who's dead?",
+      "link": "https://dontlognow.substack.com/p/if-there-is-no-author-whos-dead",
+      "summary": "Article URL: https://dontlognow.substack.com/p/if-there-is-no-author-whos-dead Comments URL: https://news.ycombinator.com/item?id=50702894 Points: 1 # Comments: 0",
+      "date": "2026-11-30T17:28:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Spotting AI replies: humans 56%, Opus 92%",
+      "link": "https://github.com/trina-app/community-humanizer",
+      "summary": "Saw the recent \"Tell HN: Don't use AI to write your comments or they'll get automatically killed\" ( https://news.ycombinator.com/item?id=50685061 ). People can't tell, but a model can. I made a quiz and over about 3 days, 805 people answered 5,779 times and got 56% right, nearly ",
+      "date": "2026-11-30T17:24:07+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "link": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "summary": "Article URL: https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns Comments URL: https://news.ycombinator.com/item?id=50702803 Points: 14 # Comments: 4",
+      "date": "2026-11-30T17:23:22+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "date": "2026-11-30T17:22:08+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+      "source": "Ars Technica AI"
+    },
+    {
+      "title": "Show HN: Secure email infra for AI agents",
+      "link": "https://blueping.dev/",
+      "summary": "Hey HN, I'm Vince, I'm building Blueping with some friends. The idea is simple: we want AI agents to be able to get email addresses / an email infrastructure without any human in the loop (if wanted) and at a (very!) affordable price. -> Agents can get an inbox all by themselves ",
+      "date": "2026-11-30T17:20:56+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "date": "2026-11-30T17:20:40+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip",
       "link": "https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/",
-      "summary": "Article URL: https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/ Comments URL: https://news.ycombinator.com/item?id=50702729 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/ Comments URL: https://news.ycombinator.com/item?id=50702729 Points: 2 # Comments: 0",
       "date": "2026-11-30T17:18:56+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -245,15 +309,23 @@
     {
       "title": "Build a Basic AI Agent from Scratch: Skills",
       "link": "https://www.ruxu.dev/articles/ai/build-an-ai-agent-skills/",
-      "summary": "Article URL: https://www.ruxu.dev/articles/ai/build-an-ai-agent-skills/ Comments URL: https://news.ycombinator.com/item?id=50702701 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.ruxu.dev/articles/ai/build-an-ai-agent-skills/ Comments URL: https://news.ycombinator.com/item?id=50702701 Points: 1 # Comments: 1",
       "date": "2026-11-30T17:16:32+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
     {
+      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+      "date": "2026-11-30T17:16:12+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
       "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/ Comments URL: https://news.ycombinator.com/item?id=50702672 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/ Comments URL: https://news.ycombinator.com/item?id=50702672 Points: 2 # Comments: 0",
       "date": "2026-11-30T17:14:42+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -291,14 +363,6 @@
       "source": "Microsoft Research"
     },
     {
-      "title": "DWP cyber attack likely carried out using AI, says Burnham",
-      "link": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-      "summary": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
-      "date": "2026-11-30T17:00:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg",
-      "source": "BBC Technology"
-    },
-    {
       "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
@@ -309,7 +373,7 @@
     {
       "title": "If you're not in AI search, you don't exist",
       "link": "https://medium.com/@dmitry_titov/if-youre-not-in-ai-search-you-don-t-exist-32f941e82a55",
-      "summary": "Article URL: https://medium.com/@dmitry_titov/if-youre-not-in-ai-search-you-don-t-exist-32f941e82a55 Comments URL: https://news.ycombinator.com/item?id=50702376 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://medium.com/@dmitry_titov/if-youre-not-in-ai-search-you-don-t-exist-32f941e82a55 Comments URL: https://news.ycombinator.com/item?id=50702376 Points: 3 # Comments: 1",
       "date": "2026-11-30T16:57:24+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -421,7 +485,7 @@
     {
       "title": "Cryptographers are preparing to reveal potential AI threat to security",
       "link": "https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/",
-      "summary": "Article URL: https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/ Comments URL: https://news.ycombinator.com/item?id=50701744 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.newscientist.com/article/2601339-cryptographers-are-preparing-to-reveal-potential-ai-threat-to-security/ Comments URL: https://news.ycombinator.com/item?id=50701744 Points: 2 # Comments: 0",
       "date": "2026-11-30T16:15:54+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -459,14 +523,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Why building math muscles remains important in the AI era",
-      "link": "https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117",
-      "summary": "Article URL: https://news.mit.edu/2026/qa-why-building-math-muscles-remains-important-ai-era-1117 Comments URL: https://news.ycombinator.com/item?id=50701564 Points: 2 # Comments: 0",
-      "date": "2026-11-30T16:02:57+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
       "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
       "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
@@ -483,30 +539,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "I built a Chrome extension that masks secrets in AI prompts",
-      "link": "https://chromewebstore.google.com/detail/niyamr-shield-personal/kfpjeblppgcjdgcemgpiaiplkkomlbkp",
-      "summary": "Article URL: https://chromewebstore.google.com/detail/niyamr-shield-personal/kfpjeblppgcjdgcemgpiaiplkkomlbkp Comments URL: https://news.ycombinator.com/item?id=50701465 Points: 1 # Comments: 0",
-      "date": "2026-11-30T15:54:47+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Inside Google's Plan to Turn Search into a Personal AI Agent",
-      "link": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "summary": "Article URL: https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11 Comments URL: https://news.ycombinator.com/item?id=50701422 Points: 4 # Comments: 2",
-      "date": "2026-11-30T15:51:34+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "UK PM cites warning AI capabilities could outpace human control",
-      "link": "https://www.reuters.com/technology/uk-pm-cites-warning-ai-capabilities-could-outpace-human-control-2026-11-30/",
-      "summary": "Article URL: https://www.reuters.com/technology/uk-pm-cites-warning-ai-capabilities-could-outpace-human-control-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50701409 Points: 1 # Comments: 0",
-      "date": "2026-11-30T15:50:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
       "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
       "summary": "PM’s disclosure to liaison committee comes as benefits claimants are warned to remain vigilant to risk of fraud UK politics live – latest updates A hack that has crippled parts of the Department for Work and Pensions’ IT systems was enabled by AI, the prime minister has revealed,",
@@ -521,22 +553,6 @@
       "date": "2026-11-30T15:45:19+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-      "link": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
-      "summary": "Article URL: https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50701299 Points: 5 # Comments: 1",
-      "date": "2026-11-30T15:44:04+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Science publishing with AI: The banana principle",
-      "link": "https://blog.astrost.at/u/science-publishing-with-ai-the-banana-principle/",
-      "summary": "Article URL: https://blog.astrost.at/u/science-publishing-with-ai-the-banana-principle/ Comments URL: https://news.ycombinator.com/item?id=50701286 Points: 1 # Comments: 0",
-      "date": "2026-11-30T15:43:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "AI barely dents mobile traffic as Ericsson warns of heavier demands ahead",
@@ -769,14 +785,6 @@
       "date": "2026-11-30T09:30:00+00:00",
       "image": "https://image.theregister.com/?imageId=5312489&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-      "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-      "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
-      "date": "2026-11-30T08:01:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Blanchett, Winslet and McKellen call for action against ‘malicious’ AI deepfakes",
@@ -2553,14 +2561,6 @@
       "date": "2026-11-17T16:52:17+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Google makes it easier to use Gemini without training AI on your data",
-      "link": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
-      "summary": "AI training and chat history will now have separate toggles in the Gemini activity settings.",
-      "date": "2026-11-17T16:50:10+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-5-1152x648.jpg",
-      "source": "Ars Technica AI"
     },
     {
       "title": "Research Reports",
