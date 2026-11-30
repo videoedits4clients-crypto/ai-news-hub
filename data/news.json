@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:50:56.315148+00:00",
+  "updated": "2026-11-30T10:06:27.531668+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -71,27 +71,6 @@
           "source": "Simon Willison",
           "title": "datasette-charts 0.2a0",
           "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
-      "date": "2026-11-30T09:38:19+00:00",
-      "sources": [
-        "BBC Technology",
-        "TechCrunch AI"
-      ],
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
-          "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "TechCrunch AI",
-          "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-          "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/"
         }
       ]
     },
@@ -200,12 +179,36 @@
   ],
   "items": [
     {
-      "title": "Did Jensen Huang threaten national security? Questions Nvidia's boss must answer",
+      "title": "Left to Solve: 46,758 open math problems, attacked by AI agents",
+      "link": "https://lefttosolve.com/",
+      "summary": "Article URL: https://lefttosolve.com/ Comments URL: https://news.ycombinator.com/item?id=50697853 Points: 1 # Comments: 0",
+      "date": "2026-11-30T09:58:07+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Ask HN: How do you approach testing AI-powered features in applications?",
+      "link": "https://news.ycombinator.com/item?id=50697831",
+      "summary": "Two of our e-commerce clients are adding AI search. One sells supplements, the other sells lingerie and sex toys. Both are established brands. What I need to check: - it understands what the shopper means, not just keywords - it only recommends the client's own products - it foll",
+      "date": "2026-11-30T09:54:21+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
       "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
       "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "date": "2026-11-30T09:38:19+00:00",
+      "date": "2026-11-30T09:52:04+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bac/live/df97e5f0-ea60-11f1-ad88-915444d789fa.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "date": "2026-11-30T09:51:29+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Ryzen AI Max+ Pro 495 192GB: Qwen Q6,249K Context Benchmark,ROCm and Mem Results",
@@ -478,30 +481,6 @@
       "date": "2026-11-29T23:43:42+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-      "date": "2026-11-29T23:03:44+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "Show HN: TripPacket – Offline trip binder, QR wallet and GPS tours (with AI)`",
-      "link": "https://jamesrome.com/trippacket-offline-ai-planner",
-      "summary": "Article URL: https://jamesrome.com/trippacket-offline-ai-planner Comments URL: https://news.ycombinator.com/item?id=50693247 Points: 1 # Comments: 0",
-      "date": "2026-11-29T22:54:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Microsoft warns of AI 'attack factories' as flaws surge 9x",
-      "link": "https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg",
-      "summary": "Article URL: https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg Comments URL: https://news.ycombinator.com/item?id=50693085 Points: 5 # Comments: 0",
-      "date": "2026-11-29T22:36:41+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "sqlite-utils 4.2.2",
