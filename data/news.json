@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T15:06:51.640430+00:00",
+  "updated": "2026-11-30T15:21:11.813235+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -200,12 +200,44 @@
   ],
   "items": [
     {
-      "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed ",
+      "date": "2026-11-30T15:10:04+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "summary": "",
-      "date": "2026-11-30T15:00:45+00:00",
+      "date": "2026-11-30T15:10:01+00:00",
       "image": "",
       "source": "Hugging Face"
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "date": "2026-11-30T15:09:23+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, ",
+      "date": "2026-11-30T15:06:45+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "date": "2026-11-30T15:05:53+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
     },
     {
       "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
@@ -374,14 +406,6 @@
       "date": "2026-11-30T10:00:00+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-      "date": "2026-11-30T09:51:29+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Why put datacenters in space when you could microwave a hole in the ground?",
@@ -1272,14 +1296,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the",
-      "date": "2026-11-25T14:12:33+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
       "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
       "summary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
@@ -1294,14 +1310,6 @@
       "date": "2026-11-25T13:30:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "summary": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "date": "2026-11-25T13:00:00+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "AI may soon change what it means to be a theoretical physicist",
@@ -1494,14 +1502,6 @@
       "date": "2026-11-24T16:00:00+00:00",
       "image": "https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/master/pass/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg",
       "source": "Wired AI"
-    },
-    {
-      "title": "Has vibe coding made open source the new normal for synths?",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "summary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding commu",
-      "date": "2026-11-24T15:35:01+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "I Built a Bayesian Neural Network From One Neuron and Football Shots",
