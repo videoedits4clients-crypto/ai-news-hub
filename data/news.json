@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:06:57.939276+00:00",
+  "updated": "2026-11-30T22:20:46.925509+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -199,6 +199,22 @@
     }
   ],
   "items": [
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "date": "2026-11-30T22:07:30+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
+      "source": "Ars Technica AI"
+    },
+    {
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+      "date": "2026-11-30T22:02:52+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
     {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
@@ -1336,14 +1352,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "S&P warns Nvidia credit rating could be cut over 'rising' management and governance risk",
-      "link": "https://www.cnbc.com/2026/11/26/nvidia-market-governance-risk.html",
-      "summary": "S&P Global Ratings said Nvidia's credit rating could be cut by one notch as it flagged \"rising\" management and governance risk at the chipmaker.",
-      "date": "2026-11-26T03:19:44+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "link": "https://huggingface.co/blog/training-swarms",
       "summary": "",
@@ -2318,14 +2326,6 @@
       "date": "2026-11-18T06:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-      "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-      "summary": "Word, Excel, and PowerPoint now live inside Copilot; always-on agents are next.",
-      "date": "2026-11-18T00:27:29+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/MS_Ignite_Perception.png",
-      "source": "Ars Technica AI"
     },
     {
       "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
