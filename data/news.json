@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T21:53:41.821419+00:00",
+  "updated": "2026-12-01T22:06:40.659950+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -97,26 +97,6 @@
     },
     {
       "count": 2,
-      "title": "datasette-charts-pie 0.1a0",
-      "date": "2026-11-28T06:28:23+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "datasette-charts-pie 0.1a0",
-          "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "datasette-charts 0.1a0",
-          "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Introducing Gemini 4 Neon",
       "date": "2026-11-18T21:35:43+00:00",
       "sources": [
@@ -157,6 +137,14 @@
     }
   ],
   "items": [
+    {
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted ",
+      "date": "2026-12-01T21:53:09+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
     {
       "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
       "link": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
@@ -247,7 +235,7 @@
     },
     {
       "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
       "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
       "date": "2026-12-01T20:30:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
@@ -1060,14 +1048,6 @@
       "date": "2026-11-30T20:42:21+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed ",
-      "date": "2026-11-30T20:34:30+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "The College Board says SAT test taker data was breached with help from AI",
@@ -2188,14 +2168,6 @@
       "date": "2026-11-23T08:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "datasette-charts 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It lo",
-      "date": "2026-11-23T00:37:20+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "How to build and maintain an agentic evaluation",
