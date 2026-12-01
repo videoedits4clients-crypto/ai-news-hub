@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:21:26.909762+00:00",
+  "updated": "2026-12-01T08:36:25.420515+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -200,12 +200,28 @@
   ],
   "items": [
     {
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "date": "2026-12-01T08:30:00+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
       "date": "2026-12-01T08:00:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+      "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With a",
+      "date": "2026-12-01T07:23:55+00:00",
+      "image": "",
+      "source": "MarkTechPost"
     },
     {
       "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
@@ -1344,14 +1360,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "date": "2026-11-26T16:00:00+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "ChatGPT Boosted Consultants' Scores, Not Their Knowledge",
       "link": "https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/",
       "summary": "Consultants gained 49 points on coding with AI, while apprentices also gained comprehension — which is why assisted work and expertise need separate names. The post ChatGPT Boosted Consultants' Scores, Not Their Knowledge appeared first on Towards Data Science .",
@@ -1790,14 +1798,6 @@
       "date": "2026-11-24T00:05:29+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Anthropic Launches Claude Ship for GitHub Pull Request Review and Fixes",
-      "link": "https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/",
-      "summary": "Anthropic's Claude Ship bundles Code Review, PR Steward and Claude Approvals to review, fix and approve GitHub pull requests. Code Review is GA; the other 2 agents are in public beta for Team and Enterprise. The post Anthropic Launches Claude Ship for GitHub Pull Request Review a",
-      "date": "2026-11-24T00:02:39+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "How Intentful uses dots to make more time for growth",
