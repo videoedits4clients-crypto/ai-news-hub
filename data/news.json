@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:20:25.894176+00:00",
+  "updated": "2026-12-01T12:36:30.785673+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -76,6 +76,27 @@
     },
     {
       "count": 2,
+      "title": "Canada suspects cyber-attack on public services was AI-enabled",
+      "date": "2026-12-01T12:18:15+00:00",
+      "sources": [
+        "BBC Technology",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Canada suspects cyber-attack on public services was AI-enabled",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
       "date": "2026-11-30T16:01:13+00:00",
       "sources": [
@@ -113,6 +134,27 @@
           "source": "TechCrunch AI",
           "title": "Apple strikes deals with news publishers to make Siri AI more useful",
           "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "date": "2026-11-30T13:47:50+00:00",
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "TechCrunch AI",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+          "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
         }
       ]
     },
@@ -179,20 +221,12 @@
   ],
   "items": [
     {
-      "title": "Taming AI Agents with SeL4",
-      "link": "https://arxiv.org/abs/2611.38113",
-      "summary": "Article URL: https://arxiv.org/abs/2611.38113 Comments URL: https://news.ycombinator.com/item?id=50713902 Points: 1 # Comments: 0",
-      "date": "2026-12-01T12:06:10+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
-      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
-      "summary": "Article URL: https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261 Comments URL: https://news.ycombinator.com/item?id=50713895 Points: 1 # Comments: 0",
-      "date": "2026-12-01T12:05:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
+      "title": "Canada suspects cyber-attack on public services was AI-enabled",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "date": "2026-12-01T12:18:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+      "source": "BBC Technology"
     },
     {
       "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -211,84 +245,12 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Watermarking AI-generated text is getting easier",
-      "link": "https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier",
-      "summary": "Article URL: https://www.economist.com/science-and-technology/2026/11/30/watermarking-ai-generated-text-is-getting-easier Comments URL: https://news.ycombinator.com/item?id=50713824 Points: 1 # Comments: 0",
-      "date": "2026-12-01T11:57:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Valve cancels indie game showcase amid a deluge of AI slop",
       "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
       "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in ",
       "date": "2026-12-01T11:48:41+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Don't blame the AI for the accident. Blame its tools",
-      "link": "https://prspktvs.github.io/helios9-demo/",
-      "summary": "Article URL: https://prspktvs.github.io/helios9-demo/ Comments URL: https://news.ycombinator.com/item?id=50713732 Points: 2 # Comments: 1",
-      "date": "2026-12-01T11:47:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Product Development Costs in the US: From MVP to Production",
-      "link": "https://geekyants.com/blog/ai-product-development-cost-in-the-usa-mvp-production-build-team-cloud-and-maintenance",
-      "summary": "Article URL: https://geekyants.com/blog/ai-product-development-cost-in-the-usa-mvp-production-build-team-cloud-and-maintenance Comments URL: https://news.ycombinator.com/item?id=50713672 Points: 1 # Comments: 0",
-      "date": "2026-12-01T11:41:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The Internet is officially dead, killed by AI",
-      "link": "https://twitter.com/petershor1/status/2127195683803586799",
-      "summary": "Article URL: https://twitter.com/petershor1/status/2127195683803586799 Comments URL: https://news.ycombinator.com/item?id=50713671 Points: 1 # Comments: 0",
-      "date": "2026-12-01T11:41:52+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Litmus NVR – Local AI NVR that follows people across your cameras",
-      "link": "https://litmusnvr.com/",
-      "summary": "Article URL: https://litmusnvr.com/ Comments URL: https://news.ycombinator.com/item?id=50713619 Points: 2 # Comments: 0",
-      "date": "2026-12-01T11:34:54+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "How the Market Is Mispricing the AI Boom",
-      "link": "https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing",
-      "summary": "Article URL: https://www.groundbrkr.com/p/mark-to-swap-how-the-market-is-mispricing Comments URL: https://news.ycombinator.com/item?id=50713617 Points: 2 # Comments: 0",
-      "date": "2026-12-01T11:34:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The AI Quant Trading Leaderboard",
-      "link": "https://quantailab.substack.com/p/the-ai-quant-trading-leaderboard",
-      "summary": "Article URL: https://quantailab.substack.com/p/the-ai-quant-trading-leaderboard Comments URL: https://news.ycombinator.com/item?id=50713561 Points: 2 # Comments: 0",
-      "date": "2026-12-01T11:28:14+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
-      "link": "https://news.ycombinator.com/item?id=50713441",
-      "summary": "Hi HN, I'm Adriana, from the BitSong AI team https://bitsong.ai. We've been building BitSong since 2017, a whole ecosystem of music products for artists. This year we have worked hard on adding the missing piece that closes the circle, the music creation workflow. Starting with N",
-      "date": "2026-12-01T11:13:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Video Editor, Open Source – Arrumo",
-      "link": "https://github.com/aidevs-pt/arrumo-video-editor",
-      "summary": "Article URL: https://github.com/aidevs-pt/arrumo-video-editor Comments URL: https://news.ycombinator.com/item?id=50713388 Points: 2 # Comments: 1",
-      "date": "2026-12-01T11:07:19+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "California’s consumer czar Rohit Chopra is coming for the chatbots",
@@ -323,22 +285,6 @@
       "source": "The Register"
     },
     {
-      "title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
-      "link": "https://noxterminal.app/",
-      "summary": "Article URL: https://noxterminal.app/ Comments URL: https://news.ycombinator.com/item?id=50713310 Points: 1 # Comments: 0",
-      "date": "2026-12-01T10:56:10+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "IBM releases free AI models that turn PDFs into clean, structured data",
-      "link": "https://thenextweb.com/news/ibm-granite-docling-v2-open-document-conversion-models",
-      "summary": "Article URL: https://thenextweb.com/news/ibm-granite-docling-v2-open-document-conversion-models Comments URL: https://news.ycombinator.com/item?id=50713266 Points: 1 # Comments: 0",
-      "date": "2026-12-01T10:50:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculation among AI and security researchers about a “bombshell” brea",
@@ -355,28 +301,12 @@
       "source": "BBC Technology"
     },
     {
-      "title": "You have to be disagreeable to use AI well",
-      "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50713044 Points: 2 # Comments: 1",
-      "date": "2026-12-01T10:17:34+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AWS Launches AI-Native Docs, Sheets & Slides to Challenge Microsoft and Google",
-      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-      "summary": "Article URL: https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/ Comments URL: https://news.ycombinator.com/item?id=50713005 Points: 1 # Comments: 0",
-      "date": "2026-12-01T10:12:16+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Google DeepMind Staffers Quit over Military AI as Drone CEO Warns of Risk",
-      "link": "https://www.military.com/google-deepmind-staffers-quit-over-military-ai-as-drone-ceo-warns-of-risk",
-      "summary": "Article URL: https://www.military.com/google-deepmind-staffers-quit-over-military-ai-as-drone-ceo-warns-of-risk Comments URL: https://news.ycombinator.com/item?id=50712984 Points: 7 # Comments: 0",
-      "date": "2026-12-01T10:10:01+00:00",
-      "image": "",
-      "source": "Hacker News AI"
+      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
+      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
+      "date": "2026-12-01T10:15:00+00:00",
+      "image": "https://image.theregister.com/?imageId=252710&width=800",
+      "source": "The Register"
     },
     {
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -475,14 +405,6 @@
       "source": "Last Week in AI"
     },
     {
-      "title": "Get in losers, we're building AI",
-      "link": "https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html",
-      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html Comments URL: https://news.ycombinator.com/item?id=50712711 Points: 16 # Comments: 10",
-      "date": "2026-12-01T09:32:16+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
       "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
       "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
@@ -497,14 +419,6 @@
       "date": "2026-12-01T09:30:00+00:00",
       "image": "https://image.theregister.com/?imageId=5313362&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "After the trace: what 1,085 Reddit comments reveal about debugging AI agents",
-      "link": "https://traceroot.ai/blog/2026-10-06-after-the-trace-reddit-agent-debugging",
-      "summary": "Article URL: https://traceroot.ai/blog/2026-10-06-after-the-trace-reddit-agent-debugging Comments URL: https://news.ycombinator.com/item?id=50712516 Points: 1 # Comments: 0",
-      "date": "2026-12-01T09:05:24+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
@@ -531,22 +445,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "AI infrastructure security: Taking over a vector database without credentials",
-      "link": "https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/",
-      "summary": "Article URL: https://remedio.io/research/vulnerability-disclosures/remote-code-execution-in-milvus/ Comments URL: https://news.ycombinator.com/item?id=50712181 Points: 2 # Comments: 0",
-      "date": "2026-12-01T08:22:45+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
-      "link": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
-      "summary": "Article URL: https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure Comments URL: https://news.ycombinator.com/item?id=50712127 Points: 2 # Comments: 0",
-      "date": "2026-12-01T08:16:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
       "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
@@ -555,28 +453,12 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-      "link": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/",
-      "summary": "Article URL: https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/ Comments URL: https://news.ycombinator.com/item?id=50711908 Points: 1 # Comments: 0",
-      "date": "2026-12-01T07:42:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
       "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
       "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With a",
       "date": "2026-12-01T07:23:55+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Ask HN: How do you keep up with AI?",
-      "link": "https://news.ycombinator.com/item?id=50711426",
-      "summary": "Hi, I'm overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys have some good sources for dealing with this topic? Comments URL: https://news.ycombinator.com/item?id=50711426 Points: 2 # Comments: 0",
-      "date": "2026-12-01T06:27:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Meet Claude-BugHunter: An Open-Source Bug Bounty Skill Bundle for Claude Code",
@@ -603,36 +485,12 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building",
-      "link": "https://twitter.com/jdlichtman/status/2127576567090188736",
-      "summary": "Article URL: https://twitter.com/jdlichtman/status/2127576567090188736 Comments URL: https://news.ycombinator.com/item?id=50711061 Points: 3 # Comments: 0",
-      "date": "2026-12-01T05:13:04+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
       "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
       "date": "2026-12-01T05:07:54+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI",
-      "link": "https://localinbox.app",
-      "summary": "Article URL: https://localinbox.app Comments URL: https://news.ycombinator.com/item?id=50710996 Points: 1 # Comments: 0",
-      "date": "2026-12-01T05:03:56+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "US judge balks at lawyer using AI to answer questions in court",
-      "link": "https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30",
-      "summary": "Article URL: https://www.reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30 Comments URL: https://news.ycombinator.com/item?id=50710872 Points: 8 # Comments: 4",
-      "date": "2026-12-01T04:43:41+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
@@ -1129,6 +987,14 @@
       "date": "2026-11-30T13:56:10+00:00",
       "image": "",
       "source": "Hugging Face"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "date": "2026-11-30T13:47:50+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
     },
     {
       "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
@@ -1840,14 +1706,6 @@
       "summary": "The AI-generated Motson will appear in the game on 26 November, with the consent of his son and wife.",
       "date": "2026-11-25T10:11:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5aca/live/065259e0-e4e5-11f1-b039-c1944465024e.jpg",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrgqj2zx5yo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's technology and AI editor on how Nvidia's boss made himself impossible to fire.",
-      "date": "2026-11-25T10:03:12+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bde3/live/fa4083e0-e8b6-11f1-9e64-bddd508b9881.jpg",
       "source": "BBC Technology"
     },
     {
@@ -3377,6 +3235,190 @@
       "date": "2026-10-16T18:11:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AutonomousWetLabs_Cover.gif",
       "source": "Google Research"
+    },
+    {
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "link": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "date": "2026-10-15T16:08:03+00:00",
+      "image": "https://lh3.googleusercontent.com/Xgnc_DxAUS2Fs9H2rokxsYwPnnM_KOkPyPtKm7V2C_sjZ7YS4N1-D6lD8wjYIRQoKaiSwHUXB7qmw77m6FCfHLZenWdNymO7B_JLChlB6ied6emR=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+      "link": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+      "summary": "Earth AI",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EarthAITechReport1_Overview.gif",
+      "source": "Google Research"
+    },
+    {
+      "title": "Analyzing technical documents with Deep Review",
+      "link": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+      "summary": "General Science",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+      "link": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+      "summary": "General Science",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "date": "2026-10-14T02:00:14+00:00",
+      "image": "https://lh3.googleusercontent.com/5PC4h7MzjC0ojOxiK-nPcRz0b6kUybKnCBjLL3nsb9T9qt7-2ciORJPnrObeFaYbAMqPxIhH4Wq9HD-U73lCivpFBcK8gABvhXXDo2lzUUSk9olsZQ=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "AI can act exactly like a human, but we still don't think it's conscious",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261012185017.htm",
+      "summary": "A new study reveals that people draw a surprisingly sharp line between human consciousness and artificial intelligence, even when both behave identically. Researchers found that participants considered even the most responsive AI less conscious than the least responsive human. Ye",
+      "date": "2026-10-14T01:41:55+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Developing Gemini 4 Argon responsibly and safely",
+      "link": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+      "summary": "",
+      "date": "2026-10-13T19:43:07+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Gemini 4 Argon for Robotics",
+      "link": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+      "summary": "",
+      "date": "2026-10-13T16:01:58+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Gemini 4 Argon: Built to solve your hardest problems",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+      "summary": "",
+      "date": "2026-10-13T16:01:52+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Scientists recreate a bizarre quantum effect that stops a particle cold",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261011211554.htm",
+      "summary": "Oxford physicists have recreated a bizarre quantum effect in which a particle responds to a magnetic field without ever traveling through it. Using a hybrid quantum computer, they demonstrated how introducing a simulated magnetic flux could completely halt a particle's movement t",
+      "date": "2026-10-13T09:47:22+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Physicists discover “astonishing” property of light that defies expectations",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261011211615.htm",
+      "summary": "Scientists have uncovered a surprising hidden ability of light that allows it to develop spinning, twisting behavior as it travels through empty space, without special lenses, mirrors, or materials. Researchers discovered that light’s internal geometry can naturally produce left-",
+      "date": "2026-10-13T04:19:32+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+      "link": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highligh",
+      "date": "2026-10-12T12:30:39+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "I expect rapid progress but not towards general superintelligence",
+      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
+      "date": "2026-10-09T21:33:47+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
+      "link": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
+      "summary": "OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!",
+      "date": "2026-10-09T05:06:58+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!R3QU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba131027-ff6e-428d-8c3c-29d44aa8ddcd_1128x780.png",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Does better work always mean better workers?",
+      "link": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+      "summary": "",
+      "date": "2026-10-07T20:19:57+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/BetterWork2-AverageRedliningScore.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+      "link": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
+      "summary": "",
+      "date": "2026-10-06T19:57:04+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+      "link": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+      "summary": "Earth AI",
+      "date": "2026-10-06T15:05:11+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PDFMPublicHealth1-hero.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "The Cyber Risk Discourse is Broken",
+      "link": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
+      "summary": "Open-weights, ideology, and acknowledging trade-offs.",
+      "date": "2026-10-06T14:22:41+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/12ea1add-1879-4004-a05c-017c3091dd6a_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+      "link": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+      "summary": "Generative AI",
+      "date": "2026-10-05T21:08:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PrivacySecurity_ContextualAngle2-ModelOverview.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
+      "link": "https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now When should you use swarms? When you are in a hurry:…How does swarm scaling work?…Toby Ord has a n",
+      "date": "2026-10-05T12:32:30+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "LWiAI Podcast #258 - Opus 5.5, Sol and Luna, Muse, DeepSeek-V4.1-Flash, Xi",
+      "link": "https://lastweekin.ai/p/lwiai-podcast-258-opus-55-sol-and",
+      "summary": "(Belated post :/ ) Anthropic releases Opus 5.5 with lower prices and Fable-level performance, OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes",
+      "date": "2026-10-03T07:32:03+00:00",
+      "image": "",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Toward provably private learning from federated data",
+      "link": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+      "summary": "Mobile Systems",
+      "date": "2026-10-02T14:57:41+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ProvablyPrivateLearning2-Data_Curves.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "This new qubit could be 100 times less error-prone in superfluid quantum computer breakthrough",
+      "link": "https://www.sciencedaily.com/releases/2026/09/260930020309.htm",
+      "summary": "A proposed qubit made with superfluid helium could cut quantum computing error rates by around 100 times by shielding quantum information from common forms of electromagnetic noise. If experiments confirm the predictions, the technology could eventually work alongside today’s sup",
+      "date": "2026-10-01T13:17:13+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
     }
   ]
 }
