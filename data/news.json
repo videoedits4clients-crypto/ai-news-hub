@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:20:27.159190+00:00",
+  "updated": "2026-12-01T03:27:53.578138+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -71,6 +71,27 @@
           "source": "Simon Willison",
           "title": "datasette-charts 0.2a0",
           "link": "https://simonwillison.net/2026/Nov/24/datasette-charts/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "date": "2026-12-01T03:19:08+00:00",
+      "sources": [
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
+          "link": "https://www.reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/"
         }
       ]
     },
@@ -221,12 +242,28 @@
   ],
   "items": [
     {
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "summary": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned th",
+      "date": "2026-12-01T03:19:08+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "Will big AI regret its big Maga bet? – podcast",
       "link": "https://www.theguardian.com/news/audio/2026/dec/01/will-big-ai-regret-its-big-maga-bet-podcast",
       "summary": "Guardian US tech editor Blake Montgomery on the upcoming grillings of Nvidia’s Jensen Huang by US lawmakers, amid the wider political backlash against AI The newly returned Nvidia chief executive, Jensen Huang, heads to Washington DC this week to face a series of grillings by US ",
       "date": "2026-12-01T03:00:11+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "date": "2026-12-01T02:56:04+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push",
@@ -239,7 +276,7 @@
     {
       "title": "AgentGuard – Zero-dependency loop and spend guardrails for AI agents",
       "link": "https://github.com/nemor1-bit/agentguard",
-      "summary": "Article URL: https://github.com/nemor1-bit/agentguard Comments URL: https://news.ycombinator.com/item?id=50710155 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/nemor1-bit/agentguard Comments URL: https://news.ycombinator.com/item?id=50710155 Points: 3 # Comments: 0",
       "date": "2026-12-01T02:49:30+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -311,7 +348,7 @@
     {
       "title": "RAM prices could be cut in half in 2028 and even hit \"pre-AI pricing\"",
       "link": "https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/",
-      "summary": "Article URL: https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/ Comments URL: https://news.ycombinator.com/item?id=50709532 Points: 6 # Comments: 2",
+      "summary": "Article URL: https://www.windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending/ Comments URL: https://news.ycombinator.com/item?id=50709532 Points: 7 # Comments: 2",
       "date": "2026-12-01T01:27:44+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1277,14 +1314,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-      "link": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-      "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan , he is expected to define what the UK government can do to help and support citizens of all ages. ",
-      "date": "2026-11-28T16:00:43+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "AI data center boom strains construction labor across the U.S.",
       "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
       "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
@@ -1603,14 +1632,6 @@
       "date": "2026-11-26T09:27:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5383/live/4c315c90-e968-11f1-a094-5fdc692f3e33.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "Latin America has the copper and energy the AI build-out needs. Infrastructure is the test",
-      "link": "https://www.cnbc.com/2026/11/26/latin-america-copper-energy-ai-investment.html",
-      "summary": "Latin America’s copper, oil, gas and rare earths could benefit from rising AI energy demand, if infrastructure and fiscal policy attract investment.",
-      "date": "2026-11-26T08:59:11+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
