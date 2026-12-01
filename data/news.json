@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:51:07.792356+00:00",
+  "updated": "2026-12-01T02:05:53.815725+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -220,9 +220,17 @@
   ],
   "items": [
     {
+      "title": "Show HN: Spoken Reviews – review businesses via voice note to your AI assistant",
+      "link": "https://spokenreviews.com/demo",
+      "summary": "For customers: you answer one question in the AI assistant you already use, in voice mode or via chat. For businesses: you share a link or QR code and get back reviews with the level of detail people actually look for Comments URL: https://news.ycombinator.com/item?id=50709773 Po",
+      "date": "2026-12-01T01:56:58+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "AI for Games",
       "link": "https://eurekaleo.github.io/awesome-ai-for-games/",
-      "summary": "Article URL: https://eurekaleo.github.io/awesome-ai-for-games/ Comments URL: https://news.ycombinator.com/item?id=50709562 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://eurekaleo.github.io/awesome-ai-for-games/ Comments URL: https://news.ycombinator.com/item?id=50709562 Points: 1 # Comments: 1",
       "date": "2026-12-01T01:31:59+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -286,7 +294,7 @@
     {
       "title": "The Organizational AI Gap",
       "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "summary": "Article URL: https://www.oneusefulthing.org/p/the-organizational-ai-gap Comments URL: https://news.ycombinator.com/item?id=50709122 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.oneusefulthing.org/p/the-organizational-ai-gap Comments URL: https://news.ycombinator.com/item?id=50709122 Points: 3 # Comments: 0",
       "date": "2026-12-01T00:41:43+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -330,6 +338,14 @@
       "date": "2026-12-01T00:09:02+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the compu",
+      "date": "2026-12-01T00:06:49+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
     },
     {
       "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
@@ -456,14 +472,6 @@
       "link": "https://www.youtube.com/watch?v=izuAcwXLDso",
       "summary": "Article URL: https://www.youtube.com/watch?v=izuAcwXLDso Comments URL: https://news.ycombinator.com/item?id=50707855 Points: 1 # Comments: 0",
       "date": "2026-11-30T22:57:36+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Hanare – AI memory with no LLM on the server (90.8% on LoCoMo)",
-      "link": "https://hanare.ai/",
-      "summary": "Article URL: https://hanare.ai/ Comments URL: https://news.ycombinator.com/item?id=50707775 Points: 2 # Comments: 0",
-      "date": "2026-11-30T22:49:36+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -2036,6 +2044,14 @@
       "source": "OpenAI News"
     },
     {
+      "title": "llm-glm 0.1",
+      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+      "date": "2026-11-23T20:19:15+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Z AI Releases GLM-5.4: A 750B Loop Transformer That Runs 28 Layers Twice",
       "link": "https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/",
       "summary": "Z.ai released GLM-5.4, its first Loop Transformer flagship. The 750B-scale model runs 28 GLM-5 layers twice for deeper reasoning, with API access and open weights planned after safety work. The post Z AI Releases GLM-5.4: A 750B Loop Transformer That Runs 28 Layers Twice appeared",
@@ -2274,14 +2290,6 @@
       "date": "2026-11-20T18:15:15+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "Quoting Levent Alpöge",
-      "link": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also ",
-      "date": "2026-11-20T16:30:48+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Combatting adversarial distillation",
@@ -3409,14 +3417,6 @@
       "summary": "General Science",
       "date": "2026-10-14T16:14:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
-      "link": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
-      "summary": "General Science",
-      "date": "2026-10-14T16:14:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
       "source": "Google Research"
     }
   ]
