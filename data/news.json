@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:20:56.213934+00:00",
+  "updated": "2026-12-01T16:36:38.950606+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -221,6 +221,14 @@
   ],
   "items": [
     {
+      "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+      "link": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+      "summary": "Companies are racing to deploy AI agents in everything from customer service to software engineering, but there’s no reliable way to stop them misbehaving . Amazon Web Services (AWS) is now unveiling a tool that turns developers’ plain-English rules into mathematically verifiable",
+      "date": "2026-12-01T16:30:02+00:00",
+      "image": "https://spectrum.ieee.org/media-library/abstract-flowchart-with-pixelated-neon-shapes.jpg?id=68805846&width=980",
+      "source": "IEEE Spectrum AI"
+    },
+    {
       "title": "Quoting Josh Dunsterville",
       "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
       "summary": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok",
@@ -277,12 +285,28 @@
       "source": "Hugging Face"
     },
     {
+      "title": "HPE gives private AI agents tighter reins and a spending limit",
+      "link": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
+      "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
+      "date": "2026-12-01T15:45:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5312532&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
       "date": "2026-12-01T15:37:08+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "BT payments site still offline after days-long down time",
+      "link": "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669",
+      "summary": "Business customers unable to pay online while telecom giant's payment portal is unavailable for unspecified reasons",
+      "date": "2026-12-01T15:27:26+00:00",
+      "image": "https://image.theregister.com/?imageId=254851&width=800",
+      "source": "The Register"
     },
     {
       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -1187,14 +1211,6 @@
       "date": "2026-11-30T13:14:30+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "The computer that brought business into the digital age turns 75",
-      "link": "https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314",
-      "summary": "Former LEO programmers recall flowcharts, punched tape, and waiting overnight to see whether their code worked",
-      "date": "2026-11-30T13:13:00+00:00",
-      "image": "https://image.theregister.com/?imageId=202529&width=800",
-      "source": "The Register"
     },
     {
       "title": "Greater Zurich: A frontier lab for physical AI",
@@ -3157,14 +3173,6 @@
       "source": "ScienceDaily AI"
     },
     {
-      "title": "Poetry for Engineers: Of Code and Shortleaf Pine",
-      "link": "https://spectrum.ieee.org/poetry-for-engineers-of-code-and-shortleaf-pine",
-      "summary": "I step into the warm moist air among the columns of the pines, their net of twigs and roots complex as any lines of code. The trees purify and anchor. Their branches balance my restlessness. Their calling is to be present, mine to develop apps. Our tasks verge toward a common log",
-      "date": "2026-10-25T12:00:02+00:00",
-      "image": "https://spectrum.ieee.org/media-library/abstract-illustration-showing-two-beams-of-soft-pink-light-swimming-amidst-rows-of-dark-green-columns-patterned-like-wood-grain.png?id=68487080&width=980",
-      "source": "IEEE Spectrum AI"
-    },
-    {
       "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
       "link": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
       "summary": "#20",
@@ -3411,14 +3419,6 @@
       "date": "2026-10-05T21:08:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PrivacySecurity_ContextualAngle2-ModelOverview.png",
       "source": "Google Research"
-    },
-    {
-      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-      "link": "https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now When should you use swarms? When you are in a hurry:…How does swarm scaling work?…Toby Ord has a n",
-      "date": "2026-10-05T12:32:30+00:00",
-      "image": "",
-      "source": "Import AI"
     }
   ]
 }
