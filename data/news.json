@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:35:52.516380+00:00",
+  "updated": "2026-12-01T20:50:52.424266+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -75,6 +75,33 @@
       ]
     },
     {
+      "count": 3,
+      "title": "Apple taps news publishers to power responses from Siri AI",
+      "date": "2026-12-01T19:05:37+00:00",
+      "sources": [
+        "Hacker News AI",
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Apple taps news publishers to power responses from Siri AI",
+          "link": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+          "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+        },
+        {
+          "source": "TechCrunch AI",
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+        }
+      ]
+    },
+    {
       "count": 2,
       "title": "Canada warns some public websites may go offline after AI cyber threats",
       "date": "2026-12-01T19:35:47+00:00",
@@ -97,43 +124,22 @@
     },
     {
       "count": 2,
-      "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-      "date": "2026-11-30T16:01:13+00:00",
+      "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
+      "date": "2026-12-01T19:16:27+00:00",
       "sources": [
-        "CNBC Technology",
-        "The Verge AI"
+        "Hacker News AI",
+        "TechCrunch AI"
       ],
       "links": [
         {
-          "source": "CNBC Technology",
-          "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
-          "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
-        },
-        {
-          "source": "The Verge AI",
-          "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "date": "2026-11-30T15:15:41+00:00",
-      "sources": [
-        "TechCrunch AI",
-        "The Verge AI"
-      ],
-      "links": [
-        {
-          "source": "The Verge AI",
-          "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-          "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+          "source": "Hacker News AI",
+          "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
+          "link": "https://2tinteractive.com/watch/episodes/5789/"
         },
         {
           "source": "TechCrunch AI",
-          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-          "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
         }
       ]
     },
@@ -200,12 +206,76 @@
   ],
   "items": [
     {
-      "title": "CrowdGPT invites everyone to pitch in GPU cycles for its AI barn-raising project",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/crowdgpt-invites-everyone-to-pitch-in-gpu-cycles-for-its-ai-barn-raising-project/5313783",
-      "summary": "Why rely on dedicated GPU clusters when volunteers have a whole bunch of home computers?",
-      "date": "2026-12-01T20:17:55+00:00",
-      "image": "https://image.theregister.com/?imageId=239992&width=800",
-      "source": "The Register"
+      "title": "Ai.ai",
+      "link": "https://aiaigame.ai",
+      "summary": "Article URL: https://aiaigame.ai Comments URL: https://news.ycombinator.com/item?id=50720810 Points: 1 # Comments: 0",
+      "date": "2026-12-01T20:46:43+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Google reportedly plans to ‘fundamentally shift’ Google Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wan",
+      "date": "2026-12-01T20:45:10+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+      "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+      "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
+      "date": "2026-12-01T20:42:45+00:00",
+      "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
+      "source": "Wired AI"
+    },
+    {
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "link": "https://arxiv.org/abs/2611.41440",
+      "summary": "Article URL: https://arxiv.org/abs/2611.41440 Comments URL: https://news.ycombinator.com/item?id=50720684 Points: 1 # Comments: 0",
+      "date": "2026-12-01T20:36:27+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Apple slashes Siri AI daily limits by up to 94 percent in iOS 27.3",
+      "link": "https://macdailynews.com/2026/12/01/apple-slashes-siri-ai-daily-limits-by-up-to-94-percent-in-ios-27-3-even-for-icloud-subscribers/",
+      "summary": "Article URL: https://macdailynews.com/2026/12/01/apple-slashes-siri-ai-daily-limits-by-up-to-94-percent-in-ios-27-3-even-for-icloud-subscribers/ Comments URL: https://news.ycombinator.com/item?id=50720632 Points: 3 # Comments: 3",
+      "date": "2026-12-01T20:31:01+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+      "date": "2026-12-01T20:30:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqvc9f.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Article URL: https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/ Comments URL: https://news.ycombinator.com/item?id=50720609 Points: 2 # Comments: 0",
+      "date": "2026-12-01T20:27:55+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Susi.ai builder – agentic coding in browser",
+      "link": "https://susi.ai/",
+      "summary": "Article URL: https://susi.ai/ Comments URL: https://news.ycombinator.com/item?id=50720588 Points: 1 # Comments: 0",
+      "date": "2026-12-01T20:25:52+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "The Dual Operating System for AI-Native Companies",
+      "link": "https://blog.afoot.net/p/how-ai-native-companies-turn-new",
+      "summary": "Article URL: https://blog.afoot.net/p/how-ai-native-companies-turn-new Comments URL: https://news.ycombinator.com/item?id=50720462 Points: 1 # Comments: 0",
+      "date": "2026-12-01T20:17:14+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
@@ -216,12 +286,28 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "Build Applications with Local AI Models on a Mac",
+      "link": "https://www.manning.com/books/build-applications-with-local-ai-models-on-a-mac",
+      "summary": "Article URL: https://www.manning.com/books/build-applications-with-local-ai-models-on-a-mac Comments URL: https://news.ycombinator.com/item?id=50720374 Points: 1 # Comments: 0",
+      "date": "2026-12-01T20:11:20+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Meta’s Muse Charm is officially on sale",
       "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
       "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
       "date": "2026-12-01T20:11:18+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Amateur astronomers and AI spot a potential dwarf planet",
+      "link": "https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/",
+      "summary": "Article URL: https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/ Comments URL: https://news.ycombinator.com/item?id=50720335 Points: 1 # Comments: 1",
+      "date": "2026-12-01T20:07:49+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
@@ -240,12 +326,36 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "How much should you let AI code for you?",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50720166 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:56:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "How I Use AI – Transparency Statement",
+      "link": "https://ahmeto.com/ai",
+      "summary": "Article URL: https://ahmeto.com/ai Comments URL: https://news.ycombinator.com/item?id=50720099 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:51:36+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
       "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
       "date": "2026-12-01T19:51:17+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Harness optimization for AI agents in Strands Evals",
+      "link": "https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/",
+      "summary": "Article URL: https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/ Comments URL: https://news.ycombinator.com/item?id=50719985 Points: 2 # Comments: 0",
+      "date": "2026-12-01T19:43:03+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "Canada warns some public websites may go offline after AI cyber threats",
@@ -256,6 +366,46 @@
       "source": "BBC Technology"
     },
     {
+      "title": "Nvidia unveils AI servers for SpaceX satellites launching next year",
+      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "summary": "Article URL: https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space Comments URL: https://news.ycombinator.com/item?id=50719886 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:35:37+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "New York Governor Kathy Hochul signs ban on AI chatbot toys",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/new-york-governor-kathy-hochul-signs-ban-on-ai-chatbot-toys-backed-by-usd15-000-daily-fines-takes-effect-in-90-days-after-holiday-rush Comments URL: https://news.ycombinator.com/item?id=50719873 Point",
+      "date": "2026-12-01T19:35:09+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Catpad: Notepad for Category Theory, Uses Lean, AI Agent, TIkZ and JavaScript",
+      "link": "https://github.com/tlehman/catpad",
+      "summary": "Article URL: https://github.com/tlehman/catpad Comments URL: https://news.ycombinator.com/item?id=50719816 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:31:15+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: EnvsAI – give AI agents only the env vars they need, for one job",
+      "link": "https://envs.ai/",
+      "summary": "Article URL: https://envs.ai/ Comments URL: https://news.ycombinator.com/item?id=50719763 Points: 1 # Comments: 1",
+      "date": "2026-12-01T19:27:59+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Scientists use AI to make alcohol-free beer, wine, and gin taste better",
+      "link": "https://www.eurekalert.org/news-releases/1153788",
+      "summary": "Article URL: https://www.eurekalert.org/news-releases/1153788 Comments URL: https://news.ycombinator.com/item?id=50719687 Points: 2 # Comments: 1",
+      "date": "2026-12-01T19:21:36+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
@@ -264,12 +414,20 @@
       "source": "Ars Technica AI"
     },
     {
-      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
-      "link": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
-      "summary": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
-      "date": "2026-12-01T19:15:38+00:00",
-      "image": "https://image.theregister.com/?imageId=256660&width=800",
-      "source": "The Register"
+      "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
+      "link": "https://2tinteractive.com/watch/episodes/5789/",
+      "summary": "Article URL: https://2tinteractive.com/watch/episodes/5789/ Comments URL: https://news.ycombinator.com/item?id=50719626 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:16:27+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Muse Charm: Meta's $299 AI agent pendant",
+      "link": "https://www.meta.com/ca/muse-charm/",
+      "summary": "Article URL: https://www.meta.com/ca/muse-charm/ Comments URL: https://news.ycombinator.com/item?id=50719588 Points: 3 # Comments: 1",
+      "date": "2026-12-01T19:14:00+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
@@ -278,6 +436,30 @@
       "date": "2026-12-01T19:11:39+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html Comments URL: https://news.ycombinator.com/item?id=50719522 Points: 5 # Comments: 0",
+      "date": "2026-12-01T19:10:07+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Apple taps news publishers to power responses from Siri AI",
+      "link": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+      "summary": "Article URL: https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50719453 Points: 2 # Comments: 1",
+      "date": "2026-12-01T19:05:37+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Not Slop: Haskell in the Age of AI",
+      "link": "https://www.well-typed.com/blog/2026/12/haskell-vs-ai/",
+      "summary": "Article URL: https://www.well-typed.com/blog/2026/12/haskell-vs-ai/ Comments URL: https://news.ycombinator.com/item?id=50719441 Points: 3 # Comments: 0",
+      "date": "2026-12-01T19:04:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
@@ -296,12 +478,44 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
+      "link": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+      "summary": "Article URL: https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12 Comments URL: https://news.ycombinator.com/item?id=50719346 Points: 7 # Comments: 1",
+      "date": "2026-12-01T18:58:28+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "When AI Fails at Exam Prep",
+      "link": "https://oddlysunny.com/research/when-ai-fails-at-exam-prep/",
+      "summary": "Article URL: https://oddlysunny.com/research/when-ai-fails-at-exam-prep/ Comments URL: https://news.ycombinator.com/item?id=50719324 Points: 1 # Comments: 0",
+      "date": "2026-12-01T18:56:35+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline",
       "link": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
       "summary": "A 24-day calendar for AI engineers covering parsing, retrieval, validated generation, and controlled agents, starting with the case for keyword search. The post Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline appeared first on Towards Data Science .",
       "date": "2026-12-01T18:54:46+00:00",
       "image": "",
       "source": "Towards Data Science"
+    },
+    {
+      "title": "Small Mac App for encrypted journals with optional AI reflections",
+      "link": "https://zein.nl/clasp/",
+      "summary": "Article URL: https://zein.nl/clasp/ Comments URL: https://news.ycombinator.com/item?id=50719200 Points: 1 # Comments: 0",
+      "date": "2026-12-01T18:46:55+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+      "link": "https://github.com/summationai/sandprobe",
+      "summary": "Article URL: https://github.com/summationai/sandprobe Comments URL: https://news.ycombinator.com/item?id=50719147 Points: 7 # Comments: 0",
+      "date": "2026-12-01T18:43:04+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
@@ -328,28 +542,12 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Faced with AI agent quack-up, AWS embraces Duck",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
-      "summary": "Cloud biz picks DuckDB as its universal analytics SQL engine",
-      "date": "2026-12-01T18:03:35+00:00",
-      "image": "https://image.theregister.com/?imageId=5313749&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers ",
       "date": "2026-12-01T18:00:22+00:00",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
       "source": "NVIDIA Blog"
-    },
-    {
-      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-      "summary": "The introduction comes weeks after a report said the Trump administration was looking at requiring companies to disclose use of Chinese generative models.",
-      "date": "2026-12-01T17:45:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
@@ -374,14 +572,6 @@
       "date": "2026-12-01T17:35:16+00:00",
       "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png",
       "source": "Wired AI"
-    },
-    {
-      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
-      "link": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
-      "summary": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
-      "date": "2026-12-01T17:23:00+00:00",
-      "image": "https://image.theregister.com/?imageId=256977&width=800",
-      "source": "The Register"
     },
     {
       "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
@@ -488,28 +678,12 @@
       "source": "Hugging Face"
     },
     {
-      "title": "HPE gives private AI agents tighter reins and a spending limit",
-      "link": "https://www.theregister.com/on-prem/2026/12/01/hpe-gives-private-ai-agents-tighter-reins-and-a-spending-limit/5313652",
-      "summary": "Model routing arrives in early 2027, followed by larger GPU configurations and dedicated CPU execution",
-      "date": "2026-12-01T15:45:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5312532&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "China restricts exports of humanoid robots — and underlying tech",
       "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
       "date": "2026-12-01T15:37:08+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "BT payments site still offline after days-long down time",
-      "link": "https://www.theregister.com/networks/2026/12/01/bt-payments-site-still-offline-after-days-long-down-time/5313669",
-      "summary": "Business customers unable to pay online while telecom giant's payment portal is unavailable for unspecified reasons",
-      "date": "2026-12-01T15:27:26+00:00",
-      "image": "https://image.theregister.com/?imageId=254851&width=800",
-      "source": "The Register"
     },
     {
       "title": "Huang defends China chip strategy, denies national security violations",
@@ -536,14 +710,6 @@
       "source": "MIT Tech Review"
     },
     {
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, buil",
-      "date": "2026-12-01T14:55:32+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Jensen Huang faces congressional scrutiny as AI breakthroughs raise new concerns",
       "link": "https://www.theguardian.com/global/2026/nov/30/nvidia-jensen-huang-congressional-scrutiny-ai-breakthroughs",
       "summary": "AI advances in math and cryptography challenge what humans thought was possible, while a new Whitney exhibition explores the history of internet art This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Hello,",
@@ -552,28 +718,12 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/01/iran-linked-crew-takes-aim-at-us-waterworks-britains-energy-sector/5313622",
-      "summary": "CyberAv3ngers graduates from defacing industrial equipment to meddling with safety controls",
-      "date": "2026-12-01T14:44:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5285760&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
       "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
       "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
       "date": "2026-12-01T14:32:54+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Raspberry Pi moves to daily OS images in the name of security",
-      "link": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625",
-      "summary": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
-      "date": "2026-12-01T14:02:00+00:00",
-      "image": "https://image.theregister.com/?imageId=1681247&width=800",
-      "source": "The Register"
     },
     {
       "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
@@ -600,14 +750,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "UK prime minister urges global safeguards against losing control of AI",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631",
-      "summary": "Security institute warns automated research could outpace oversight following attack on welfare systems",
-      "date": "2026-12-01T13:14:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5301929&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
       "link": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
       "summary": "Nvidia's Kyber Galaxy technology will launch into space next year with SpaceX, Nvidia said.",
@@ -630,14 +772,6 @@
       "date": "2026-12-01T13:00:00+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Fancy a taste of Mint 27? It's just gone into testing – and its Wayland session has graduated",
-      "link": "https://www.theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426",
-      "summary": "A seasonal gift for the bold, but we suggest waiting for the release – or a month or two after",
-      "date": "2026-12-01T12:32:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313584&width=800",
-      "source": "The Register"
     },
     {
       "title": "A tiny electronic device that learns like the brain could transform AI",
@@ -704,14 +838,6 @@
       "source": "Wired AI"
     },
     {
-      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
-      "link": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-      "summary": "Government orders three security reviews but offers no timeline for restoring online services",
-      "date": "2026-12-01T11:00:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313609&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshel",
@@ -726,14 +852,6 @@
       "date": "2026-12-01T10:22:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d2f/live/43a0cc00-ed64-11f1-99b6-a35a62fa4264.png",
       "source": "BBC Technology"
-    },
-    {
-      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
-      "link": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
-      "summary": "What do we need? Fewer bad bug reports, lots more money, lots more fixes, and lots more help",
-      "date": "2026-12-01T10:15:00+00:00",
-      "image": "https://image.theregister.com/?imageId=252710&width=800",
-      "source": "The Register"
     },
     {
       "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
@@ -824,14 +942,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "UK Departure Boards gives trainspotters a reason to look up",
-      "link": "https://www.theregister.com/offbeat/2026/12/01/uk-departure-boards-gives-trainspotters-a-reason-to-look-up/5313342",
-      "summary": "Free firmware update adds aircraft tracking, while airport listings and larger radar displays cost extra",
-      "date": "2026-12-01T09:30:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313362&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
       "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
       "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
@@ -894,14 +1004,6 @@
       "date": "2026-12-01T05:07:54+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
-      "link": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
-      "summary": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
-      "date": "2026-12-01T04:19:46+00:00",
-      "image": "https://image.theregister.com/?imageId=5313569&width=800",
-      "source": "The Register"
     },
     {
       "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
@@ -1000,14 +1102,6 @@
       "source": "Ars Technica AI"
     },
     {
-      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
-      "link": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-      "summary": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
-      "date": "2026-11-30T21:28:18+00:00",
-      "image": "https://image.theregister.com/?imageId=5313502&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
       "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
@@ -1048,14 +1142,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-      "link": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
-      "summary": "Suspected banking malware masquerades as a security product, too",
-      "date": "2026-11-30T20:32:07+00:00",
-      "image": "https://image.theregister.com/?imageId=261849&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
       "link": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
       "summary": "Tesla and SpaceX may be closing in on a merger, but a deal faces tall hurdles. Here's what investors need to know.",
@@ -1080,14 +1166,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
-      "link": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
-      "summary": "GPUzilla to require inventory monitoring for non-US neoclouds, bolster compliance oversight",
-      "date": "2026-11-30T19:58:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5309407&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Week Progress",
       "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visua",
@@ -1110,14 +1188,6 @@
       "date": "2026-11-30T19:44:56+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Token seller proposes encrypting your AI prompts so nobody can read them",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/token-seller-proposes-encrypting-your-ai-prompts-so-nobody-can-read-them/5313448",
-      "summary": "New York Token Exchange champions confidential computing to protect sensitive business data",
-      "date": "2026-11-30T19:28:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313458&width=800",
-      "source": "The Register"
     },
     {
       "title": "Bringing climate risk into focus with GenFocal",
@@ -1150,14 +1220,6 @@
       "date": "2026-11-30T18:52:15+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Siri AI will start regurgitating news articles from major publishers",
-      "link": "https://www.theregister.com/ai-and-ml/2026/11/30/siri-ai-will-start-regurgitating-news-articles-from-major-publishers/5313439",
-      "summary": "What 2024 AI headline summary disaster?",
-      "date": "2026-11-30T18:31:48+00:00",
-      "image": "https://image.theregister.com/?imageId=5296699&width=800",
-      "source": "The Register"
     },
     {
       "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
@@ -1214,14 +1276,6 @@
       "date": "2026-11-30T17:00:54+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "date": "2026-11-30T17:00:00+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Google backtracks on controversial AI training policy",
@@ -1310,14 +1364,6 @@
       "date": "2026-11-30T15:09:23+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, ",
-      "date": "2026-11-30T15:06:45+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
@@ -1752,14 +1798,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "link": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-      "date": "2026-11-26T10:51:27+00:00",
-      "image": "https://media.wired.com/photos/6b07201067745997b8ffd8ed/master/pass/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg",
-      "source": "Wired AI"
-    },
-    {
       "title": "Musk's plan to send a million SpaceX data satellites into space approved",
       "link": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
       "summary": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power.",
@@ -1902,14 +1940,6 @@
       "date": "2026-11-24T23:02:07+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts from around the world plot the progress of AI development every five years.",
-      "date": "2026-11-24T21:00:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ppq4sx.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "What's going on with the Riemann hypothesis?",
@@ -3374,30 +3404,6 @@
       "date": "2026-10-13T04:19:32+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "link": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highligh",
-      "date": "2026-10-12T12:30:39+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "I expect rapid progress but not towards general superintelligence",
-      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
-      "date": "2026-10-09T21:33:47+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
-      "link": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
-      "summary": "OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!",
-      "date": "2026-10-09T05:06:58+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!R3QU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba131027-ff6e-428d-8c3c-29d44aa8ddcd_1128x780.png",
-      "source": "Last Week in AI"
     }
   ]
 }
