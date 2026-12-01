@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:55:27.011244+00:00",
+  "updated": "2026-12-01T20:06:43.545509+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -145,27 +145,6 @@
     },
     {
       "count": 2,
-      "title": "The Open Source AI Definition",
-      "date": "2026-12-01T17:43:51+00:00",
-      "sources": [
-        "Hacker News AI",
-        "Interconnects"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "The Open Source AI Definition",
-          "link": "https://opensource.org/ai/open-source-ai-definition"
-        },
-        {
-          "source": "Interconnects",
-          "title": "Open-source AI without Jensen",
-          "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
       "date": "2026-11-30T16:01:13+00:00",
       "sources": [
@@ -248,10 +227,34 @@
   ],
   "items": [
     {
+      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
+      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "date": "2026-12-01T19:58:58+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "How much should you let AI code for you?",
+      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "summary": "Article URL: https://dmitryfrank.com/articles/ai_for_coding_in_2026 Comments URL: https://news.ycombinator.com/item?id=50720166 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:56:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "How I Use AI – Transparency Statement",
+      "link": "https://ahmeto.com/ai",
+      "summary": "Article URL: https://ahmeto.com/ai Comments URL: https://news.ycombinator.com/item?id=50720099 Points: 1 # Comments: 0",
+      "date": "2026-12-01T19:51:36+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
       "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
       "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-      "date": "2026-12-01T19:51:07+00:00",
+      "date": "2026-12-01T19:51:17+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -296,17 +299,9 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
-      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-      "date": "2026-12-01T19:28:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Show HN: EnvsAI – give AI agents only the env vars they need, for one job",
       "link": "https://envs.ai/",
-      "summary": "Article URL: https://envs.ai/ Comments URL: https://news.ycombinator.com/item?id=50719763 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://envs.ai/ Comments URL: https://news.ycombinator.com/item?id=50719763 Points: 1 # Comments: 1",
       "date": "2026-12-01T19:27:59+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -338,7 +333,7 @@
     {
       "title": "Muse Charm: Meta's $299 AI agent pendant",
       "link": "https://www.meta.com/ca/muse-charm/",
-      "summary": "Article URL: https://www.meta.com/ca/muse-charm/ Comments URL: https://news.ycombinator.com/item?id=50719588 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.meta.com/ca/muse-charm/ Comments URL: https://news.ycombinator.com/item?id=50719588 Points: 3 # Comments: 0",
       "date": "2026-12-01T19:14:00+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -362,7 +357,7 @@
     {
       "title": "Apple taps news publishers to power responses from Siri AI",
       "link": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-      "summary": "Article URL: https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50719453 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50719453 Points: 2 # Comments: 1",
       "date": "2026-12-01T19:05:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -370,31 +365,7 @@
     {
       "title": "Not Slop: Haskell in the Age of AI",
       "link": "https://www.well-typed.com/blog/2026/12/haskell-vs-ai/",
-      "summary": "Article URL: https://www.well-typed.com/blog/2026/12/haskell-vs-ai/ Comments URL: https://news.ycombinator.com/item?id=50719441 Points: 2 # Comments: 0",
-      "date": "2026-12-01T19:04:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html Comments URL: https://news.ycombinator.com/item?id=50719522 Points: 5 # Comments: 0",
-      "date": "2026-12-01T19:10:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Apple taps news publishers to power responses from Siri AI",
-      "link": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-      "summary": "Article URL: https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/ Comments URL: https://news.ycombinator.com/item?id=50719453 Points: 1 # Comments: 1",
-      "date": "2026-12-01T19:05:37+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Not Slop: Haskell in the Age of AI",
-      "link": "https://www.well-typed.com/blog/2026/12/haskell-vs-ai/",
-      "summary": "Article URL: https://www.well-typed.com/blog/2026/12/haskell-vs-ai/ Comments URL: https://news.ycombinator.com/item?id=50719441 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.well-typed.com/blog/2026/12/haskell-vs-ai/ Comments URL: https://news.ycombinator.com/item?id=50719441 Points: 3 # Comments: 0",
       "date": "2026-12-01T19:04:46+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -558,22 +529,6 @@
       "date": "2026-12-01T17:45:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "The Open Source AI Definition",
-      "link": "https://opensource.org/ai/open-source-ai-definition",
-      "summary": "Article URL: https://opensource.org/ai/open-source-ai-definition Comments URL: https://news.ycombinator.com/item?id=50718238 Points: 2 # Comments: 0",
-      "date": "2026-12-01T17:43:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Meta's Muse Charm Shows That AI Devices Are Poised to Rival Phones",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone Comments URL: https://news.ycombinator.com/item?id=50718179 Points: 1 # Comments: 0",
-      "date": "2026-12-01T17:40:17+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Muse Charm launches this week, and it’s going on sale today",
