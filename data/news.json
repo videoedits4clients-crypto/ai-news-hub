@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:36:36.508643+00:00",
+  "updated": "2026-12-02T17:50:55.310622+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -76,6 +76,27 @@
     },
     {
       "count": 2,
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "date": "2026-12-02T17:43:28+00:00",
+      "sources": [
+        "BBC Technology",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Did Anthropic just break encryption? - video",
       "date": "2026-12-02T16:31:52+00:00",
       "sources": [
@@ -112,27 +133,6 @@
           "source": "TechCrunch AI",
           "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
           "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "date": "2026-12-01T19:35:47+00:00",
-      "sources": [
-        "BBC Technology",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Canada warns some public websites may go offline after AI cyber threats",
-          "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
         }
       ]
     },
@@ -179,6 +179,22 @@
   ],
   "items": [
     {
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "date": "2026-12-02T17:44:52+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ottawa says nearly 125,000 files were breached from one of its web-based systems last week, prompting fresh precautions.",
+      "date": "2026-12-02T17:43:28+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "What I've learned while shipping my app with AI",
       "link": "https://telbin.dev/blog/what-ive-learned-while-shipping-my-app/",
       "summary": "Article URL: https://telbin.dev/blog/what-ive-learned-while-shipping-my-app/ Comments URL: https://news.ycombinator.com/item?id=50732354 Points: 1 # Comments: 1",
@@ -201,14 +217,6 @@
       "date": "2026-12-02T17:17:46+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
-      "date": "2026-12-02T17:14:33+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Sans AI: The machine resistant font",
@@ -317,7 +325,7 @@
     {
       "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
       "link": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-      "summary": "Article URL: https://www.msn.com/en-us/news/other/ar-AA2ixkub Comments URL: https://news.ycombinator.com/item?id=50731275 Points: 25 # Comments: 2",
+      "summary": "Article URL: https://www.msn.com/en-us/news/other/ar-AA2ixkub Comments URL: https://news.ycombinator.com/item?id=50731275 Points: 30 # Comments: 2",
       "date": "2026-12-02T16:23:29+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -349,7 +357,7 @@
     {
       "title": "AI 'Prepping' for the Medium Term",
       "link": "https://anil.recoil.org/notes/ai-prepping",
-      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 77 # Comments: 62",
+      "summary": "Article URL: https://anil.recoil.org/notes/ai-prepping Comments URL: https://news.ycombinator.com/item?id=50730923 Points: 81 # Comments: 68",
       "date": "2026-12-02T16:04:33+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -413,7 +421,7 @@
     {
       "title": "The employment impact of AI: Evidence from the 2026 AI Surveys",
       "link": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html",
-      "summary": "Article URL: https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html Comments URL: https://news.ycombinator.com/item?id=50730761 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html Comments URL: https://news.ycombinator.com/item?id=50730761 Points: 3 # Comments: 0",
       "date": "2026-12-02T15:53:41+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -477,7 +485,7 @@
     {
       "title": "Here on the threshold of an AI \"rights monster\": A treatise",
       "link": "https://www.theintrinsicperspective.com/p/here-on-the-threshold-of-an-ai-rights",
-      "summary": "Article URL: https://www.theintrinsicperspective.com/p/here-on-the-threshold-of-an-ai-rights Comments URL: https://news.ycombinator.com/item?id=50730343 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.theintrinsicperspective.com/p/here-on-the-threshold-of-an-ai-rights Comments URL: https://news.ycombinator.com/item?id=50730343 Points: 2 # Comments: 0",
       "date": "2026-12-02T15:29:38+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -485,7 +493,7 @@
     {
       "title": "You have to be disagreeable to use AI well",
       "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50730334 Points: 7 # Comments: 4",
+      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50730334 Points: 8 # Comments: 5",
       "date": "2026-12-02T15:28:51+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -501,7 +509,7 @@
     {
       "title": "Why AI and Consciousness May Never Meet",
       "link": "https://thereader.mitpress.mit.edu/why-ai-and-consciousness-may-never-meet/",
-      "summary": "Article URL: https://thereader.mitpress.mit.edu/why-ai-and-consciousness-may-never-meet/ Comments URL: https://news.ycombinator.com/item?id=50730216 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/why-ai-and-consciousness-may-never-meet/ Comments URL: https://news.ycombinator.com/item?id=50730216 Points: 2 # Comments: 0",
       "date": "2026-12-02T15:20:47+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1113,14 +1121,6 @@
       "date": "2026-12-01T20:11:18+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Canada warns some public websites may go offline after AI cyber threats",
-      "link": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
-      "date": "2026-12-01T19:35:47+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
