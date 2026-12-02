@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:51:08.212770+00:00",
+  "updated": "2026-12-02T22:05:55.235348+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -178,10 +178,26 @@
   ],
   "items": [
     {
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical minerals. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and hi",
+      "date": "2026-12-02T21:58:18+00:00",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GilBuck_featured_16x9_wide.jpg-scaled.jpeg",
+      "source": "NVIDIA Blog"
+    },
+    {
       "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
       "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
       "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
       "date": "2026-12-02T21:44:35+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "link": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "summary": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
+      "date": "2026-12-02T21:37:38+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -826,6 +842,14 @@
       "source": "NVIDIA Blog"
     },
     {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "date": "2026-12-02T01:05:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
+    },
+    {
       "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
       "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
       "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted t",
@@ -864,6 +888,14 @@
       "date": "2026-12-02T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
+    },
+    {
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "summary": "",
+      "date": "2026-12-02T00:00:00+00:00",
+      "image": "",
+      "source": "Hugging Face"
     },
     {
       "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -1288,14 +1320,6 @@
       "date": "2026-12-01T14:52:12+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-      "summary": "Anthropic AI-driven research found a theoretical quantum-computing shortcut affecting math behind two U.S. post-quantum cryptography standards.",
-      "date": "2026-12-01T14:32:54+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
@@ -2178,17 +2202,17 @@
       "source": "OpenAI News"
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "summary": "",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "date": "2026-11-24T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "link": "https://openai.com/business/customer-stories/ifood",
+      "summary": "",
       "date": "2026-11-24T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2434,14 +2458,6 @@
       "source": "NVIDIA Blog"
     },
     {
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
-      "date": "2026-11-19T17:00:35+00:00",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png",
-      "source": "NVIDIA Blog"
-    },
-    {
       "title": "Meet Shepherd, the Meta-Agent Keeping Rogue AI in Check",
       "link": "https://spectrum.ieee.org/ai-agent-manager",
       "summary": "AI agents are running amok on the internet, armed with commands to accomplish certain tasks but often acting in undesirable or unexpected ways. These rogue incidents run the gamut from deleting an entire email inbox to hacking websites and even launching cyberattacks . Much like ",
@@ -2466,9 +2482,9 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Explore the Codex Security Plugin",
-      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "title": "Deploying Daybreak Red",
+      "link": "https://openai.com/business/learn/deploying-daybreak-red",
+      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
       "date": "2026-11-19T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2482,17 +2498,17 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Deploying Daybreak Red",
-      "link": "https://openai.com/business/learn/deploying-daybreak-red",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
+      "title": "Get started with Daybreak Blue",
+      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
       "date": "2026-11-19T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
     {
-      "title": "Get started with Daybreak Blue",
-      "link": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "title": "Explore the Codex Security Plugin",
+      "link": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "date": "2026-11-19T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2574,14 +2590,6 @@
       "link": "https://openai.com/index/the-silent-consensus",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
       "date": "2026-11-18T10:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "link": "https://openai.com/business/customer-stories/sumitomo-life",
-      "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-      "date": "2026-11-18T08:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
@@ -2900,14 +2908,6 @@
     {
       "title": "Pay for Hugging Face Hub with your Google Cloud Account",
       "link": "https://huggingface.co/blog/hub-gcp-marketplace",
-      "summary": "",
-      "date": "2026-11-10T00:00:00+00:00",
-      "image": "",
-      "source": "Hugging Face"
-    },
-    {
-      "title": "Decision Models in Hugging Face",
-      "link": "https://huggingface.co/blog/decision",
       "summary": "",
       "date": "2026-11-10T00:00:00+00:00",
       "image": "",
