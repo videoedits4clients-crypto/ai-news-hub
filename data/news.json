@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:50:41.494489+00:00",
+  "updated": "2026-12-02T01:06:23.187153+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -158,7 +158,31 @@
   ],
   "items": [
     {
-      "title": "SAFi: Open-source runtime governance and OS sandboxing for AI agent",
+      "title": "Show HN: Subagents-MCP – Gemini and Codex subscriptions in claude.ai ($0 API)",
+      "link": "https://github.com/aattaran/subagents-mcp",
+      "summary": "Article URL: https://github.com/aattaran/subagents-mcp Comments URL: https://news.ycombinator.com/item?id=50723509 Points: 1 # Comments: 0",
+      "date": "2026-12-02T00:52:10+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
+      "link": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
+      "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm’s advanced computing chips were diverted t",
+      "date": "2026-12-02T00:50:46+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+      "date": "2026-12-02T00:49:42+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "SAFi: Open-source runtime governance and OS sandboxing for AI agents",
       "link": "https://github.com/jnamaya/SAFi",
       "summary": "Article URL: https://github.com/jnamaya/SAFi Comments URL: https://news.ycombinator.com/item?id=50723474 Points: 1 # Comments: 0",
       "date": "2026-12-02T00:48:55+00:00",
@@ -244,6 +268,14 @@
       "date": "2026-12-01T23:13:57+00:00",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg",
       "source": "NVIDIA Blog"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "summary": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, i",
+      "date": "2026-12-01T23:08:10+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -344,7 +376,7 @@
     {
       "title": "How to dehumanize AI chatbots",
       "link": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
-      "summary": "Article URL: https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots Comments URL: https://news.ycombinator.com/item?id=50721908 Points: 20 # Comments: 49",
+      "summary": "Article URL: https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots Comments URL: https://news.ycombinator.com/item?id=50721908 Points: 20 # Comments: 53",
       "date": "2026-12-01T22:23:17+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -488,7 +520,7 @@
     {
       "title": "No-AI December 2026",
       "link": "https://noaidecember.com",
-      "summary": "Article URL: https://noaidecember.com Comments URL: https://news.ycombinator.com/item?id=50720899 Points: 3 # Comments: 1",
+      "summary": "Article URL: https://noaidecember.com Comments URL: https://news.ycombinator.com/item?id=50720899 Points: 4 # Comments: 1",
       "date": "2026-12-01T20:55:28+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -548,14 +580,6 @@
       "date": "2026-12-01T20:42:45+00:00",
       "image": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/master/pass/Science_Elonneuralink_v3.jpg",
       "source": "Wired AI"
-    },
-    {
-      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
-      "link": "https://arxiv.org/abs/2611.41440",
-      "summary": "Article URL: https://arxiv.org/abs/2611.41440 Comments URL: https://news.ycombinator.com/item?id=50720684 Points: 1 # Comments: 0",
-      "date": "2026-12-01T20:36:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Tech Life",
@@ -1694,14 +1718,6 @@
       "source": "Wired AI"
     },
     {
-      "title": "Hear the eerily human AI bots cold calling Australians about their super",
-      "link": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
-      "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre worker who uses word",
-      "date": "2026-11-30T06:00:30+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "People must remain in control of the future",
       "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
@@ -2054,14 +2070,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
-      "summary": "The verdict follows a months-long trial in New York.",
-      "date": "2026-11-25T10:52:09+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0cb/live/da83bf80-e849-11f1-aa88-031e8213533d.jpg",
-      "source": "BBC Technology"
-    },
-    {
       "title": "AI is straining America’s open records systems",
       "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
       "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure bu",
@@ -2282,14 +2290,6 @@
       "link": "https://simonwillison.net/2026/Nov/23/glm-54/",
       "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. ",
       "date": "2026-11-23T23:40:49+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "Ladybird's first alpha release",
-      "link": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Ski",
-      "date": "2026-11-23T21:46:35+00:00",
       "image": "",
       "source": "Simon Willison"
     },
