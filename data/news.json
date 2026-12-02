@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:51:04.419425+00:00",
+  "updated": "2026-12-02T00:06:54.456263+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -138,12 +138,44 @@
   ],
   "items": [
     {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christ",
+      "date": "2026-12-01T23:59:01+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
+      "date": "2026-12-01T23:53:46+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
+      "date": "2026-12-01T23:45:58+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "You can now use Claude by talking to your Apple Watch",
       "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
       "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
       "date": "2026-12-01T23:25:16+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+      "link": "https://www.cnbc.com/2026/12/01/musk-push-to-buy-starlink-spectrum-in-us-opposed-by-ukrainian-americans.html",
+      "summary": "Ukrainian-American groups are urging the FCC to deny a SpaceX plan to acquire valuable spectrum licenses for Starlink Mobile in the U.S.",
+      "date": "2026-12-01T23:14:34+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -256,14 +288,6 @@
       "date": "2026-12-01T21:07:43+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-      "date": "2026-12-01T21:06:25+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Nvidia signs on to Elon Musk’s space datacenter pipe dream",
@@ -1218,14 +1242,6 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-      "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
-      "date": "2026-11-30T18:52:15+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
       "link": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
       "summary": "Across three synthetic worlds, the same 40-neuron absolute-value network grouped related features below chance, at chance, or at 2.2 times chance. The post Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model appeared first on Towards Data Science .",
@@ -1320,14 +1336,6 @@
       "date": "2026-11-30T16:01:13+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "date": "2026-11-30T15:59:45+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
@@ -2088,14 +2096,6 @@
       "date": "2026-11-23T21:20:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "llm-glm 0.1",
-      "link": "https://simonwillison.net/2026/Nov/23/llm-glm/",
-      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
-      "date": "2026-11-23T20:19:15+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
