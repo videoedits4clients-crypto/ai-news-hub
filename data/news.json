@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:36:32.026756+00:00",
+  "updated": "2026-12-02T08:50:33.980558+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -159,6 +159,22 @@
   ],
   "items": [
     {
+      "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
+      "link": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+      "summary": "Prior Labs released TabPFN-4, a tabular foundation model that uses up to 10 million rows as context in a single forward pass. It is live through the Prior Labs API, with open weights planned for 2027. The post Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M",
+      "date": "2026-12-02T08:38:21+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "What AI Cannot Solve: Rethinking the Foundations of Cryptography",
+      "link": "https://arxiv.org/abs/2611.41407",
+      "summary": "Article URL: https://arxiv.org/abs/2611.41407 Comments URL: https://news.ycombinator.com/item?id=50726657 Points: 1 # Comments: 1",
+      "date": "2026-12-02T08:31:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "GLM-5.4 API Now Available on Z.ai API Platform",
       "link": "https://docs.z.ai/guides/llm/glm-5.4",
       "summary": "Article URL: https://docs.z.ai/guides/llm/glm-5.4 Comments URL: https://news.ycombinator.com/item?id=50726600 Points: 1 # Comments: 0",
@@ -169,7 +185,7 @@
     {
       "title": "LLMs are prokaryotes: AI slop as the Great Oxidation Event",
       "link": "https://blog.est.im/2026/stderr-34",
-      "summary": "Article URL: https://blog.est.im/2026/stderr-34 Comments URL: https://news.ycombinator.com/item?id=50726571 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://blog.est.im/2026/stderr-34 Comments URL: https://news.ycombinator.com/item?id=50726571 Points: 2 # Comments: 0",
       "date": "2026-12-02T08:20:12+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -185,7 +201,7 @@
     {
       "title": "Mole鼹 – Clean GB of junk and stale AI data",
       "link": "https://mole.fit/",
-      "summary": "Article URL: https://mole.fit/ Comments URL: https://news.ycombinator.com/item?id=50726373 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://mole.fit/ Comments URL: https://news.ycombinator.com/item?id=50726373 Points: 1 # Comments: 1",
       "date": "2026-12-02T07:51:22+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -451,14 +467,6 @@
       "link": "https://github.com/SPLWare/SQLazy/blob/master/AI-Written%20SQL%20%20From%20%E2%80%9CWorks%E2%80%9D%20to%20%E2%80%9CTrusted%E2%80%9D.md",
       "summary": "Article URL: https://github.com/SPLWare/SQLazy/blob/master/AI-Written%20SQL%20%20From%20%E2%80%9CWorks%E2%80%9D%20to%20%E2%80%9CTrusted%E2%80%9D.md Comments URL: https://news.ycombinator.com/item?id=50724272 Points: 1 # Comments: 0",
       "date": "2026-12-02T02:34:04+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Ask HN: What do you think of this YouTube AI slop ad I was just served? [video]",
-      "link": "https://www.youtube.com/watch?v=ASPimIeI-_8",
-      "summary": "Article URL: https://www.youtube.com/watch?v=ASPimIeI-_8 Comments URL: https://news.ycombinator.com/item?id=50724036 Points: 2 # Comments: 3",
-      "date": "2026-12-02T01:59:14+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1931,14 +1939,6 @@
       "link": "https://www.marktechpost.com/2026/11/26/nexos-ai-ai-gateway-200-models-governance/",
       "summary": "nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in The post nexos.ai AI Adoption Platform puts 200+ models behind one AI Gateway, with budget limits and governance built in appeared first on MarkTechPost .",
       "date": "2026-11-27T03:43:35+00:00",
-      "image": "",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
-      "link": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-      "summary": "Tencent open-sourced DFly2, a speculative decoding drafter for sparse-attention LLMs. Each draft layer reuses the target's KV cache and top-k indexer picks, adding no draft KV memory and lifting 64K serving throughput by up to 81%. The post Tencent Open-Sources DFly2: Speculative",
-      "date": "2026-11-27T03:31:30+00:00",
       "image": "",
       "source": "MarkTechPost"
     },
