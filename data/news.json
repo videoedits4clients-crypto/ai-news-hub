@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:49:57.468903+00:00",
+  "updated": "2026-12-03T12:06:53.268492+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -214,6 +214,38 @@
   ],
   "items": [
     {
+      "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
+      "link": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+      "summary": "Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code The post AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API appeared first on Towards Data Science .",
+      "date": "2026-12-03T12:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
+      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-",
+      "date": "2026-12-03T11:54:23+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "date": "2026-12-03T11:47:35+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
+      "date": "2026-12-03T11:46:16+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
       "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
       "summary": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
@@ -236,22 +268,6 @@
       "date": "2026-12-03T11:36:43+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-",
-      "date": "2026-12-03T11:31:36+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "date": "2026-12-03T11:31:35+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
@@ -330,7 +346,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
       "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
       "date": "2026-12-03T10:52:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg",
       "source": "BBC Technology"
     },
     {
@@ -380,14 +396,6 @@
       "date": "2026-12-03T10:18:29+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-      "summary": "Tech giants issued a call on Thursday for firms to adopt stronger encryption to resist quantum computers after a breakthrough in cryptographic discoveries.",
-      "date": "2026-12-03T10:00:54+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "The Jensen Huang Scandal Has Only Gotten Worse",
@@ -2524,14 +2532,6 @@
       "date": "2026-11-23T14:11:17+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words",
-      "link": "https://towardsdatascience.com/the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-words/",
-      "summary": "Ask the same question 300 times, count the repeats, and solve for N: a few lines of Python that work on any chatbot you can type into. The post The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words appeared first on Towards Data Science .",
-      "date": "2026-11-23T13:30:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
