@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:20:22.286390+00:00",
+  "updated": "2026-12-03T14:37:03.602957+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -112,27 +112,6 @@
     },
     {
       "count": 2,
-      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-      "date": "2026-12-02T06:25:46+00:00",
-      "sources": [
-        "MarkTechPost",
-        "TechCrunch AI"
-      ],
-      "links": [
-        {
-          "source": "MarkTechPost",
-          "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-          "link": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
-        },
-        {
-          "source": "TechCrunch AI",
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-          "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Introducing Gemini 4 Neon",
       "date": "2026-11-18T21:35:43+00:00",
       "sources": [
@@ -177,7 +156,7 @@
       "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
       "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-      "date": "2026-12-03T14:15:22+00:00",
+      "date": "2026-12-03T14:29:02+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -185,9 +164,17 @@
       "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – business live",
       "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
       "summary": "Eight tech companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-qu",
-      "date": "2026-12-03T14:11:56+00:00",
+      "date": "2026-12-03T14:25:51+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "date": "2026-12-03T14:20:33+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
     },
     {
       "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
@@ -220,6 +207,14 @@
       "date": "2026-12-03T14:00:18+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way.",
+      "date": "2026-12-03T14:00:01+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
@@ -1198,14 +1193,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-      "link": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
-      "summary": "Cerebras and Nvidia announced a partnership Tuesday to combine both companies' hardware through Nvidia's Dynamo software system.",
-      "date": "2026-12-01T23:53:46+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "link": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
       "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
@@ -1404,14 +1391,6 @@
       "date": "2026-12-01T18:00:22+00:00",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg",
       "source": "NVIDIA Blog"
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "date": "2026-12-01T17:45:00+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
