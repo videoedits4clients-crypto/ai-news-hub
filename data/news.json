@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:50:30.077588+00:00",
+  "updated": "2026-12-03T07:06:23.061902+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -97,6 +97,27 @@
     },
     {
       "count": 2,
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "date": "2026-12-03T06:50:44+00:00",
+      "sources": [
+        "Hugging Face",
+        "MarkTechPost"
+      ],
+      "links": [
+        {
+          "source": "MarkTechPost",
+          "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+          "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+        },
+        {
+          "source": "Hugging Face",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Did Anthropic just break encryption? - video",
       "date": "2026-12-02T16:31:52+00:00",
       "sources": [
@@ -178,6 +199,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "link": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
+      "summary": "Ai2 released MolmoWeb 2, an open visual web agent family in 4B, 9B and 27B sizes built on Qwen3.5. The 27B model scores 94.2% on WebVoyager and 75.3% on Online-Mind2Web in Ai2's tests. The post Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+      "date": "2026-12-03T06:50:44+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
     {
       "title": "‘Do ⁠not ignore this’: OpenAI, Anthropic and Microsoft issue urgent call for switch to advanced encryption",
       "link": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
@@ -1785,14 +1814,6 @@
       "date": "2026-12-01T08:40:34+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdf8/live/2064c550-ed8e-11f1-99b6-a35a62fa4264.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
-      "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
-      "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With a",
-      "date": "2026-12-01T07:23:55+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "Princeton scientists build a computer with living brain cells that could transform AI",
