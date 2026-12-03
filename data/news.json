@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T13:50:56.429364+00:00",
+  "updated": "2026-12-03T14:06:43.236195+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -112,26 +112,6 @@
     },
     {
       "count": 2,
-      "title": "Did Anthropic just break encryption? - video",
-      "date": "2026-12-02T16:31:52+00:00",
-      "sources": [
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "The Guardian AI",
-          "title": "Did Anthropic just break encryption? - video",
-          "link": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Did Anthropic just break encryption? – podcast",
-          "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
       "date": "2026-12-02T06:25:46+00:00",
       "sources": [
@@ -194,12 +174,68 @@
   ],
   "items": [
     {
+      "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
+      "summary": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+      "date": "2026-12-03T14:01:00+00:00",
+      "image": "https://image.theregister.com/?imageId=230744&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
       "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
       "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-      "date": "2026-12-03T13:38:01+00:00",
+      "date": "2026-12-03T14:00:53+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
+      "summary": "To a closeted lesbian in grade 9, Alanis was bold, incisive and genuine. Decades later, I’m watching her endorse a technology that parrots human expression It feels like each week we learn about some new societal horror caused by the ever-growing prevalence of AI. We’ve seen the ",
+      "date": "2026-12-03T14:00:18+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Australia’s planned AI copyright shake-up in doubt as Coalition declares it’s ‘not convinced’",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/04/ai-copyright-law-datacentres-australia-coalition",
+      "summary": "Labor government expected to release draft laws covering datacentres, copyright, privacy and security in 2027 Get our daily political email , free app or daily news podcast The Coalition has declared big AI “hasn’t made a convincing case” to change Australian copyright law, with ",
+      "date": "2026-12-03T14:00:18+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "The Quantum Computing Stack, Explained",
+      "link": "https://towardsdatascience.com/the-quantum-computing-stack-explained/",
+      "summary": "A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs. The post The Quantum Computing Stack, Explained appeared first on Towards Data Science .",
+      "date": "2026-12-03T14:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "date": "2026-12-03T13:59:11+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "date": "2026-12-03T13:58:02+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6720/live/68e1be20-ef21-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-",
+      "date": "2026-12-03T13:56:58+00:00",
+      "image": "",
+      "source": "The Guardian AI"
     },
     {
       "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
@@ -208,14 +244,6 @@
       "date": "2026-12-03T13:22:17+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "UK minister says ‘nobody is underestimating’ cyber threat after US tech giants urge switch to advanced encryption – business live",
-      "link": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
-      "summary": "Coalition of companies including Anthropic, Microsoft and OpenAI call on organisations to implement advanced encryption across their systems ‘as soon as possible’ This week, the National Security Agency told operators of national security systems to accelerate their move to post-",
-      "date": "2026-12-03T13:19:33+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "New York put a moratorium on datacenters. A huge project may get built beside an Indigenous community anyway",
@@ -240,14 +268,6 @@
       "date": "2026-12-03T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "date": "2026-12-03T11:47:35+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -288,14 +308,6 @@
       "date": "2026-12-03T10:54:15+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "date": "2026-12-03T10:52:23+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
@@ -782,7 +794,7 @@
       "link": "https://www.theregister.com/offbeat/2026/12/02/starlink-raises-the-safety-bar-sending-1000-satellites-back-to-earth/5314032",
       "summary": "SpaceX promises an oceanward exit, away from 'populated islands'",
       "date": "2026-12-02T16:46:31+00:00",
-      "image": "https://image.theregister.com/?imageId=5238177&width=800",
+      "image": "https://image.theregister.com/?imageId=257630&width=800",
       "source": "The Register"
     },
     {
@@ -906,14 +918,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Did Anthropic just break encryption? – podcast",
-      "link": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
-      "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from prying eyes. On Monday, details finally emerged around a startling breakthrough in mathematics, and ",
-      "date": "2026-12-02T14:18:23+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "AWS is making Anthropic Claude available on-premises for the first time",
       "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
@@ -936,14 +940,6 @@
       "date": "2026-12-02T13:42:13+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Microsoft will now sell you Copilot without the 365 baggage",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/02/microsoft-will-now-sell-you-copilot-without-the-365-baggage/5313973",
-      "summary": "Standalone business plan starts at $18 per user per month, billed annually, with Google Workspace plugins included",
-      "date": "2026-12-02T13:29:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5230512&width=800",
-      "source": "The Register"
     },
     {
       "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
@@ -1064,14 +1060,6 @@
       "date": "2026-12-02T07:15:18+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-      "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks. The AI-enabled hack that brought down the Department fo",
-      "date": "2026-12-02T07:00:26+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
@@ -2304,14 +2292,6 @@
       "date": "2026-11-23T15:46:18+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "AI Math Proofs Aren't Knowledge Until Someone Explains Them",
-      "link": "https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/",
-      "summary": "From the Four Color Theorem to OpenAI's October 2026 claims, why computer-checked proofs still need people to explain, test, and extend them. The post AI Math Proofs Aren't Knowledge Until Someone Explains Them appeared first on Towards Data Science .",
-      "date": "2026-11-23T15:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
