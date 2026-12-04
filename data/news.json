@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:50:22.410641+00:00",
+  "updated": "2026-12-04T12:06:42.990378+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -127,6 +127,14 @@
   ],
   "items": [
     {
+      "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
+      "link": "https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/",
+      "summary": "How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts. The post QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts appeared first on Towards Data Science .",
+      "date": "2026-12-04T12:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
       "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
       "link": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
       "summary": "Free ebook library says it fixed the damage in three days, but is still waiting for its university host to give it the all-clear",
@@ -213,6 +221,14 @@
       "date": "2026-12-04T09:02:39+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Reframing reality",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real wor",
+      "date": "2026-12-04T08:26:16+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
@@ -533,14 +549,6 @@
       "date": "2026-12-03T20:55:47+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthr",
-      "date": "2026-12-03T20:36:15+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "CPU collab releases sovereign server for European AI",
@@ -2269,14 +2277,6 @@
       "date": "2026-11-24T12:00:03+00:00",
       "image": "https://spectrum.ieee.org/media-library/three-college-students-posing-together-in-front-of-a-whiteboard-covered-in-writing-from-various-sheng-dialects.jpg?id=68751313&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "How to Calculate and Operationalize Customer Lifetime Value",
-      "link": "https://towardsdatascience.com/how-to-calculate-and-operationalize-customer-lifetime-value/",
-      "summary": "For analysts and commercial leaders: how cohort churn, BTYD models, and behavioral segments turn CLV from a board-deck KPI into daily decisions. The post How to Calculate and Operationalize Customer Lifetime Value appeared first on Towards Data Science .",
-      "date": "2026-11-24T12:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Searching for distant planets with Astra",
