@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T00:05:25.509327+00:00",
+  "updated": "2026-12-04T00:20:23.102396+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,7 +40,7 @@
   ],
   "trending": [
     {
-      "count": 4,
+      "count": 3,
       "title": "datasette-charts 0.5a0",
       "date": "2026-11-28T02:50:55+00:00",
       "sources": [
@@ -61,11 +61,6 @@
           "source": "Simon Willison",
           "title": "datasette-charts 0.3a0",
           "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "datasette-charts 0.2a1",
-          "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/"
         }
       ]
     },
@@ -132,9 +127,49 @@
   ],
   "items": [
     {
+      "title": "Why people see totally different social media comments",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "date": "2026-12-04T00:14:54+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "date": "2026-12-04T00:14:12+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Show HN: Collect and triage feedback from users and AI agents",
+      "link": "https://mostlovedproduct.com/",
+      "summary": "Hey HN! AI is changing the relationship people have with products. First, as vibe coding solutions become more accessible, people expect having direct and responsive input into the products they use. Second, as AI uses more products on behalf of users, people have less direct int",
+      "date": "2026-12-04T00:12:06+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label colu",
+      "date": "2026-12-03T23:59:21+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotli",
+      "date": "2026-12-03T23:53:06+00:00",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg",
+      "source": "NVIDIA Blog"
+    },
+    {
       "title": "Why Salesforce stopped reporting AI revenue",
       "link": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
-      "summary": "Article URL: https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue Comments URL: https://news.ycombinator.com/item?id=50754226 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue Comments URL: https://news.ycombinator.com/item?id=50754226 Points: 3 # Comments: 1",
       "date": "2026-12-03T23:49:30+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -318,7 +353,7 @@
     {
       "title": "AI Agents Enable Mass Profiling",
       "link": "https://arxiv.org/abs/2612.02638",
-      "summary": "Article URL: https://arxiv.org/abs/2612.02638 Comments URL: https://news.ycombinator.com/item?id=50753414 Points: 2 # Comments: 1",
+      "summary": "Article URL: https://arxiv.org/abs/2612.02638 Comments URL: https://news.ycombinator.com/item?id=50753414 Points: 3 # Comments: 1",
       "date": "2026-12-03T22:29:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -454,7 +489,7 @@
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 205 # Comments: 164",
+      "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 209 # Comments: 175",
       "date": "2026-12-03T20:58:47+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -556,12 +591,12 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "link": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
-      "summary": "Article URL: https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/ Comments URL: https://news.ycombinator.com/item?id=50751347 Points: 6 # Comments: 2",
-      "date": "2026-12-03T19:43:11+00:00",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "summary": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie o",
+      "date": "2026-12-03T19:04:57+00:00",
       "image": "",
-      "source": "Hacker News AI"
+      "source": "Simon Willison"
     },
     {
       "title": "China seeks to regulate relationships between humans and robots",
@@ -1452,14 +1487,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-      "date": "2026-12-02T13:00:00+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "AI reveals why deadly brain cancer may be so difficult to stop",
       "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
       "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
@@ -1530,14 +1557,6 @@
       "date": "2026-12-02T06:25:46+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "date": "2026-12-02T04:40:45+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png",
-      "source": "BBC Technology"
     },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
@@ -1857,14 +1876,6 @@
       "summary": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally",
       "date": "2026-12-01T10:00:02+00:00",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/quantum-computing-groq-3-lpx.jpg",
-      "source": "NVIDIA Blog"
-    },
-    {
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "summary": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The lates",
-      "date": "2026-12-01T10:00:02+00:00",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/nvidia-dgx-spark-station-nv-blog-1280x680-1.jpg",
       "source": "NVIDIA Blog"
     },
     {
@@ -2372,14 +2383,6 @@
       "source": "Ars Technica AI"
     },
     {
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbo",
-      "date": "2026-11-24T16:53:59+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "I Built a Bayesian Neural Network From One Neuron and Football Shots",
       "link": "https://towardsdatascience.com/i-built-a-bayesian-neural-network-from-one-neuron-and-football-shots/",
       "summary": "Gaussian weights, the reparameterisation trick, and Monte Carlo sampling turn a single sigmoid neuron into a Bayesian expected-goals model on StatsBomb data. The post I Built a Bayesian Neural Network From One Neuron and Football Shots appeared first on Towards Data Science .",
@@ -2450,14 +2453,6 @@
       "date": "2026-11-24T11:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "datasette-charts 0.2a1",
-      "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-      "summary": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens it with the suggestions collapsed for that visit. On table pages the panel now sits below the \"4,235 rows where country =",
-      "date": "2026-11-24T06:07:19+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "IBM quantum computer solves problem classical computers can’t in just 15 minutes",
