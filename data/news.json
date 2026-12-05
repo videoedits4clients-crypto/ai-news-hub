@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:51:28.530426+00:00",
+  "updated": "2026-12-05T15:05:59.255338+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -141,6 +141,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
+      "link": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
+      "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%. The post Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases appeared first on Towards Data Science .",
+      "date": "2026-12-05T15:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent y",
+      "date": "2026-12-05T14:09:12+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "AI notetakers are spreading at work. The legal risks are growing",
       "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
@@ -1164,14 +1180,6 @@
       "date": "2026-12-03T16:27:49+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing t",
-      "date": "2026-12-03T16:24:27+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
@@ -2252,14 +2260,6 @@
       "date": "2026-11-25T12:00:28+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans",
-      "link": "https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/",
-      "summary": "Using Han and Kim's Chatbot Arena data, GPT-6 Luna and Claude Haiku 4.5 were tested as a panel, and Haiku alone matched users on 22 of 23 clear matchups. The post A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans appeared first on Towards Data Science .",
-      "date": "2026-11-25T12:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
