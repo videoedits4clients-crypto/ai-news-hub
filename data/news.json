@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:21:03.849247+00:00",
+  "updated": "2026-12-05T20:36:24.180871+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -143,20 +143,36 @@
   ],
   "items": [
     {
+      "title": "Shafi Goldwasser: In the age of AI, we need more cryptography, not less",
+      "link": "https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/",
+      "summary": "Article URL: https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/ Comments URL: https://news.ycombinator.com/item?id=50777553 Points: 1 # Comments: 0",
+      "date": "2026-12-05T20:35:07+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI points researchers to novel coronaviruses in museum's frozen bats",
+      "link": "https://www.ou.edu/news/articles/2026/december/ai-novel-coronaviruses-museums-frozen-bats",
+      "summary": "Article URL: https://www.ou.edu/news/articles/2026/december/ai-novel-coronaviruses-museums-frozen-bats Comments URL: https://news.ycombinator.com/item?id=50777469 Points: 1 # Comments: 0",
+      "date": "2026-12-05T20:26:48+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date": "2026-12-05T20:22:40+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "Show HN: Status Pane – steer your AI agent's plan in real-time via terminal pane",
       "link": "https://github.com/naorlov/status-pane",
       "summary": "I was tired of constantly forgetting what my coding agent does now and will do later, so I extracted that into separate simple planning and status pane. Works from the box with Rex, iTerm and others are coming Comments URL: https://news.ycombinator.com/item?id=50777205 Points: 1 ",
       "date": "2026-12-05T19:55:52+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed the",
-      "date": "2026-12-05T19:52:40+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Praxis AI – an AI gateway. Composable by design",
@@ -177,7 +193,7 @@
     {
       "title": "Ask HN: Why aren't we also seeing major AI breakthroughs from Chinese models?",
       "link": "https://news.ycombinator.com/item?id=50776838",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50776838 Points: 4 # Comments: 4",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50776838 Points: 5 # Comments: 5",
       "date": "2026-12-05T19:17:10+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -201,7 +217,7 @@
     {
       "title": "AI is to academic research what the tractor was to farming",
       "link": "https://lemire.me/blog/2026/12/05/smaller-teams-will-win/",
-      "summary": "Article URL: https://lemire.me/blog/2026/12/05/smaller-teams-will-win/ Comments URL: https://news.ycombinator.com/item?id=50776770 Points: 7 # Comments: 1",
+      "summary": "Article URL: https://lemire.me/blog/2026/12/05/smaller-teams-will-win/ Comments URL: https://news.ycombinator.com/item?id=50776770 Points: 8 # Comments: 1",
       "date": "2026-12-05T19:11:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -355,22 +371,6 @@
       "link": "https://www.youtube.com/watch?v=NadOCVWr05Y",
       "summary": "Article URL: https://www.youtube.com/watch?v=NadOCVWr05Y Comments URL: https://news.ycombinator.com/item?id=50775620 Points: 1 # Comments: 0",
       "date": "2026-12-05T17:19:44+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Cloudflare CEO Warns of AI Encryption Risks as Eight Tech Giants Urge Upgrades",
-      "link": "https://www.ibtimes.co.uk/cloudflare-post-quantum-cryptography-transition-2027-1836788",
-      "summary": "Article URL: https://www.ibtimes.co.uk/cloudflare-post-quantum-cryptography-transition-2027-1836788 Comments URL: https://news.ycombinator.com/item?id=50775520 Points: 2 # Comments: 0",
-      "date": "2026-12-05T17:06:44+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
-      "link": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
-      "summary": "Article URL: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/ Comments URL: https://news.ycombinator.com/item?id=50775498 Points: 38 # Comments: 3",
-      "date": "2026-12-05T17:04:27+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1399,6 +1399,14 @@
       "source": "BBC Technology"
     },
     {
+      "title": "LinkedIn still has a ton of AI posts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility",
+      "date": "2026-12-03T17:30:05+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
       "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
       "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
       "summary": "Generative AI",
@@ -1589,14 +1597,6 @@
       "date": "2026-12-03T05:01:31+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "date": "2026-12-03T02:10:36+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
