@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:50:39.502565+00:00",
+  "updated": "2026-12-06T15:06:28.713471+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -143,9 +143,17 @@
   ],
   "items": [
     {
+      "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+      "link": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+      "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput. The post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science .",
+      "date": "2026-12-06T15:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
       "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
       "link": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
-      "summary": "Article URL: https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written Comments URL: https://news.ycombinator.com/item?id=50784070 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written Comments URL: https://news.ycombinator.com/item?id=50784070 Points: 5 # Comments: 0",
       "date": "2026-12-06T14:30:42+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -2403,14 +2411,6 @@
       "link": "https://towardsdatascience.com/shuffle-the-questions-to-catch-an-llm-that-memorized-its-benchmark/",
       "summary": "Two short Python functions and a free Colab GPU score a model in about half an hour; a z above 3 merits a look, while a near-zero score is more of a shrug. The post Shuffle the Questions to Catch an LLM That Memorized Its Benchmark appeared first on Towards Data Science .",
       "date": "2026-11-26T14:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
-    },
-    {
-      "title": "How to Map USGS Earthquake Data from 2015 to 2025 in Python",
-      "link": "https://towardsdatascience.com/how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python/",
-      "summary": "A project that pulls M2.5+ events from the USGS API, cleans them in Pandas, and maps, clusters, and flags anomalies with Cartopy, Folium, and DBSCAN. The post How to Map USGS Earthquake Data from 2015 to 2025 in Python appeared first on Towards Data Science .",
-      "date": "2026-11-26T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
     },
