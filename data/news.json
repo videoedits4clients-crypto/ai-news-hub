@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:36:31.473520+00:00",
+  "updated": "2026-12-07T14:48:34.864001+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -123,12 +123,36 @@
   ],
   "items": [
     {
+      "title": "Tech workers say AI means more work, more stress",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817 Comments URL: https://news.ycombinator.com/item?id=50795836 Points: 1 # Comments: 0",
+      "date": "2026-12-07T14:47:05+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "summary": "Article URL: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban Comments URL: https://news.ycombinator.com/item?id=50795781 Points: 2 # Comments: 0",
+      "date": "2026-12-07T14:40:50+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
       "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
       "summary": "SpaceX and Tesla ended potential merger talks after their special committees failed to agree on terms, including valuation.",
       "date": "2026-12-07T14:29:35+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "date": "2026-12-07T14:27:44+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+      "source": "Ars Technica AI"
     },
     {
       "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
@@ -203,12 +227,12 @@
       "source": "IEEE Spectrum AI"
     },
     {
-      "title": "Tech workers say AI means more work, more stress",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
-      "summary": "TechEquity survey finds productivity pressures mounting without the promised efficiency gains",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
       "date": "2026-12-07T14:00:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5314821&width=800",
-      "source": "The Register"
+      "image": "",
+      "source": "TechCrunch AI"
     },
     {
       "title": "pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds",
@@ -409,22 +433,6 @@
       "date": "2026-12-07T11:21:08+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "Toward a university AI testing station",
-      "link": "https://hollisrobbinsanecdotal.substack.com/p/toward-university-ai-testing-stations",
-      "summary": "Article URL: https://hollisrobbinsanecdotal.substack.com/p/toward-university-ai-testing-stations Comments URL: https://news.ycombinator.com/item?id=50793862 Points: 1 # Comments: 0",
-      "date": "2026-12-07T11:15:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: CO2 – Incremental computation for AI agents",
-      "link": "https://github.com/Bhanuj-AI/context-coherence",
-      "summary": "Incremental computation and context coherence for AI agents Comments URL: https://news.ycombinator.com/item?id=50793841 Points: 2 # Comments: 0",
-      "date": "2026-12-07T11:13:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "A TV channel where I’m the star? Great, as long as it’s not based on my actual life",
@@ -1487,14 +1495,6 @@
       "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
       "date": "2026-12-03T19:59:55+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "date": "2026-12-03T19:52:11+00:00",
       "image": "",
       "source": "TechCrunch AI"
     },
@@ -2611,14 +2611,6 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "date": "2026-11-23T15:46:18+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2301328096-1024x648.jpg",
-      "source": "Ars Technica AI"
-    },
-    {
       "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab’s AI science benchmark",
       "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/",
       "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. Subscribe now Chinese researchers optimize Huawei chips with a kernel improvement benchmark:…AscendGYM will help China do its own form of RSI…Researchers with th",
@@ -3321,6 +3313,14 @@
       "date": "2026-10-26T01:42:48+00:00",
       "image": "",
       "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
+      "link": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
+      "summary": "#20",
+      "date": "2026-10-25T11:49:00+00:00",
+      "image": "",
+      "source": "Interconnects"
     }
   ]
 }
