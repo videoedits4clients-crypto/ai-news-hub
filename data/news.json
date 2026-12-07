@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:54:07.374321+00:00",
+  "updated": "2026-12-07T15:06:25.099001+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "OpenAI boss says US govt wants closer ties with AI firms over security risks",
+      "date": "2026-12-07T14:59:22+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "OpenAI boss says US govt wants closer ties with AI firms over security risks",
+          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "Quoting Joint statement from OpenAI and Anthropic",
@@ -123,9 +144,33 @@
   ],
   "items": [
     {
+      "title": "OpenAI boss says US govt wants closer ties with AI firms over security risks",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero",
+      "summary": "Article URL: https://www.bbc.co.uk/news/articles/c60mdjxzvrero Comments URL: https://news.ycombinator.com/item?id=50795999 Points: 1 # Comments: 0",
+      "date": "2026-12-07T14:59:22+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Anthropic CEO says US should only pause AI development if China does too",
+      "link": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+      "summary": "Article URL: https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/ Comments URL: https://news.ycombinator.com/item?id=50795971 Points: 2 # Comments: 0",
+      "date": "2026-12-07T14:57:22+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Adults have struggled to set rules for AI in school. These teens figured it out",
+      "link": "https://www.npr.org/2026/07/30/nx-s1-5853571/students-set-ai-policy",
+      "summary": "Article URL: https://www.npr.org/2026/07/30/nx-s1-5853571/students-set-ai-policy Comments URL: https://news.ycombinator.com/item?id=50795938 Points: 1 # Comments: 0",
+      "date": "2026-12-07T14:55:02+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Tech workers say AI means more work, more stress",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817",
-      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817 Comments URL: https://news.ycombinator.com/item?id=50795836 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817 Comments URL: https://news.ycombinator.com/item?id=50795836 Points: 3 # Comments: 0",
       "date": "2026-12-07T14:47:05+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -149,7 +194,7 @@
     {
       "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
       "link": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-      "summary": "Article URL: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban Comments URL: https://news.ycombinator.com/item?id=50795781 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban Comments URL: https://news.ycombinator.com/item?id=50795781 Points: 3 # Comments: 0",
       "date": "2026-12-07T14:40:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -325,7 +370,7 @@
     {
       "title": "Ask HN: Why Can't LibreOffice Calc Catchup with MS-Excel in a Month with AI?",
       "link": "https://news.ycombinator.com/item?id=50794556",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50794556 Points: 4 # Comments: 0",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50794556 Points: 5 # Comments: 0",
       "date": "2026-12-07T12:41:32+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -409,30 +454,6 @@
       "date": "2026-12-07T11:38:17+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "E2M: Teaching AI agents to organize memory by topic instead of rigid chunks",
-      "link": "https://arxiv.org/abs/2612.05645",
-      "summary": "Article URL: https://arxiv.org/abs/2612.05645 Comments URL: https://news.ycombinator.com/item?id=50793967 Points: 1 # Comments: 0",
-      "date": "2026-12-07T11:32:38+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Nemo – AI agents that test your web app like a human, inside YAML E2E tests",
-      "link": "https://github.com/miroslaws8/nemo",
-      "summary": "Article URL: https://github.com/miroslaws8/nemo Comments URL: https://news.ycombinator.com/item?id=50793933 Points: 1 # Comments: 0",
-      "date": "2026-12-07T11:28:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Plumes – AI-text detector and rewriter",
-      "link": "https://plumes.dev/",
-      "summary": "Hi HN! Comments URL: https://news.ycombinator.com/item?id=50793927 Points: 2 # Comments: 0",
-      "date": "2026-12-07T11:27:29+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -3321,14 +3342,6 @@
       "date": "2026-10-26T01:42:48+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "link": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
-      "summary": "#20",
-      "date": "2026-10-25T11:49:00+00:00",
-      "image": "",
-      "source": "Interconnects"
     }
   ]
 }
