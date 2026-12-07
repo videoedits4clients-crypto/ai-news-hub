@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:06:23.004112+00:00",
+  "updated": "2026-12-07T17:20:25.454851+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -122,6 +122,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "link": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "summary": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fostering its open source community, and advocating for its lo",
+      "date": "2026-12-07T17:06:43+00:00",
+      "image": "",
+      "source": "Meta AI Engineering"
+    },
     {
       "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
       "link": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
@@ -1105,14 +1113,6 @@
       "date": "2026-12-04T17:11:26+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-      "link": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-      "summary": "Three-month deadline set to raise resilience of web infrastructure",
-      "date": "2026-12-04T17:02:00+00:00",
-      "image": "https://image.theregister.com/?imageId=258201&width=800",
-      "source": "The Register"
     },
     {
       "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
@@ -2867,14 +2867,6 @@
       "source": "Meta AI Engineering"
     },
     {
-      "title": "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale",
-      "link": "https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/",
-      "summary": "Triton Low-Level Extensions (TLX), is an extension to Triton that helps engineers optimize GPU performance while preserving Triton’s productive programming model. TLX introduces explicit warp-group and cluster-level orchestration, letting developers adopt new hardware capabilitie",
-      "date": "2026-11-10T16:59:31+00:00",
-      "image": "",
-      "source": "Meta AI Engineering"
-    },
-    {
       "title": "Gemini 4 Carbon is now available",
       "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "summary": "",
@@ -3321,6 +3313,14 @@
       "date": "2026-10-12T12:30:39+00:00",
       "image": "",
       "source": "Import AI"
+    },
+    {
+      "title": "I expect rapid progress but not towards general superintelligence",
+      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
+      "date": "2026-10-09T21:33:47+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
+      "source": "Interconnects"
     }
   ]
 }
