@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:36:32.089707+00:00",
+  "updated": "2026-12-08T18:50:28.846157+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -188,14 +188,22 @@
       "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
       "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
       "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "date": "2026-12-08T18:25:40+00:00",
+      "date": "2026-12-08T18:44:42+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
     {
+      "title": "Show HN: Connect AI agents to iMessage from your iPhone, no Mac needed",
+      "link": "https://misento.app/agents",
+      "summary": "I made Misento, an iPhone app that connects agents like ChatGPT, Claude, and Muse to your iMessages without having to run a Mac. How it works: Misento imports your messages on the iPhone via a shortcut, then you add https://mcp.misento.app as a connector to your agent. The chats ",
+      "date": "2026-12-08T18:37:01+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "John Carmack: I am genuinely curious about anti-AI motivations",
       "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 2 # Comments: 0",
       "date": "2026-12-08T18:25:27+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -459,7 +467,7 @@
     {
       "title": "State of AI 2026 by OpenRouter",
       "link": "https://openrouter.ai/state-of-ai/2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 63 # Comments: 17",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 74 # Comments: 26",
       "date": "2026-12-08T17:00:16+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -549,14 +557,6 @@
       "link": "https://news.ycombinator.com/item?id=50810496",
       "summary": "It seems that highly intelligent people would no longer feel the need to use their brain power to contribute to society in a useful way since AI now exceeds human intelligence. For example, it would be more socially acceptable now to become a professional chess player. Do you thi",
       "date": "2026-12-08T16:30:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "OpenAI and Anthropic unveil AI speedometers but no brakes",
-      "link": "https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes",
-      "summary": "Article URL: https://www.afp.com/en/openai-and-anthropic-unveil-ai-speedometers-no-brakes Comments URL: https://news.ycombinator.com/item?id=50810474 Points: 1 # Comments: 0",
-      "date": "2026-12-08T16:29:16+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -823,6 +823,14 @@
       "date": "2026-12-08T08:53:06+00:00",
       "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
       "source": "Wired AI"
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date": "2026-12-08T08:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
     },
     {
       "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
@@ -1095,14 +1103,6 @@
       "date": "2026-12-07T17:52:54+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "DoorDash data haul tops 273M email addresses",
-      "link": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-      "summary": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
-      "date": "2026-12-07T17:42:00+00:00",
-      "image": "https://image.theregister.com/?imageId=234203&width=800",
-      "source": "The Register"
     },
     {
       "title": "Is this what life in wartime looks like? | Brief letters",
@@ -2081,17 +2081,17 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Momentic builds software tests that adapt as products change",
-      "link": "https://openai.com/business/customer-stories/momentic",
-      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "date": "2026-12-02T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
       "date": "2026-12-02T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2689,14 +2689,6 @@
       "source": "ScienceDaily AI"
     },
     {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date": "2026-11-24T00:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
-    },
-    {
       "title": "How Intentful uses dots to make more time for growth",
       "link": "https://openai.com/business/customer-stories/intentful-dots",
       "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
@@ -2708,6 +2700,14 @@
       "title": "How iFood scales coding agents across 15,000 repositories",
       "link": "https://openai.com/business/customer-stories/ifood",
       "summary": "",
+      "date": "2026-11-24T00:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "date": "2026-11-24T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2743,14 +2743,6 @@
       "date": "2026-11-23T14:11:17+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "Connected intelligence for in-house legal",
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "date": "2026-11-23T08:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
     },
     {
       "title": "How to build and maintain an agentic evaluation",
@@ -3383,6 +3375,14 @@
       "date": "2026-10-26T12:31:52+00:00",
       "image": "",
       "source": "Import AI"
+    },
+    {
+      "title": "Tiny magnetic vortices could help computers work more like your brain",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261025073038.htm",
+      "summary": "Scientists have filmed tiny magnetic vortices called skyrmions melting out of an organized lattice for the first time, revealing new ways to manipulate these unusual structures. The breakthrough could help make brain-like computers a reality, potentially enabling dramatically sma",
+      "date": "2026-10-26T10:06:16+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
     }
   ]
 }
