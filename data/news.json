@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:36:27.585020+00:00",
+  "updated": "2026-12-08T05:51:30.544487+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,26 +39,6 @@
     "Towards Data Science"
   ],
   "trending": [
-    {
-      "count": 2,
-      "title": "Seven key questions about the UK's social media ban for under-16s",
-      "date": "2026-12-07T22:30:14+00:00",
-      "sources": [
-        "BBC Technology"
-      ],
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Seven key questions about the UK's social media ban for under-16s",
-          "link": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "UK social media ban for under-16s to start on 26 May",
-          "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
     {
       "count": 2,
       "title": "datasette-llm 0.3a0",
@@ -237,7 +217,7 @@
     {
       "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
       "link": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
-      "summary": "Article URL: https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4 Comments URL: https://news.ycombinator.com/item?id=50804048 Points: 4 # Comments: 1",
+      "summary": "Article URL: https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4 Comments URL: https://news.ycombinator.com/item?id=50804048 Points: 5 # Comments: 1",
       "date": "2026-12-08T03:55:41+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -321,6 +301,14 @@
       "date": "2026-12-08T01:54:38+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "link": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+      "summary": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+      "date": "2026-12-08T01:44:54+00:00",
+      "image": "https://image.theregister.com/?imageId=5315184&width=800",
+      "source": "The Register"
     },
     {
       "title": "LightGBM refused AI contributions so we forked it and made it 27x faster",
@@ -467,7 +455,7 @@
       "source": "BBC Technology"
     },
     {
-      "title": "UK social media ban for under-16s to start on 26 May",
+      "title": "Social media to be banned for under-16s from May",
       "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
       "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
       "date": "2026-12-07T22:30:03+00:00",
@@ -3353,14 +3341,6 @@
       "date": "2026-10-25T11:49:00+00:00",
       "image": "",
       "source": "Interconnects"
-    },
-    {
-      "title": "Bringing foundational models to the front lines of TB screening",
-      "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-      "summary": "Generative AI",
-      "date": "2026-10-23T18:51:33+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
-      "source": "Google Research"
     }
   ]
 }
