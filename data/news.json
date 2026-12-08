@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:11:25.247906+00:00",
+  "updated": "2026-12-08T15:20:46.792311+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,6 +41,27 @@
   "trending": [
     {
       "count": 2,
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "date": "2026-12-08T15:07:35+00:00",
+      "sources": [
+        "CNBC Technology",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "CNBC Technology",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
       "date": "2026-12-08T14:52:05+00:00",
       "sources": [
@@ -77,27 +98,6 @@
           "source": "Hacker News AI",
           "title": "Introducing OpenLune: AI Development Environments as Code",
           "link": "https://dominik.info/blog/introducing-openlune"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "date": "2026-12-08T14:40:53+00:00",
-      "sources": [
-        "CNBC Technology",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-          "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
         }
       ]
     },
@@ -205,6 +205,14 @@
   ],
   "items": [
     {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "date": "2026-12-08T15:07:35+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Show HN: Clanker-mail – Self hosted email inboxes for AI agents on Cloudflare",
       "link": "https://github.com/kobbe-dev/clanker-mail",
       "summary": "clanker-mail gives agents their own email address and inbox. It's one Cloudflare worker with a sqlite durable object for the mailbox, and R2 for raw mail, HTML and attachments. Use it via skill + CLI or MCP. Useful for things such as: - Let agents send emails to yourself or send/",
@@ -251,14 +259,6 @@
       "date": "2026-12-08T14:42:53+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-      "date": "2026-12-08T14:40:53+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Has AI changed how much you enjoy building software?",
@@ -455,7 +455,7 @@
     {
       "title": "AI Safety Can't Wait",
       "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50808212 Points: 4 # Comments: 1",
+      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50808212 Points: 5 # Comments: 1",
       "date": "2026-12-08T13:46:58+00:00",
       "image": "",
       "source": "Hacker News AI"
