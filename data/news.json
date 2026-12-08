@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:36:36.241838+00:00",
+  "updated": "2026-12-08T11:51:12.513549+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+      "date": "2026-12-08T11:35:34+00:00",
+      "sources": [
+        "The Guardian AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "The Verge AI",
+          "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "link": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "datasette-llm 0.3a0",
@@ -143,10 +164,10 @@
   ],
   "items": [
     {
-      "title": "Analysis of migrating CSS using AI",
-      "link": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
-      "summary": "Article URL: https://garden.bradwoods.io/notes/ai/css-migration-using-ai Comments URL: https://news.ycombinator.com/item?id=50806835 Points: 1 # Comments: 0",
-      "date": "2026-12-08T11:18:17+00:00",
+      "title": "Age Restrictions for AI",
+      "link": "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html",
+      "summary": "Article URL: https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html Comments URL: https://news.ycombinator.com/item?id=50806962 Points: 1 # Comments: 1",
+      "date": "2026-12-08T11:38:39+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -154,9 +175,33 @@
       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
       "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
       "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "date": "2026-12-08T11:17:32+00:00",
+      "date": "2026-12-08T11:35:44+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and",
+      "date": "2026-12-08T11:35:34+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "The U.S. economy is running hot, and it's not all due to AI",
+      "link": "https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/",
+      "summary": "Article URL: https://fortune.com/2026/12/07/us-economic-growth-gdp-drivers-ai-buildout-federal-budget-deficit-mediare-social-security/ Comments URL: https://news.ycombinator.com/item?id=50806926 Points: 3 # Comments: 0",
+      "date": "2026-12-08T11:32:36+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Analysis of migrating CSS using AI",
+      "link": "https://garden.bradwoods.io/notes/ai/css-migration-using-ai",
+      "summary": "Article URL: https://garden.bradwoods.io/notes/ai/css-migration-using-ai Comments URL: https://news.ycombinator.com/item?id=50806835 Points: 1 # Comments: 0",
+      "date": "2026-12-08T11:18:17+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
@@ -281,7 +326,7 @@
     {
       "title": "Taking down Huang was about his support for open-weight AI",
       "link": "https://twitter.com/esrtweet/status/2129681978777600207",
-      "summary": "Article URL: https://twitter.com/esrtweet/status/2129681978777600207 Comments URL: https://news.ycombinator.com/item?id=50805534 Points: 4 # Comments: 2",
+      "summary": "Article URL: https://twitter.com/esrtweet/status/2129681978777600207 Comments URL: https://news.ycombinator.com/item?id=50805534 Points: 5 # Comments: 2",
       "date": "2026-12-08T08:04:41+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -387,22 +432,6 @@
       "link": "https://emeraldbook.org/news/dec-0526-2/",
       "summary": "Article URL: https://emeraldbook.org/news/dec-0526-2/ Comments URL: https://news.ycombinator.com/item?id=50804845 Points: 3 # Comments: 1",
       "date": "2026-12-08T06:10:19+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Hook and Cliff – which AI short-drama story lanes are growing this week",
-      "link": "https://www.hookandcliff.com",
-      "summary": "Article URL: https://www.hookandcliff.com Comments URL: https://news.ycombinator.com/item?id=50804624 Points: 1 # Comments: 0",
-      "date": "2026-12-08T05:31:12+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Can AI make mathematics more human?",
-      "link": "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
-      "summary": "Article URL: https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/ Comments URL: https://news.ycombinator.com/item?id=50804600 Points: 3 # Comments: 0",
-      "date": "2026-12-08T05:26:32+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1501,14 +1530,6 @@
       "date": "2026-12-04T14:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real wor",
-      "date": "2026-12-04T13:20:48+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts",
