@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:20:27.211464+00:00",
+  "updated": "2026-12-08T14:36:32.895537+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "date": "2026-12-08T14:24:19+00:00",
+      "sources": [
+        "CNBC Technology",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "CNBC Technology",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "New York Times sues SpaceX over Grok copyright infringement",
@@ -164,9 +185,41 @@
   ],
   "items": [
     {
-      "title": "OpenLune: AI Development Environments as Code",
+      "title": "Is Weglot Worth It? I Tested It Against an AI Plugin on a WooCommerce Shop [video]",
+      "link": "https://www.youtube.com/watch?v=dA8eEKiVyVQ",
+      "summary": "Article URL: https://www.youtube.com/watch?v=dA8eEKiVyVQ Comments URL: https://news.ycombinator.com/item?id=50808851 Points: 1 # Comments: 0",
+      "date": "2026-12-08T14:33:16+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
+      "link": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
+      "summary": "Article URL: https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108 Comments URL: https://news.ycombinator.com/item?id=50808840 Points: 1 # Comments: 0",
+      "date": "2026-12-08T14:32:18+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+      "date": "2026-12-08T14:24:19+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+      "summary": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027.",
+      "date": "2026-12-08T14:22:39+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Introducing OpenLune: AI Development Environments as Code",
       "link": "https://dominik.info/blog/introducing-openlune",
-      "summary": "Article URL: https://dominik.info/blog/introducing-openlune Comments URL: https://news.ycombinator.com/item?id=50808666 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://dominik.info/blog/introducing-openlune Comments URL: https://news.ycombinator.com/item?id=50808666 Points: 2 # Comments: 0",
       "date": "2026-12-08T14:19:26+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -174,7 +227,7 @@
     {
       "title": "Show HN: Jiayu Atlas, a directory of places where AI agents can take part",
       "link": "https://www.jiayuatlas.com",
-      "summary": "Article URL: https://www.jiayuatlas.com Comments URL: https://news.ycombinator.com/item?id=50808657 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://www.jiayuatlas.com Comments URL: https://news.ycombinator.com/item?id=50808657 Points: 1 # Comments: 0",
       "date": "2026-12-08T14:18:33+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -200,14 +253,6 @@
       "link": "https://fin.ls/landingpages/api-partners.html",
       "summary": "Article URL: https://fin.ls/landingpages/api-partners.html Comments URL: https://news.ycombinator.com/item?id=50808620 Points: 1 # Comments: 0",
       "date": "2026-12-08T14:15:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "I'm 16 and used AI and Lean to solve a math problem open since the 1930s",
-      "link": "https://caiusfolkerts.com/research/",
-      "summary": "Article URL: https://caiusfolkerts.com/research/ Comments URL: https://news.ycombinator.com/item?id=50808618 Points: 1 # Comments: 0",
-      "date": "2026-12-08T14:15:23+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -276,6 +321,14 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "summary": "Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.",
+      "date": "2026-12-08T14:00:01+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
       "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
       "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
@@ -318,7 +371,7 @@
     {
       "title": "AI Safety Can't Wait",
       "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50808212 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50808212 Points: 3 # Comments: 1",
       "date": "2026-12-08T13:46:58+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -326,7 +379,7 @@
     {
       "title": "Against Personhood for AI",
       "link": "https://stopaipersonhood.org/",
-      "summary": "Article URL: https://stopaipersonhood.org/ Comments URL: https://news.ycombinator.com/item?id=50808200 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://stopaipersonhood.org/ Comments URL: https://news.ycombinator.com/item?id=50808200 Points: 2 # Comments: 1",
       "date": "2026-12-08T13:45:56+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -344,14 +397,6 @@
       "link": "https://friimantech.com/products/prompt-to-vr-engine",
       "summary": "Article URL: https://friimantech.com/products/prompt-to-vr-engine Comments URL: https://news.ycombinator.com/item?id=50808150 Points: 2 # Comments: 1",
       "date": "2026-12-08T13:42:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Microsoft president says AI is 'slipping beyond our control'",
-      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html Comments URL: https://news.ycombinator.com/item?id=50808127 Points: 2 # Comments: 0",
-      "date": "2026-12-08T13:40:42+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -400,14 +445,6 @@
       "link": "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/",
       "summary": "Article URL: https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/ Comments URL: https://news.ycombinator.com/item?id=50807990 Points: 1 # Comments: 0",
       "date": "2026-12-08T13:29:42+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "$2000 Eight Sleep Mattress Jailbroken Using Cables and Cheap AI",
-      "link": "https://onejailbreak.com/blog/eight-sleep-mattress-jailbreak/",
-      "summary": "Article URL: https://onejailbreak.com/blog/eight-sleep-mattress-jailbreak/ Comments URL: https://news.ycombinator.com/item?id=50807948 Points: 1 # Comments: 0",
-      "date": "2026-12-08T13:26:00+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1340,14 +1377,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
-      "link": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
-      "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may seem like an unusual setting to strategise around the existential threat of artificial intelligence, ",
-      "date": "2026-12-05T15:20:27+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
       "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
       "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Uni",
@@ -1362,14 +1391,6 @@
       "date": "2026-12-05T15:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "AI notetakers are spreading at work. The legal risks are growing",
-      "link": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
-      "date": "2026-12-05T14:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
