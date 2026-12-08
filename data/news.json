@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:20:28.352384+00:00",
+  "updated": "2026-12-08T17:36:37.996777+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -185,12 +185,52 @@
   ],
   "items": [
     {
+      "title": "Chinese smugglers reroute AI chips through Europe",
+      "link": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0",
+      "summary": "Article URL: https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0 Comments URL: https://news.ycombinator.com/item?id=50811398 Points: 1 # Comments: 0",
+      "date": "2026-12-08T17:30:56+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "LLMs are driving Lisp OS experimentation",
+      "link": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
+      "summary": "Claude and kin lend a hand to computing's more unconventional projects",
+      "date": "2026-12-08T17:30:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315305&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Shatale – A card for AI agents, with an MCP server to try in guest mode",
+      "link": "https://shatale.com/",
+      "summary": "Article URL: https://shatale.com/ Comments URL: https://news.ycombinator.com/item?id=50811231 Points: 2 # Comments: 0",
+      "date": "2026-12-08T17:20:51+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "date": "2026-12-08T17:20:05+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Social media ban will be 'emergency brake' for online harms, government says",
       "link": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
       "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
       "date": "2026-12-08T17:14:28+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5cf/live/673d9800-f327-11f1-9357-3d4f07238939.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "date": "2026-12-08T17:14:00+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
+      "source": "Ars Technica AI"
     },
     {
       "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -219,15 +259,15 @@
     {
       "title": "SQLite AI is joining Akamai",
       "link": "https://blog.sqlite.ai/sqliteai-is-joining-akamai",
-      "summary": "Article URL: https://blog.sqlite.ai/sqliteai-is-joining-akamai Comments URL: https://news.ycombinator.com/item?id=50810989 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://blog.sqlite.ai/sqliteai-is-joining-akamai Comments URL: https://news.ycombinator.com/item?id=50810989 Points: 2 # Comments: 0",
       "date": "2026-12-08T17:05:27+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
     {
-      "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
       "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
       "date": "2026-12-08T17:00:38+00:00",
       "image": "",
       "source": "TechCrunch AI"
@@ -235,7 +275,7 @@
     {
       "title": "State of AI 2026 by OpenRouter",
       "link": "https://openrouter.ai/state-of-ai/2026",
-      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 5 # Comments: 0",
       "date": "2026-12-08T17:00:16+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -255,6 +295,14 @@
       "date": "2026-12-08T17:00:00+00:00",
       "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
       "source": "Wired AI"
+    },
+    {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help",
+      "date": "2026-12-08T17:00:00+00:00",
+      "image": "",
+      "source": "MIT Tech Review"
     },
     {
       "title": "Amazon testing four-legged delivery robots in Austin",
@@ -467,7 +515,7 @@
     {
       "title": "Show HN: IRMind – AI assistant for incident response",
       "link": "https://github.com/ns2switch/irmind",
-      "summary": "Article URL: https://github.com/ns2switch/irmind Comments URL: https://news.ycombinator.com/item?id=50809818 Points: 2 # Comments: 1",
+      "summary": "Article URL: https://github.com/ns2switch/irmind Comments URL: https://news.ycombinator.com/item?id=50809818 Points: 2 # Comments: 2",
       "date": "2026-12-08T15:44:22+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -495,22 +543,6 @@
       "date": "2026-12-08T15:41:08+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Show HN: Tabs On, an automated \"front page\" for AI news, and five other topics",
-      "link": "https://tabson.news/ai",
-      "summary": "My favorite news sites are Techmeme and Political Wire and I’ve been reading them religiously for 15+ years. I wanted a version for more topics, like AI and the economy, and to refine how they work. I combined the best of both into Tabs On. It checks hundreds of news sources ever",
-      "date": "2026-12-08T15:31:57+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Human asked AI to repeat letter A x100: chatbot broke down, made bizarre sounds",
-      "link": "https://twitter.com/antoniotabet/status/2127204056686891244",
-      "summary": "Article URL: https://twitter.com/antoniotabet/status/2127204056686891244 Comments URL: https://news.ycombinator.com/item?id=50809637 Points: 1 # Comments: 1",
-      "date": "2026-12-08T15:30:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
@@ -1033,14 +1065,6 @@
       "source": "Meta AI Engineering"
     },
     {
-      "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
-      "link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
-      "summary": "Warning concerns forged proofs that could unlock fraudulent payments, ordinary wallets remain unaffected",
-      "date": "2026-12-07T16:15:00+00:00",
-      "image": "https://image.theregister.com/?imageId=239887&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
       "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
       "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign agent violations, CBS reported.",
@@ -1415,14 +1439,6 @@
       "date": "2026-12-05T22:49:05+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-      "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "summary": "Investors are anxious to see whether Nvidia CEO Jensen Huang's congressional testimony lines up with the official accounting.",
-      "date": "2026-12-05T21:18:36+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
@@ -2409,14 +2425,6 @@
       "source": "Microsoft Research"
     },
     {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factori",
-      "date": "2026-11-30T16:40:30+00:00",
-      "image": "",
-      "source": "MIT Tech Review"
-    },
-    {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "summary": "",
@@ -2622,14 +2630,6 @@
       "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
       "date": "2026-11-24T17:34:34+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg",
-      "source": "Ars Technica AI"
-    },
-    {
-      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-      "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-      "date": "2026-11-24T14:56:50+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-1024x648.jpg",
       "source": "Ars Technica AI"
     },
     {
