@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T00:19:53.409522+00:00",
+  "updated": "2026-12-09T00:36:23.333480+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -171,12 +171,52 @@
   ],
   "items": [
     {
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+      "date": "2026-12-09T00:23:14+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
       "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
       "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
       "date": "2026-12-09T00:10:51+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "AI-based antitrust suit filed against nation's largest health insurers",
+      "link": "https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/",
+      "summary": "Article URL: https://www.courthousenews.com/ai-based-antitrust-suit-filed-against-nations-largest-health-insurers/ Comments URL: https://news.ycombinator.com/item?id=50816633 Points: 3 # Comments: 0",
+      "date": "2026-12-09T00:10:05+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: CrawlCheck – free check of what AI crawlers get from your site",
+      "link": "https://crawlcheck.io/",
+      "summary": "Article URL: https://crawlcheck.io/ Comments URL: https://news.ycombinator.com/item?id=50816631 Points: 1 # Comments: 0",
+      "date": "2026-12-09T00:09:58+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Harness engineering patterns for building with AI coding tools",
+      "link": "https://www.jereme.net/writings/harness-engineering-patterns",
+      "summary": "Article URL: https://www.jereme.net/writings/harness-engineering-patterns Comments URL: https://news.ycombinator.com/item?id=50816629 Points: 1 # Comments: 0",
+      "date": "2026-12-09T00:09:23+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Satya Nadella calls for AI regulations",
+      "link": "https://twitter.com/satyanadella/status/2130308889682063790",
+      "summary": "Article URL: https://twitter.com/satyanadella/status/2130308889682063790 Comments URL: https://news.ycombinator.com/item?id=50816615 Points: 4 # Comments: 1",
+      "date": "2026-12-09T00:07:32+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "A resurgence for the soap that grows on trees",
@@ -189,7 +229,7 @@
     {
       "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
       "link": "https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/",
-      "summary": "Article URL: https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/ Comments URL: https://news.ycombinator.com/item?id=50816516 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.poynter.org/reporting-editing/2026/mcclatchy-forces-journalists-use-ai-summaries/ Comments URL: https://news.ycombinator.com/item?id=50816516 Points: 6 # Comments: 1",
       "date": "2026-12-08T23:56:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -205,7 +245,7 @@
     {
       "title": "An open letter to the people building advanced AI",
       "link": "https://whatsyourredline.ai/",
-      "summary": "Article URL: https://whatsyourredline.ai/ Comments URL: https://news.ycombinator.com/item?id=50816455 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://whatsyourredline.ai/ Comments URL: https://news.ycombinator.com/item?id=50816455 Points: 3 # Comments: 0",
       "date": "2026-12-08T23:48:58+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -307,14 +347,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
-      "date": "2026-12-08T22:38:45+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Earshot: speech to text that stays on your device",
       "link": "https://simonwillison.net/2026/Dec/8/earshot/",
       "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so",
@@ -333,7 +365,7 @@
     {
       "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
       "link": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
-      "summary": "Article URL: https://twitter.com/MalwareTechBlog/status/2127499221330960818 Comments URL: https://news.ycombinator.com/item?id=50815648 Points: 10 # Comments: 1",
+      "summary": "Article URL: https://twitter.com/MalwareTechBlog/status/2127499221330960818 Comments URL: https://news.ycombinator.com/item?id=50815648 Points: 11 # Comments: 1",
       "date": "2026-12-08T22:34:12+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -357,7 +389,7 @@
     {
       "title": "Microsoft calls for urgent safety laws, says AI is slipping beyond our control",
       "link": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50815546 Points: 8 # Comments: 1",
+      "summary": "Article URL: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://news.ycombinator.com/item?id=50815546 Points: 9 # Comments: 1",
       "date": "2026-12-08T22:25:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -443,30 +475,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "But Seriously. Re AI. We Want Our Primacy Back",
-      "link": "https://news.ycombinator.com/item?id=50814146",
-      "summary": "I am the roadblock. I am the slow MEAT API holding progress back. And that doesn't feel good. It doesn't feel good anymore. Comments URL: https://news.ycombinator.com/item?id=50814146 Points: 1 # Comments: 0",
-      "date": "2026-12-08T20:31:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Did OpenAI Stop Growing? and What It Means for the AI Trade",
-      "link": "https://www.polymathinvestor.com/p/did-openai-really-stop-growing-and",
-      "summary": "Article URL: https://www.polymathinvestor.com/p/did-openai-really-stop-growing-and Comments URL: https://news.ycombinator.com/item?id=50814052 Points: 1 # Comments: 0",
-      "date": "2026-12-08T20:25:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "I launched an ADHD AI brain-dump app. I'd love your feedback",
-      "link": "https://www.unbog.app",
-      "summary": "Article URL: https://www.unbog.app Comments URL: https://news.ycombinator.com/item?id=50814025 Points: 2 # Comments: 1",
-      "date": "2026-12-08T20:23:43+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
       "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
       "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against o",
@@ -489,14 +497,6 @@
       "date": "2026-12-08T20:08:46+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Nobel Laureate Says AI Companies Are Repeating Mistakes of the Manhattan Project",
-      "link": "https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/",
-      "summary": "Article URL: https://www.404media.co/nuclear-disarmament-nobel-laureate-says-ai-companies-are-repeating-the-mistakes-of-the-manhattan-project/ Comments URL: https://news.ycombinator.com/item?id=50813804 Points: 3 # Comments: 2",
-      "date": "2026-12-08T20:06:47+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
