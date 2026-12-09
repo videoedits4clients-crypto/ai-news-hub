@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:05:53.377838+00:00",
+  "updated": "2026-12-09T14:20:24.420616+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -206,7 +206,31 @@
   ],
   "items": [
     {
-      "title": "Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos",
+      "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "summary": "Article URL: https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/ Comments URL: https://news.ycombinator.com/item?id=50822851 Points: 1 # Comments: 0",
+      "date": "2026-12-09T14:16:39+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Amazon Bee Eclipse Review: $100 AI Note-Taker with Lots of Room for Improvement",
+      "link": "https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/",
+      "summary": "Article URL: https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/ Comments URL: https://news.ycombinator.com/item?id=50822849 Points: 1 # Comments: 0",
+      "date": "2026-12-09T14:16:33+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "link": "https://github.com/yourappspace/yourappspace-mcp",
+      "summary": "Article URL: https://github.com/yourappspace/yourappspace-mcp Comments URL: https://news.ycombinator.com/item?id=50822726 Points: 1 # Comments: 0",
+      "date": "2026-12-09T14:05:34+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos",
       "link": "https://github.com/zoeark-labs/scopelint",
       "summary": "Article URL: https://github.com/zoeark-labs/scopelint Comments URL: https://news.ycombinator.com/item?id=50822678 Points: 1 # Comments: 0",
       "date": "2026-12-09T14:01:45+00:00",
@@ -462,14 +486,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Engineering in the age of AI: evolving into an agent tech lead",
-      "link": "https://thune.io/scribbles/engineering-in-the-age-of-ai",
-      "summary": "Article URL: https://thune.io/scribbles/engineering-in-the-age-of-ai Comments URL: https://news.ycombinator.com/item?id=50821769 Points: 1 # Comments: 0",
-      "date": "2026-12-09T12:27:22+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
       "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
       "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
@@ -484,22 +500,6 @@
       "date": "2026-12-09T12:23:48+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated",
-      "link": "https://dongtanman.kr/en/blog/graduation-chuk",
-      "summary": "Article URL: https://dongtanman.kr/en/blog/graduation-chuk Comments URL: https://news.ycombinator.com/item?id=50821730 Points: 5 # Comments: 0",
-      "date": "2026-12-09T12:22:37+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Why Enterprise AI Projects Struggle to Move from Pilot to Production?",
-      "link": "https://saxon.ai/ai-accelerator/forward-deployed-engineering-services/",
-      "summary": "Article URL: https://saxon.ai/ai-accelerator/forward-deployed-engineering-services/ Comments URL: https://news.ycombinator.com/item?id=50821679 Points: 1 # Comments: 0",
-      "date": "2026-12-09T12:16:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Fed's 'peak hawkishness' faces Trump's disapproval",
@@ -846,14 +846,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "date": "2026-12-08T19:44:47+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg",
-      "source": "Ars Technica AI"
-    },
-    {
       "title": "Amazon testing four-legged delivery robots in Austin",
       "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
       "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
@@ -1054,17 +1046,17 @@
       "source": "NVIDIA Blog"
     },
     {
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
       "date": "2026-12-08T16:00:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
       "date": "2026-12-08T16:00:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
@@ -3404,6 +3396,14 @@
       "date": "2026-10-27T16:01:38+00:00",
       "image": "https://lh3.googleusercontent.com/i7iotPkcMbMubxRzAdriO5wsIsowROonBvjLNnmPbOaRgEb1k4LKTBqay5VrcPpZi0R4il_bYCCsPYQ0Gy_-XbAw66azAGEfE-E6_9Izz5apP0BMJVE=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
+    },
+    {
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "link": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now How math could help alignment:…What the “industrialization of mathematics” means for safety…AI saf",
+      "date": "2026-10-26T12:31:52+00:00",
+      "image": "",
+      "source": "Import AI"
     }
   ]
 }
