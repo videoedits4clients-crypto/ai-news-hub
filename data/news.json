@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:06:35.659474+00:00",
+  "updated": "2026-12-09T01:21:03.654580+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -63,6 +63,26 @@
           "source": "The Guardian AI",
           "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
           "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "date": "2026-12-08T23:58:28+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "The Datasette JSON API (Datasette Advent Day 8)",
+          "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+        },
+        {
+          "source": "Simon Willison",
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
         }
       ]
     },
@@ -265,6 +285,14 @@
       "date": "2026-12-09T00:00:08+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf usin",
+      "date": "2026-12-08T23:58:28+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "McClatchy threatens reporters with disciplinary action if they don't use AI",
@@ -803,9 +831,9 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Roblox brings its AI game creation tool Build to the US",
+      "title": "Roblox brings its AI game-creation tool Build to the US",
       "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "summary": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "summary": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
       "date": "2026-12-08T15:41:08+00:00",
       "image": "",
       "source": "TechCrunch AI"
@@ -2393,14 +2421,6 @@
       "date": "2026-12-01T00:06:49+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "datasette 1.0a45",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks l",
-      "date": "2026-12-01T00:04:32+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
