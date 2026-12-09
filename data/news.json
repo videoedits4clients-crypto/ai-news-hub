@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T02:21:06.695427+00:00",
+  "updated": "2026-12-09T02:36:25.737559+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,27 +39,6 @@
     "Towards Data Science"
   ],
   "trending": [
-    {
-      "count": 2,
-      "title": "Anthropic restricts new Claude AI models over hacking fears",
-      "date": "2026-12-09T01:52:49+00:00",
-      "sources": [
-        "BBC Technology",
-        "CNBC Technology"
-      ],
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Anthropic restricts new Claude AI models over hacking fears",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "CNBC Technology",
-          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-          "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
-        }
-      ]
-    },
     {
       "count": 2,
       "title": "The Datasette JSON API (Datasette Advent Day 8)",
@@ -206,7 +185,15 @@
   ],
   "items": [
     {
-      "title": "Anthropic restricts new Claude AI models over hacking fears",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+      "date": "2026-12-09T02:19:47+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
       "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
       "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
       "date": "2026-12-09T01:52:49+00:00",
@@ -292,14 +279,6 @@
       "date": "2026-12-08T23:50:58+00:00",
       "image": "https://image.theregister.com/?imageId=5315438&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
-      "date": "2026-12-08T23:41:07+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
