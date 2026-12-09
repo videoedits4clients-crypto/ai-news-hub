@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:50:24.067932+00:00",
+  "updated": "2026-12-09T12:06:21.305736+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -185,12 +185,36 @@
   ],
   "items": [
     {
+      "title": "Hansard Text Analysis Shows How 'Representation' Changed, 1830–1928",
+      "link": "https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/",
+      "summary": "Using Python and TF-IDF on the Historic Hansard archive, the analysis finds property-qualification language fell from 2.42% to 0.41% of mentions. The post Hansard Text Analysis Shows How 'Representation' Changed, 1830–1928 appeared first on Towards Data Science .",
+      "date": "2026-12-09T12:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
+      "title": "The Ex-Bot Saved Me From Hitting Up My Ex—and Annoying My Friends",
+      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
+      "summary": "The deliberately rude chatbot is meant to stop you from contacting a former flame. Could it help me move on?",
+      "date": "2026-12-09T11:45:00+00:00",
+      "image": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg",
+      "source": "Wired AI"
+    },
+    {
       "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
       "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
       "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency a",
       "date": "2026-12-09T11:34:21+00:00",
       "image": "",
       "source": "MarkTechPost"
+    },
+    {
+      "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "summary": "New York Governor Kathy Hochul announced hundreds of regulatory reforms and changes across dozens of state agencies on Wednesday as part of a sweeping effort to cut red tape using artificial intelligence - with more changes on the horizon. In a draft document shared with The Verg",
+      "date": "2026-12-09T11:21:14+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
@@ -1497,14 +1521,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Welcome to the age of AI paranoia",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a",
-      "date": "2026-12-04T21:47:34+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
       "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
       "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
@@ -1839,14 +1855,6 @@
       "date": "2026-12-03T05:01:31+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-      "date": "2026-12-03T00:00:00+00:00",
-      "image": "https://media.wired.com/photos/6b10607c8eb2493e59e273b7/master/pass/OpenAI-Faces-Major-Complaint-UN-Business-2305723022.jpg",
-      "source": "Wired AI"
     },
     {
       "title": "Datasette Charts: Datasette Advent Day 2",
@@ -2391,14 +2399,6 @@
       "date": "2026-11-28T14:00:01+00:00",
       "image": "https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
-      "link": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
-      "summary": "Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line. The post How to Test LLM State Tracking With a StateBench-Style Deployment Log appeared first on Towards Data Sci",
-      "date": "2026-11-28T13:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Evaluating agents entirely on the Hub",
