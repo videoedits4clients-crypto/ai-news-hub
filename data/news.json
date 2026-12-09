@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:26:35.105469+00:00",
+  "updated": "2026-12-09T01:36:31.162674+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -63,6 +63,27 @@
           "source": "The Guardian AI",
           "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
           "link": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Anthropic restricts new Claude AI models over hacking fears",
+      "date": "2026-12-09T01:28:15+00:00",
+      "sources": [
+        "BBC Technology",
+        "CNBC Technology"
+      ],
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Anthropic restricts new Claude AI models over hacking fears",
+          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
         }
       ]
     },
@@ -191,9 +212,57 @@
   ],
   "items": [
     {
+      "title": "Generating Worlds with AI That Obey Physical Laws",
+      "link": "https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws",
+      "summary": "Article URL: https://www.caltech.edu/about/news/generating-worlds-with-ai-that-obey-physical-laws Comments URL: https://news.ycombinator.com/item?id=50817244 Points: 1 # Comments: 0",
+      "date": "2026-12-09T01:35:12+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Some AI may be too dangerous for private firms to possess, Microsoft says",
+      "link": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/",
+      "summary": "Article URL: https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/ Comments URL: https://news.ycombinator.com/item?id=50817195 Points: 1 # Comments: 2",
+      "date": "2026-12-09T01:29:52+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Anthropic restricts new Claude AI models over hacking fears",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+      "date": "2026-12-09T01:28:15+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "AI meets its match. The rising cost of money",
+      "link": "https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/",
+      "summary": "Article URL: https://www.reuters.com/commentary/reuters-open-interest/ai-meets-its-match-rising-cost-money-2026-12-08/ Comments URL: https://news.ycombinator.com/item?id=50817021 Points: 1 # Comments: 0",
+      "date": "2026-12-09T01:05:56+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Perks Reminder – Credit card perks memory for AI agents (MCP and CLI)",
+      "link": "https://github.com/lifan-builds/perks-reminder",
+      "summary": "Article URL: https://github.com/lifan-builds/perks-reminder Comments URL: https://news.ycombinator.com/item?id=50817001 Points: 1 # Comments: 0",
+      "date": "2026-12-09T01:03:31+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "The AMD Ryzen Halo AI 128GB Doesn't Suck",
+      "link": "https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck",
+      "summary": "Article URL: https://hyperkube.org/blog/the-amd-ryzen-halo-ai-128gb-doesn-t-suck Comments URL: https://news.ycombinator.com/item?id=50816960 Points: 1 # Comments: 0",
+      "date": "2026-12-09T00:56:48+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
       "link": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
-      "summary": "Article URL: https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/ Comments URL: https://news.ycombinator.com/item?id=50816886 Points: 5 # Comments: 1",
+      "summary": "Article URL: https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/ Comments URL: https://news.ycombinator.com/item?id=50816886 Points: 9 # Comments: 3",
       "date": "2026-12-09T00:45:55+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -203,6 +272,14 @@
       "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
       "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
       "date": "2026-12-09T00:45:54+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+      "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "summary": "The chatbot created \"lengthy narratives depicting Van Rootselaar committing mass shootings in school settings,\" the filing said.",
+      "date": "2026-12-09T00:43:18+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -217,7 +294,7 @@
     {
       "title": "AI made me quit my developer career",
       "link": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 2 # Comments: 3",
+      "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 3 # Comments: 5",
       "date": "2026-12-09T00:33:18+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -273,7 +350,7 @@
     {
       "title": "Satya Nadella calls for AI regulations",
       "link": "https://twitter.com/satyanadella/status/2130308889682063790",
-      "summary": "Article URL: https://twitter.com/satyanadella/status/2130308889682063790 Comments URL: https://news.ycombinator.com/item?id=50816615 Points: 4 # Comments: 1",
+      "summary": "Article URL: https://twitter.com/satyanadella/status/2130308889682063790 Comments URL: https://news.ycombinator.com/item?id=50816615 Points: 5 # Comments: 1",
       "date": "2026-12-09T00:07:32+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -377,7 +454,7 @@
     {
       "title": "Microsoft says AI models converse using \"language\" humans don't understand",
       "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "summary": "Article URL: https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/ Comments URL: https://news.ycombinator.com/item?id=50816023 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/ Comments URL: https://news.ycombinator.com/item?id=50816023 Points: 6 # Comments: 0",
       "date": "2026-12-08T23:07:13+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -433,7 +510,7 @@
     {
       "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
       "link": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
-      "summary": "Article URL: https://twitter.com/MalwareTechBlog/status/2127499221330960818 Comments URL: https://news.ycombinator.com/item?id=50815648 Points: 11 # Comments: 1",
+      "summary": "Article URL: https://twitter.com/MalwareTechBlog/status/2127499221330960818 Comments URL: https://news.ycombinator.com/item?id=50815648 Points: 14 # Comments: 1",
       "date": "2026-12-08T22:34:12+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -463,52 +540,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "RSA Creator: \"The Greatest Mathematicians Who Ever Lived Are Now AI Programs\"",
-      "link": "https://x.com/kouhxp/status/2130427918333428190",
-      "summary": "Article URL: https://x.com/kouhxp/status/2130427918333428190 Comments URL: https://news.ycombinator.com/item?id=50815467 Points: 5 # Comments: 0",
-      "date": "2026-12-08T22:17:41+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Post-AI Encryption",
-      "link": "https://ashita.ai/blog/post-ai-encryption/",
-      "summary": "Article URL: https://ashita.ai/blog/post-ai-encryption/ Comments URL: https://news.ycombinator.com/item?id=50815390 Points: 1 # Comments: 0",
-      "date": "2026-12-08T22:11:06+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
-      "link": "https://thenewstack.io/ringleader-ai-agent-workstations/",
-      "summary": "Article URL: https://thenewstack.io/ringleader-ai-agent-workstations/ Comments URL: https://news.ycombinator.com/item?id=50815134 Points: 1 # Comments: 0",
-      "date": "2026-12-08T21:50:04+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Ask HN: Have you given up on privacy to use AI?",
-      "link": "https://news.ycombinator.com/item?id=50814983",
-      "summary": "Hi everyone. First of all, I am not a full-time or professional developer. I use AI quite a lot for research, features like ChatGPT dots for daily website checking for job offers/deals, general chat, and the like. I also use it to vibe code small utilities I sometimes want/need f",
-      "date": "2026-12-08T21:38:23+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in crypto",
       "date": "2026-12-08T21:31:00+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Show HN: 57% of websites block consumer AI agents",
-      "link": "https://agentaccepted.com/",
-      "summary": "Article URL: https://agentaccepted.com/ Comments URL: https://news.ycombinator.com/item?id=50814864 Points: 1 # Comments: 0",
-      "date": "2026-12-08T21:29:57+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Tech Life",
@@ -1519,14 +1556,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-      "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "summary": "Prosecutors are investigating Nvidia, but to date the chipmaker has been a good corporate citizen, Blanche said.",
-      "date": "2026-12-06T20:23:06+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
       "link": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
       "summary": "Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput. The post Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS appeared first on Towards Data Science .",
@@ -1549,14 +1578,6 @@
       "date": "2026-12-06T12:00:00+00:00",
       "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
       "source": "Wired AI"
-    },
-    {
-      "title": "Hits, misses and hidden gems - the games that made 2026",
-      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-      "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-      "date": "2026-12-06T10:17:43+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
