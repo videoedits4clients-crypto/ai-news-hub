@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T01:05:54.528681+00:00",
+  "updated": "2026-12-10T01:21:13.116692+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,26 @@
     },
     {
       "count": 2,
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "date": "2026-12-09T22:58:54+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "datasette-llama-server-mac 1.1.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+        },
+        {
+          "source": "Simon Willison",
+          "title": "datasette-llama-server 0.1a0",
+          "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "The transition to post-quantum cryptography is urgent but confusing",
       "date": "2026-12-09T17:34:17+00:00",
       "sources": [
@@ -77,26 +97,6 @@
           "source": "OpenAI News",
           "title": "Joint statement on transition to post-quantum cryptography",
           "link": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "date": "2026-12-08T23:58:28+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "The Datasette JSON API (Datasette Advent Day 8)",
-          "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "Datasette Charts: Datasette Advent Day 2",
-          "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
         }
       ]
     },
@@ -349,6 +349,22 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-se",
+      "date": "2026-12-09T22:58:54+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also provid",
+      "date": "2026-12-09T22:49:53+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Could the AI boom give index investors another lost decade?",
       "link": "https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade",
       "summary": "Article URL: https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade Comments URL: https://news.ycombinator.com/item?id=50830239 Points: 2 # Comments: 0",
@@ -375,7 +391,7 @@
     {
       "title": "Google AI Ultra plan in eligible coding agents",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 62 # Comments: 48",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 65 # Comments: 62",
       "date": "2026-12-09T22:38:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -2157,28 +2173,12 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "summary": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line c",
-      "date": "2026-12-02T23:59:03+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
       "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
       "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and h",
       "date": "2026-12-02T21:58:18+00:00",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg",
       "source": "NVIDIA Blog"
-    },
-    {
-      "title": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "summary": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a ",
-      "date": "2026-12-02T20:09:05+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "The demand for frontier intelligence",
