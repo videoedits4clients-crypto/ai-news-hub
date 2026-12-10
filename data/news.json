@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T02:06:24.502695+00:00",
+  "updated": "2026-12-10T02:20:28.460272+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "date": "2026-12-10T02:11:31+00:00",
+      "sources": [
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
+          "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -204,6 +225,22 @@
     }
   ],
   "items": [
+    {
+      "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
+      "summary": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Wa",
+      "date": "2026-12-10T02:11:31+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "date": "2026-12-10T02:00:00+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
     {
       "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
@@ -415,7 +452,7 @@
     {
       "title": "Google AI Ultra plan in eligible coding agents",
       "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 70 # Comments: 77",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 71 # Comments: 78",
       "date": "2026-12-09T22:38:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1269,14 +1306,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
-      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-      "date": "2026-12-08T20:08:46+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
       "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "link": "https://huggingface.co/blog/allenai/specter3",
       "summary": "",
@@ -1497,14 +1526,6 @@
       "link": "https://www.theguardian.com/technology/ng-interactive/2026/dec/09/ai-generated-child-abuse-material-apps-australia-ntwnfb",
       "summary": "Exclusive: Guardian investigation reveals that offenders around the world are increasingly using artificial intelligence tools, easily available online, to ‘nudify’ photos of minors A former Australian school teacher collected photographs of clothed children from social media app",
       "date": "2026-12-08T14:00:42+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
-      "title": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
-      "link": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
-      "summary": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the t",
-      "date": "2026-12-08T14:00:41+00:00",
       "image": "",
       "source": "The Guardian AI"
     },
