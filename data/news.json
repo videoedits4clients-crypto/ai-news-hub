@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:36:29.712510+00:00",
+  "updated": "2026-12-10T00:50:26.733077+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,26 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "date": "2026-12-09T23:56:27+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        },
+        {
+          "source": "Simon Willison",
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "The transition to post-quantum cryptography is urgent but confusing",
@@ -185,6 +205,14 @@
   ],
   "items": [
     {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "date": "2026-12-10T00:38:14+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "Can AI agents cut film like Oscar-winning editor?",
       "link": "https://agenticvbench.com",
       "summary": "Article URL: https://agenticvbench.com Comments URL: https://news.ycombinator.com/item?id=50831574 Points: 1 # Comments: 0",
@@ -225,6 +253,14 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag",
+      "date": "2026-12-09T23:56:27+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
       "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
       "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
@@ -261,7 +297,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "date": "2026-12-09T23:48:03+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "source": "BBC Technology"
     },
     {
@@ -1247,14 +1283,6 @@
       "date": "2026-12-08T19:52:12+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "date": "2026-12-08T19:45:07+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -2295,14 +2323,6 @@
       "date": "2026-12-02T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "summary": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christ",
-      "date": "2026-12-01T23:59:01+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
