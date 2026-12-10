@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:06:02.551766+00:00",
+  "updated": "2026-12-10T07:20:44.345780+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,26 +39,6 @@
     "Towards Data Science"
   ],
   "trending": [
-    {
-      "count": 2,
-      "title": "Bipartisan duo wants to trace local AI model use",
-      "date": "2026-12-10T04:52:54+00:00",
-      "sources": [
-        "Hacker News AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "Bipartisan duo wants to trace local AI model use",
-          "link": "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN"
-        },
-        {
-          "source": "Hacker News AI",
-          "title": "Bipartisan duo wants to trace AI model use",
-          "link": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use"
-        }
-      ]
-    },
     {
       "count": 2,
       "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
@@ -225,9 +205,17 @@
   ],
   "items": [
     {
+      "title": "Show HN: Experimenting with agentic AI to create a new browser engine",
+      "link": "https://github.com/pahal-desai/BrowserEngineExperiment",
+      "summary": "Hi. I'm trying to experiment with agentic ai for it to create a completely new browser engine. Of course I won't expect blink, gecho or webkit level of speed. The agent is given a single prompt and every single decision will be made by the agent. It selected rust as the language ",
+      "date": "2026-12-10T07:15:00+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "EU to ensure nobody gets fired by an AI agent",
       "link": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e",
-      "summary": "Article URL: https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e Comments URL: https://news.ycombinator.com/item?id=50834531 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e Comments URL: https://news.ycombinator.com/item?id=50834531 Points: 2 # Comments: 0",
       "date": "2026-12-10T06:51:57+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -299,7 +287,7 @@
     {
       "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
       "link": "https://twitter.com/esrtweet/status/2130063069682290955",
-      "summary": "Article URL: https://twitter.com/esrtweet/status/2130063069682290955 Comments URL: https://news.ycombinator.com/item?id=50834079 Points: 6 # Comments: 0",
+      "summary": "Article URL: https://twitter.com/esrtweet/status/2130063069682290955 Comments URL: https://news.ycombinator.com/item?id=50834079 Points: 7 # Comments: 1",
       "date": "2026-12-10T05:53:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -323,7 +311,7 @@
     {
       "title": "Show HN: Embarko – The shared home for work created with AI",
       "link": "https://embarko.ai",
-      "summary": "Article URL: https://embarko.ai Comments URL: https://news.ycombinator.com/item?id=50833977 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://embarko.ai Comments URL: https://news.ycombinator.com/item?id=50833977 Points: 2 # Comments: 0",
       "date": "2026-12-10T05:39:17+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -403,7 +391,7 @@
     {
       "title": "US draft law that could restrict publication of open weights AI models [pdf]",
       "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 202 # Comments: 127",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 219 # Comments: 138",
       "date": "2026-12-10T04:24:35+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -485,14 +473,6 @@
       "link": "https://www.youtube.com/watch?v=tPaMS5Wp4VA",
       "summary": "Article URL: https://www.youtube.com/watch?v=tPaMS5Wp4VA Comments URL: https://news.ycombinator.com/item?id=50832908 Points: 6 # Comments: 0",
       "date": "2026-12-10T03:00:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Bipartisan duo wants to trace AI model use",
-      "link": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use",
-      "summary": "Article URL: https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use Comments URL: https://news.ycombinator.com/item?id=50832697 Points: 8 # Comments: 1",
-      "date": "2026-12-10T02:34:38+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
