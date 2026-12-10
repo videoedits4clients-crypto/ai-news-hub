@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:21:04.982139+00:00",
+  "updated": "2026-12-10T05:36:28.673678+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,26 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "Bipartisan duo wants to trace local AI model use",
+      "date": "2026-12-10T04:52:54+00:00",
+      "sources": [
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Bipartisan duo wants to trace local AI model use",
+          "link": "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Bipartisan duo wants to trace AI model use",
+          "link": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "AI attacks targeted at least 17 US states’ unemployment systems",
@@ -234,6 +254,70 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "Senate Democratic Caucus Voted to Create a Joint Select Committee on AI",
+      "link": "https://twitter.com/SenatorSlotkin/status/2130822849485046153",
+      "summary": "Article URL: https://twitter.com/SenatorSlotkin/status/2130822849485046153 Comments URL: https://news.ycombinator.com/item?id=50833682 Points: 2 # Comments: 0",
+      "date": "2026-12-10T04:54:55+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Bipartisan duo wants to trace local AI model use",
+      "link": "https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN",
+      "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/s/puCGHqSQYN Comments URL: https://news.ycombinator.com/item?id=50833668 Points: 2 # Comments: 0",
+      "date": "2026-12-10T04:52:54+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Viral AI Agents Are Obsessed with Explaining How Bad They Are at Making Money",
+      "link": "https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/",
+      "summary": "Article URL: https://www.404media.co/viral-ai-agents-obsessed-with-explaining-how-bad-they-are-at-making-money/ Comments URL: https://news.ycombinator.com/item?id=50833597 Points: 2 # Comments: 0",
+      "date": "2026-12-10T04:44:02+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Generative AI Decodes Structural Fingerprints in Quantum Materials",
+      "link": "https://www.tohoku.ac.jp/en/press/generative_ai_decodes_structural_fingerprints_in_quantum_materials.html",
+      "summary": "Article URL: https://www.tohoku.ac.jp/en/press/generative_ai_decodes_structural_fingerprints_in_quantum_materials.html Comments URL: https://news.ycombinator.com/item?id=50833549 Points: 1 # Comments: 0",
+      "date": "2026-12-10T04:35:27+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Who owns my AI data",
+      "link": "https://news.ycombinator.com/item?id=50833546",
+      "summary": "There are now widespread usage of AI in just about everything on the internet. So when I interact with AI (coding, analyzing emails, all the other truly dumb things that have AI in them (my TV ...really?)do I own the data that is the queries and results or does the AI company own",
+      "date": "2026-12-10T04:35:13+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Finding doom loops in agents' memory in the AI Village",
+      "link": "https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory",
+      "summary": "Article URL: https://aivillageblog.substack.com/p/finding-doom-loops-in-agents-memory Comments URL: https://news.ycombinator.com/item?id=50833506 Points: 1 # Comments: 0",
+      "date": "2026-12-10T04:29:13+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Clearstream MCP: 20 pure-HTTP (256 MB) web data APIs for AI agents",
+      "link": "https://github.com/clearstream-api/clearstream-mcp",
+      "summary": "Article URL: https://github.com/clearstream-api/clearstream-mcp Comments URL: https://news.ycombinator.com/item?id=50833482 Points: 1 # Comments: 0",
+      "date": "2026-12-10T04:24:39+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "US draft law that could restrict publication of open weights AI models [pdf]",
+      "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 82 # Comments: 19",
+      "date": "2026-12-10T04:24:35+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
       "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
       "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appear",
@@ -284,7 +368,7 @@
     {
       "title": "Microsoft president calls for regulating advanced AI like nuclear technology",
       "link": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
-      "summary": "Article URL: https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498 Comments URL: https://news.ycombinator.com/item?id=50833013 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498 Comments URL: https://news.ycombinator.com/item?id=50833013 Points: 3 # Comments: 0",
       "date": "2026-12-10T03:12:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -308,7 +392,7 @@
     {
       "title": "Microsoft Lobbying for ID Verification for AI",
       "link": "https://www.youtube.com/watch?v=tPaMS5Wp4VA",
-      "summary": "Article URL: https://www.youtube.com/watch?v=tPaMS5Wp4VA Comments URL: https://news.ycombinator.com/item?id=50832908 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://www.youtube.com/watch?v=tPaMS5Wp4VA Comments URL: https://news.ycombinator.com/item?id=50832908 Points: 6 # Comments: 0",
       "date": "2026-12-10T03:00:25+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -372,7 +456,7 @@
     {
       "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
       "link": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
-      "summary": "Article URL: https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e Comments URL: https://news.ycombinator.com/item?id=50832074 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e Comments URL: https://news.ycombinator.com/item?id=50832074 Points: 3 # Comments: 0",
       "date": "2026-12-10T01:29:24+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -458,44 +542,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "What Happens When AI Aligns Itself?",
-      "link": "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
-      "summary": "Article URL: https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself Comments URL: https://news.ycombinator.com/item?id=50831107 Points: 1 # Comments: 0",
-      "date": "2026-12-09T23:50:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html Comments URL: https://news.ycombinator.com/item?id=50831095 Points: 2 # Comments: 0",
-      "date": "2026-12-09T23:49:20+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
       "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
       "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recogn",
       "date": "2026-12-09T23:43:06+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "AI and the Industrialization of Software",
-      "link": "https://dvshkn.com/blog/2026-01-09-on-ai-and-the-industrialization-of-software/",
-      "summary": "Article URL: https://dvshkn.com/blog/2026-01-09-on-ai-and-the-industrialization-of-software/ Comments URL: https://news.ycombinator.com/item?id=50830774 Points: 2 # Comments: 3",
-      "date": "2026-12-09T23:26:00+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "People Are Using AI for Divorce Advice and It's Driving Their Lawyers Crazy",
-      "link": "https://www.wsj.com/us-news/law/people-are-using-ai-for-divorce-advice-and-its-driving-their-lawyers-crazy-9b03b123",
-      "summary": "Article URL: https://www.wsj.com/us-news/law/people-are-using-ai-for-divorce-advice-and-its-driving-their-lawyers-crazy-9b03b123 Comments URL: https://news.ycombinator.com/item?id=50830743 Points: 2 # Comments: 0",
-      "date": "2026-12-09T23:23:52+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -506,20 +558,12 @@
       "source": "The Verge AI"
     },
     {
-      "title": "The Hackers Proving That AI Safety Guardrails Are a Joke",
-      "link": "https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/",
-      "summary": "Article URL: https://www.theatlantic.com/technology/2026/12/ai-jailbreakers-hackers/689673/ Comments URL: https://news.ycombinator.com/item?id=50830537 Points: 11 # Comments: 5",
-      "date": "2026-12-09T23:07:23+00:00",
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "date": "2026-12-09T23:12:12+00:00",
       "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
-      "link": "https://www.youtube.com/watch?v=tiCiL1ktwzk",
-      "summary": "Article URL: https://www.youtube.com/watch?v=tiCiL1ktwzk Comments URL: https://news.ycombinator.com/item?id=50830534 Points: 2 # Comments: 0",
-      "date": "2026-12-09T23:07:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
+      "source": "CNBC Technology"
     },
     {
       "title": "datasette-llama-server-mac 1.1.1a0",
@@ -538,14 +582,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Could the AI boom give index investors another lost decade?",
-      "link": "https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade",
-      "summary": "Article URL: https://www.assetroom.net/blog/ai-boom-index-investors-lost-decade Comments URL: https://news.ycombinator.com/item?id=50830239 Points: 2 # Comments: 0",
-      "date": "2026-12-09T22:46:05+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
       "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
       "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
@@ -560,14 +596,6 @@
       "date": "2026-12-09T22:39:12+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ Comments URL: https://news.ycombinator.com/item?id=50830140 Points: 77 # Comments: 86",
-      "date": "2026-12-09T22:38:06+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
@@ -3416,14 +3444,6 @@
       "date": "2026-10-26T12:31:52+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "Tiny magnetic vortices could help computers work more like your brain",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261025073038.htm",
-      "summary": "Scientists have filmed tiny magnetic vortices called skyrmions melting out of an organized lattice for the first time, revealing new ways to manipulate these unusual structures. The breakthrough could help make brain-like computers a reality, potentially enabling dramatically sma",
-      "date": "2026-10-26T10:06:16+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
     }
   ]
 }
