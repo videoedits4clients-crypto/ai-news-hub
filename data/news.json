@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:36:29.945931+00:00",
+  "updated": "2026-12-10T23:50:21.658744+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -186,7 +186,7 @@
     {
       "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
       "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows h",
       "date": "2026-12-10T23:29:13+00:00",
       "image": "",
       "source": "Simon Willison"
@@ -198,6 +198,14 @@
       "date": "2026-12-10T23:21:20+00:00",
       "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg",
       "source": "Wired AI"
+    },
+    {
+      "title": "sqlite-utils 4.3",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creat",
+      "date": "2026-12-10T23:17:18+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
@@ -1934,14 +1942,6 @@
       "date": "2026-12-04T18:56:54+00:00",
       "image": "",
       "source": "Meta AI Engineering"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 Ext",
-      "date": "2026-12-04T18:48:52+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
