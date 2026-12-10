@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:50:25.941206+00:00",
+  "updated": "2026-12-10T18:06:25.870045+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -183,6 +183,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
+      "link": "https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/",
+      "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the requests they make on WhatsApp and Messenger to help ensure t",
+      "date": "2026-12-10T18:00:32+00:00",
+      "image": "",
+      "source": "Meta AI Engineering"
+    },
     {
       "title": "Cryptography for normies",
       "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
@@ -2958,14 +2966,6 @@
       "date": "2026-11-11T19:54:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png",
       "source": "Google Research"
-    },
-    {
-      "title": "Intelligent Delivery: Making Every Unit of Compute Serve Better Ads",
-      "link": "https://engineering.fb.com/2026/11/11/ml-applications/intelligent-delivery-serve-better-ads/",
-      "summary": "Ads ranking models are growing toward LLM scale faster than the hardware to run them can keep up. An extra unit of compute has more impact on some ad requests, models, and chips than on others. The challenge is deciding where to allocate it to get the best outcome for the entire ",
-      "date": "2026-11-11T17:00:38+00:00",
-      "image": "",
-      "source": "Meta AI Engineering"
     },
     {
       "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
