@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:21:07.621828+00:00",
+  "updated": "2026-12-10T04:36:24.407236+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -226,7 +226,15 @@
   ],
   "items": [
     {
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appear",
+      "date": "2026-12-10T04:21:02+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "date": "2026-12-10T03:59:52+00:00",
@@ -2112,14 +2120,6 @@
       "date": "2026-12-03T17:11:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
       "source": "Google Research"
-    },
-    {
-      "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
-      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
-      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
-      "date": "2026-12-03T16:11:33+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
