@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T02:42:02.373972+00:00",
+  "updated": "2026-12-11T02:51:05.129078+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -160,29 +160,17 @@
           "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "Microsoft Research Focus – Edition #98",
-      "date": "2026-11-12T21:31:57+00:00",
-      "sources": [
-        "Microsoft Research"
-      ],
-      "links": [
-        {
-          "source": "Microsoft Research",
-          "title": "Microsoft Research Focus – Edition #98",
-          "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
-        },
-        {
-          "source": "Microsoft Research",
-          "title": "Microsoft Research Focus – Edition #97",
-          "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/"
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+      "date": "2026-12-11T02:39:55+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
     {
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
@@ -504,6 +492,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "iFixit serves up scads of manuals so you can repair everything from coffee machines to vacuums",
+      "link": "https://www.theregister.com/offbeat/2026/12/10/ifixit-serves-up-scads-of-manuals-so-you-can-repair-everything-from-coffee-machines-to-vacuums/5315907",
+      "summary": "Ever find yourself wondering where that manual went?",
+      "date": "2026-12-10T20:51:20+00:00",
+      "image": "https://image.theregister.com/?imageId=5266957&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
       "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
       "summary": "IBM is holding its \"Quantum Day\" investor event and providing updates to investors on its quantum strategy.",
@@ -632,6 +628,14 @@
       "source": "Ars Technica AI"
     },
     {
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+      "link": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "summary": "No workaround is available, but a patch is",
+      "date": "2026-12-10T17:10:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315869&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Accurate, robust transcription for real-world audio",
       "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "summary": "",
@@ -662,6 +666,14 @@
       "date": "2026-12-10T16:39:55+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+      "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+      "date": "2026-12-10T16:35:34+00:00",
+      "image": "https://image.theregister.com/?imageId=5315843&width=800",
+      "source": "The Register"
     },
     {
       "title": "ChatGPT spots man is having stroke in chat about tech support",
@@ -848,6 +860,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "Developer gives vintage Sun workstation a reason to boot again",
+      "link": "https://www.theregister.com/os-platforms/2026/12/10/developer-gives-vintage-sun-workstation-a-reason-to-boot-again/5315597",
+      "summary": "AI-assisted drivers bring accelerated graphics, easier Debian installation, and a BeOS-inspired desktop",
+      "date": "2026-12-10T11:28:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5238106&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
       "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
       "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
@@ -864,12 +884,36 @@
       "source": "MarkTechPost"
     },
     {
+      "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+      "link": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+      "summary": "Industry backs national planning route but says high power costs rule out US-scale AI campuses in Britain",
+      "date": "2026-12-10T10:34:00+00:00",
+      "image": "https://image.theregister.com/?imageId=261440&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
       "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "date": "2026-12-10T10:10:25+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/320f/live/d064dfd0-f432-11f1-a177-cdd300155b36.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "E-tailer tied 2FA to an employee’s phone - then lost access to accounts after they quit",
+      "link": "https://www.theregister.com/security/2026/12/10/e-tailer-tied-2fa-to-an-employees-phone-then-lost-access-to-accounts-after-they-quit/5315752",
+      "summary": "Make sure you don’t have your business accounts ping an individual employee",
+      "date": "2026-12-10T10:01:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315767&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "UK public sector's annual Microsoft bill tops £2B",
+      "link": "https://www.theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526",
+      "summary": "Spending through discount deals rises 64% since 2020/21, despite expectations it would remain stable",
+      "date": "2026-12-10T09:30:00+00:00",
+      "image": "https://image.theregister.com/?imageId=224815&width=800",
+      "source": "The Register"
     },
     {
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -912,12 +956,12 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-      "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
-      "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
-      "date": "2026-12-10T07:18:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
+      "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+      "link": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+      "summary": "Meanwhile, VMware users aren’t rushing for on-prem AI",
+      "date": "2026-12-10T07:29:00+00:00",
+      "image": "https://image.theregister.com/?imageId=249762&width=800",
+      "source": "The Register"
     },
     {
       "title": "TSMC’s November sales jump as AI chip demand stays strong",
@@ -926,6 +970,14 @@
       "date": "2026-12-10T05:56:26+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+      "link": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+      "summary": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales",
+      "date": "2026-12-10T05:27:52+00:00",
+      "image": "https://image.theregister.com/?imageId=260128&width=800",
+      "source": "The Register"
     },
     {
       "title": "The hotel that wasn’t there: how a terrifying travel nightmare could ruin your holiday",
@@ -982,6 +1034,14 @@
       "date": "2026-12-10T00:38:14+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+      "date": "2026-12-10T00:08:44+00:00",
+      "image": "https://image.theregister.com/?imageId=5304620&width=800",
+      "source": "The Register"
     },
     {
       "title": "Phonon TTS now speaks 15 languages",
@@ -1144,6 +1204,14 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "summary": "Thanks, AI",
+      "date": "2026-12-09T20:52:52+00:00",
+      "image": "https://image.theregister.com/?imageId=5299596&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "AI’s Jevons paradox may be losing steam",
       "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
@@ -1232,6 +1300,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
+      "link": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
+      "summary": "Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft",
+      "date": "2026-12-09T18:32:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315882&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
       "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
       "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and fai",
@@ -1254,6 +1330,14 @@
       "date": "2026-12-09T18:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
+    },
+    {
+      "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "link": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+      "summary": "Investment platform says funds are safe, but won't say how many clients were affected",
+      "date": "2026-12-09T17:59:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315653&width=800",
+      "source": "The Register"
     },
     {
       "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
@@ -1304,6 +1388,14 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+      "summary": "EY poll of 21,500 staff finds near-universal adoption, scant workflow redesign, and a consultancy keen to sell the fix",
+      "date": "2026-12-09T17:18:49+00:00",
+      "image": "https://image.theregister.com/?imageId=5306604&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
       "link": "https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute",
       "summary": "Moonshot’s Kimi K3.1 Pro can equal Anthropic’s Mythos at hacking simulated business networks, AI Security Institute says An openly available Chinese AI model is now just as good at cyber-attacks as one of the US’s most powerful restricted models, the UK AI Security Institute has ",
@@ -1318,6 +1410,14 @@
       "date": "2026-12-09T17:04:49+00:00",
       "image": "",
       "source": "Hugging Face"
+    },
+    {
+      "title": "AI appetite pushes colocation revenue past $20B a quarter",
+      "link": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
+      "summary": "Hyperscalers account for 42% of market as growth accelerates and wholesale leasing gains ground",
+      "date": "2026-12-09T16:45:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5225242&width=800",
+      "source": "The Register"
     },
     {
       "title": "AI Feature Films Test the Limits of Model Consistency",
@@ -3262,126 +3362,6 @@
       "date": "2026-10-30T13:05:28+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Microsoft Research Focus – Edition #97",
-      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/",
-      "summary": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. The post Microsoft Research Focus ",
-      "date": "2026-10-29T19:19:16+00:00",
-      "image": "",
-      "source": "Microsoft Research"
-    },
-    {
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "summary": "",
-      "date": "2026-10-28T17:00:58+00:00",
-      "image": "",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "link": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
-      "summary": "A sort of review of the benchmarking industry and what's missing.",
-      "date": "2026-10-28T12:58:39+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/6a847075-78be-45e9-b554-ae9abc6f9296_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-      "link": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-      "summary": "Education Innovation",
-      "date": "2026-10-27T17:35:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LLMSleep_Cover.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "Genie 4: A new generation of world simulation",
-      "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "date": "2026-10-27T16:01:38+00:00",
-      "image": "https://lh3.googleusercontent.com/i7iotPkcMbMubxRzAdriO5wsIsowROonBvjLNnmPbOaRgEb1k4LKTBqay5VrcPpZi0R4il_bYCCsPYQ0Gy_-XbAw66azAGEfE-E6_9Izz5apP0BMJVE=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "link": "https://jack-clark.net/2026/10/26/import-ai-478-math-for-alignment-programbench-and-mirendil-shows-what-rsi-means/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now How math could help alignment:…What the “industrialization of mathematics” means for safety…AI saf",
-      "date": "2026-10-26T12:31:52+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "Tiny magnetic vortices could help computers work more like your brain",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261025073038.htm",
-      "summary": "Scientists have filmed tiny magnetic vortices called skyrmions melting out of an organized lattice for the first time, revealing new ways to manipulate these unusual structures. The breakthrough could help make brain-like computers a reality, potentially enabling dramatically sma",
-      "date": "2026-10-26T10:06:16+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Scientists overcome a hidden obstacle to more powerful quantum computers",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261024222024.htm",
-      "summary": "Scientists have discovered a way to operate multiple silicon qubits simultaneously with remarkable accuracy, overcoming a major challenge in scaling up quantum computers. Their new technique maintained accuracy of approximately 99.9% even when all five qubits were running at once",
-      "date": "2026-10-26T01:42:48+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "link": "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
-      "summary": "#20",
-      "date": "2026-10-25T11:49:00+00:00",
-      "image": "",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Bringing foundational models to the front lines of TB screening",
-      "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-      "summary": "Generative AI",
-      "date": "2026-10-23T18:51:33+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
-      "source": "Google Research"
-    },
-    {
-      "title": "MIT scientists build a tiny robot that swims using living muscle cells",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261022081308.htm",
-      "summary": "MIT engineers have built a paper-thin swimming robot powered by living muscle cells that respond to flashes of light, allowing it to swim and steer through water. The breakthrough could pave the way for tiny, self-healing biological robots capable of exploring fragile environment",
-      "date": "2026-10-23T10:33:56+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261022081312.htm",
-      "summary": "Cambridge researchers have created a groundbreaking $10 optical sensor that delivers the precision of laboratory equipment in a device small enough for wearable technology. It identified foods, plastics, and medicines with 100% accuracy in tests and demonstrated the ability to mo",
-      "date": "2026-10-23T01:21:47+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Beyond tree cover: mapping the world’s forest types",
-      "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
-      "date": "2026-10-22T14:30:24+00:00",
-      "image": "https://lh3.googleusercontent.com/Et3g0tNB_bC00f6cP94Y40QbqshCvf7_fg_gRVfZQoeVSc3Hn9g6jIenf1udZdACY4x-wpY_5tyy_LznFSlu0yhGCqfxKos6QFRRj4lad_hQHOBV8Q=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "People are taking an unapproved weight-loss drug. AI found something surprising",
-      "link": "https://www.sciencedaily.com/releases/2026/10/261020085018.htm",
-      "summary": "Researchers analyzing nearly 150,000 Reddit posts uncovered unexpected symptom reports linked by users to unapproved versions of retatrutide, including increased appetite, sleep disturbances, and elevated heart rates. The findings differ from clinical trial results and highlight ",
-      "date": "2026-10-22T02:37:01+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Empowering frontline maternal care with AI-assisted ultrasound",
-      "link": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
-      "summary": "Health & Bioscience",
-      "date": "2026-10-21T16:23:53+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
-      "source": "Google Research"
     }
   ]
 }
