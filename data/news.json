@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:05:54.845391+00:00",
+  "updated": "2026-12-11T15:20:21.331135+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -163,6 +163,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership Comments URL: https://news.ycombinator.com/item?id=50854144 Points: 1 # Comments: 0",
+      "date": "2026-12-11T15:12:51+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Pleione: AI playground for comparing AI models with multi-agent mode",
+      "link": "https://getpleione.com/en",
+      "summary": "Article URL: https://getpleione.com/en Comments URL: https://news.ycombinator.com/item?id=50854136 Points: 1 # Comments: 1",
+      "date": "2026-12-11T15:12:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Bedroom datacentres, Chinese models: Can co-ops save AI from our tech overlords?",
+      "link": "https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/",
+      "summary": "Article URL: https://www.opendemocracy.net/bedroom-datacentres-chinese-models-can-co-ops-save-ai-from-our-tech-overlords/ Comments URL: https://news.ycombinator.com/item?id=50854083 Points: 2 # Comments: 0",
+      "date": "2026-12-11T15:09:04+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "\"Thought Transplant\" Between AI Brains That Share No Architecture",
+      "link": "https://dnhkng.github.io/posts/platos-key-attention/",
+      "summary": "Article URL: https://dnhkng.github.io/posts/platos-key-attention/ Comments URL: https://news.ycombinator.com/item?id=50854076 Points: 2 # Comments: 0",
+      "date": "2026-12-11T15:08:20+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Qeep – I built an AI framework in Go and spent 75% of it testing",
+      "link": "https://news.ycombinator.com/item?id=50854032",
+      "summary": "I started qeep as a side project three years ago. At the time, I was curious and passionate about two things: AI (thanks to my master's) and scalable software (writing a lot of Go at work). Together, they turned into an ambition: a deep learning framework in Go. Building it taugh",
+      "date": "2026-12-11T15:05:16+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
     {
       "title": "Can Agents Automate AI Research and Train Language Models from Scratch?",
       "link": "https://arxiv.org/abs/2612.17333",
@@ -374,7 +414,7 @@
     {
       "title": "Character.ai (once worth $1B+) to sell user data for $10M to anonymous bidder",
       "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/ Comments URL: https://news.ycombinator.com/item?id=50852499 Points: 3 # Comments: 0",
+      "summary": "Article URL: https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/ Comments URL: https://news.ycombinator.com/item?id=50852499 Points: 4 # Comments: 0",
       "date": "2026-12-11T13:19:13+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -396,22 +436,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'",
-      "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
-      "summary": "Article URL: https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time Comments URL: https://news.ycombinator.com/item?id=50852374 Points: 11 # Comments: 2",
-      "date": "2026-12-11T13:07:54+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Why Face Drift Still Haunts Even the Best AI Movies",
-      "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
-      "summary": "Article URL: https://spectrum.ieee.org/ai-movie-seedance-sora-films Comments URL: https://news.ycombinator.com/item?id=50852371 Points: 1 # Comments: 0",
-      "date": "2026-12-11T13:07:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Humans Have Rights. Machines Do Not",
       "link": "https://spectrum.ieee.org/human-vs-machine-rights",
       "summary": "This story was originally published by Tech Policy Press . Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company",
@@ -420,36 +444,12 @@
       "source": "IEEE Spectrum AI"
     },
     {
-      "title": "I Hired an AI Agent to Write My Stories. It Didn't Go Well",
-      "link": "https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/",
-      "summary": "Article URL: https://thewalrus.ca/i-hired-an-ai-agent-to-write-my-stories/ Comments URL: https://news.ycombinator.com/item?id=50852335 Points: 1 # Comments: 0",
-      "date": "2026-12-11T13:03:17+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "GitHub – Openface-AI/Openface",
-      "link": "https://github.com/openface-ai/openface",
-      "summary": "Article URL: https://github.com/openface-ai/openface Comments URL: https://news.ycombinator.com/item?id=50852309 Points: 2 # Comments: 0",
-      "date": "2026-12-11T13:00:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
       "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
       "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
       "date": "2026-12-11T12:59:15+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Qwen 4 lowers the barrier for local AI by offloading 20B params to SSD or RAM",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware Commen",
-      "date": "2026-12-11T12:58:43+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "AI beats humans at creative writing but has one surprising weakness",
@@ -1444,6 +1444,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’",
+      "link": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+      "summary": "Democratic senator for Massachusetts issues warning against allowing tech companies to regulate themselves Executives who “set loose AI that puts people at risk” should face serious consequences including jail time “if someone gets hurt”, Elizabeth Warren has said. The Democratic",
+      "date": "2026-12-09T21:20:38+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
@@ -1586,6 +1594,14 @@
       "date": "2026-12-09T17:04:49+00:00",
       "image": "",
       "source": "Hugging Face"
+    },
+    {
+      "title": "AI Feature Films Test the Limits of Model Consistency",
+      "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
+      "summary": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent. So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the acc",
+      "date": "2026-12-09T16:33:29+00:00",
+      "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-a-human-hand-placing-a-video-generation-prompt-onto-a-computer-screen-with-pixelated-ai-hands-swoopi.jpg?id=68878416&width=980",
+      "source": "IEEE Spectrum AI"
     },
     {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
@@ -3346,22 +3362,6 @@
       "date": "2026-11-03T17:01:49+00:00",
       "image": "https://lh3.googleusercontent.com/UFTBrp1IrRBrc6_f4ibNgtV35iY8F2iTYaqOb1lzR-qZNy-Mb5726xrLKTozohfdZ_3quHe50uyn8z-Wh_Eril_8CVh7py7gH0188sl_EXkoJknlqg=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now LLMs are very bad at low-latency tasks:…Realtime-Bench says it’ll be a while till AI systems can p",
-      "date": "2026-11-02T14:30:54+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "Was I wrong about open models & cyber risks?",
-      "link": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
-      "summary": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
-      "date": "2026-10-30T17:36:56+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!NQ70!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff51bb5d0-4390-4676-af4a-6bc8199412d5_2006x1362.png",
-      "source": "Interconnects"
     }
   ]
 }
