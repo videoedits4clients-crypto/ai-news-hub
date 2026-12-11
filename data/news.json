@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T11:06:09.842434+00:00",
+  "updated": "2026-12-11T11:20:33.353380+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -206,6 +206,30 @@
   ],
   "items": [
     {
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "date": "2026-12-11T11:15:53+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Show HN: Irtex – Offline web log triage for AI-agent attacks and NemesIIS",
+      "link": "https://github.com/xqtrai/irtex",
+      "summary": "Open-source Rust CLI that triages web access logs offline. It analyses AI-agent attack patterns, rates each request by the server's response, and detects NemesIIS (CVE-2026-142748) exploitation attempts. Write-up: https://xqtrai.github.io/irtex/2026/12/09/introducing-irtex.... Co",
+      "date": "2026-12-11T11:08:49+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Nvidia eyes shift to AI hardware rentals for regional clouds",
+      "link": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/",
+      "summary": "Article URL: https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/ Comments URL: https://news.ycombinator.com/item?id=50851390 Points: 1 # Comments: 0",
+      "date": "2026-12-11T11:07:20+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Control-freak developers; how do you deal with the AI reality?",
       "link": "https://news.ycombinator.com/item?id=50851366",
       "summary": "I have always been a very strict developer (pedantic one might say); not allowing warnings when committing, very strict directory structures, naming conventions, etcetera. With this new reality where AI writes the code and one just prompts and reviews, I feel at times stressed ab",
@@ -220,6 +244,22 @@
       "date": "2026-12-11T11:04:16+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+      "date": "2026-12-11T11:02:30+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
+      "summary": "Anthropic, Google, and OpenAI models all caught 'search smuggling'",
+      "date": "2026-12-11T11:02:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315949&width=800",
+      "source": "The Register"
     },
     {
       "title": "AI is about to bestow income inequality we’ve never seen before",
@@ -252,14 +292,6 @@
       "date": "2026-12-11T10:42:51+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-      "date": "2026-12-11T10:32:31+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "What Happens When AI Can't Get the Power It Needs? – Communications of the ACM",
@@ -312,7 +344,7 @@
     {
       "title": "My GeoGuessr AI accidentally found History [video]",
       "link": "https://www.youtube.com/watch?v=5x7aI2nE8Lk",
-      "summary": "Article URL: https://www.youtube.com/watch?v=5x7aI2nE8Lk Comments URL: https://news.ycombinator.com/item?id=50850943 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://www.youtube.com/watch?v=5x7aI2nE8Lk Comments URL: https://news.ycombinator.com/item?id=50850943 Points: 2 # Comments: 1",
       "date": "2026-12-11T10:09:49+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -454,22 +486,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Character.ai to sell 21M chat histories in bankruptcy",
-      "link": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
-      "summary": "Article URL: https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html Comments URL: https://news.ycombinator.com/item?id=50849793 Points: 17 # Comments: 3",
-      "date": "2026-12-11T07:32:13+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Running Self-Hosted AI Agents",
-      "link": "https://oxide.computer/blog/self-hosted-ai-agents",
-      "summary": "Article URL: https://oxide.computer/blog/self-hosted-ai-agents Comments URL: https://news.ycombinator.com/item?id=50849750 Points: 1 # Comments: 0",
-      "date": "2026-12-11T07:26:44+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Quantumania: How quantum computers work and why they could threaten digital security",
       "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
       "summary": "Here's how quantum computers could break some of today's encryption and why AI discoveries are prompting companies to upgrade their digital defenses.",
@@ -564,6 +580,14 @@
       "date": "2026-12-11T00:00:13+00:00",
       "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
       "source": "Wired AI"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "link": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "date": "2026-12-11T00:00:00+00:00",
+      "image": "",
+      "source": "Hugging Face"
     },
     {
       "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
@@ -1374,14 +1398,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-      "link": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-      "summary": "Thanks, AI",
-      "date": "2026-12-09T20:52:52+00:00",
-      "image": "https://image.theregister.com/?imageId=5299596&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "AI’s Jevons paradox may be losing steam",
       "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
@@ -1500,14 +1516,6 @@
       "date": "2026-12-09T17:50:19+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-      "date": "2026-12-09T17:45:48+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128c/live/34719bb0-f3ef-11f1-b8ff-c92a45682c89.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
@@ -2948,14 +2956,6 @@
       "date": "2026-11-20T23:30:30+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Duplex1-TasksInGeminiHero.png",
       "source": "Google Research"
-    },
-    {
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "link": "https://huggingface.co/blog/inkling2mini",
-      "summary": "",
-      "date": "2026-11-20T00:00:00+00:00",
-      "image": "",
-      "source": "Hugging Face"
     },
     {
       "title": "A game you cannot win unless you have a quantum computer",
