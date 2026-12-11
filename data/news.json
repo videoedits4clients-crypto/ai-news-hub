@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:20:43.121231+00:00",
+  "updated": "2026-12-11T12:36:27.081046+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -205,6 +205,14 @@
   ],
   "items": [
     {
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "date": "2026-12-11T12:05:24+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
       "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
       "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusio",
@@ -233,6 +241,14 @@
       "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
       "date": "2026-12-11T11:57:02+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+      "link": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
+      "summary": "The AI trade and hawkish Fed keep investors on edge",
+      "date": "2026-12-11T11:51:30+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -1069,14 +1085,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-      "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-      "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
-      "date": "2026-12-10T00:08:44+00:00",
-      "image": "https://image.theregister.com/?imageId=5304620&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Phonon TTS now speaks 15 languages",
       "link": "https://huggingface.co/blog/phonon-15-languages",
       "summary": "",
@@ -1123,14 +1131,6 @@
       "date": "2026-12-09T23:19:04+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
-      "date": "2026-12-09T23:12:12+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "datasette-llama-server-mac 1.1.1a0",
@@ -1315,14 +1315,6 @@
       "date": "2026-12-09T18:45:05+00:00",
       "image": "",
       "source": "Meta AI Engineering"
-    },
-    {
-      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
-      "date": "2026-12-09T18:34:12+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
@@ -3403,6 +3395,14 @@
       "date": "2026-10-14T16:14:00+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
       "source": "Google Research"
+    },
+    {
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "date": "2026-10-14T02:00:14+00:00",
+      "image": "https://lh3.googleusercontent.com/5PC4h7MzjC0ojOxiK-nPcRz0b6kUybKnCBjLL3nsb9T9qt7-2ciORJPnrObeFaYbAMqPxIhH4Wq9HD-U73lCivpFBcK8gABvhXXDo2lzUUSk9olsZQ=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
     }
   ]
 }
