@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:05:56.961820+00:00",
+  "updated": "2026-12-11T10:20:32.118794+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,28 +40,23 @@
   ],
   "trending": [
     {
-      "count": 3,
-      "title": "Is your son an open source AI hacker?",
-      "date": "2026-12-11T05:00:21+00:00",
+      "count": 2,
+      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+      "date": "2026-12-11T10:13:28+00:00",
       "sources": [
         "Hacker News AI",
-        "Interconnects"
+        "IEEE Spectrum AI"
       ],
       "links": [
         {
           "source": "Hacker News AI",
-          "title": "Is your son an open source AI hacker?",
-          "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+          "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+          "link": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/"
         },
         {
-          "source": "Hacker News AI",
-          "title": "Are we ever gonna have open source AI?",
-          "link": "https://idiallo.com/byte-size/where-is-open-source-ai"
-        },
-        {
-          "source": "Interconnects",
-          "title": "Open-source AI without Jensen",
-          "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+          "source": "IEEE Spectrum AI",
+          "title": "AI Agents Are Testing the Limits of Zero-Trust Security",
+          "link": "https://spectrum.ieee.org/zero-trust-agentic-ai-architecture"
         }
       ]
     },
@@ -211,9 +206,41 @@
   ],
   "items": [
     {
+      "title": "Nouvelle AI",
+      "link": "https://en.wikipedia.org/wiki/Nouvelle_AI",
+      "summary": "Article URL: https://en.wikipedia.org/wiki/Nouvelle_AI Comments URL: https://news.ycombinator.com/item?id=50850998 Points: 1 # Comments: 0",
+      "date": "2026-12-11T10:19:13+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "GAIA-X needs a product, a price and a support desk. Fast",
+      "link": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+      "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
+      "date": "2026-12-11T10:15:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5308746&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+      "link": "https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
+      "summary": "Article URL: https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/ Comments URL: https://news.ycombinator.com/item?id=50850964 Points: 1 # Comments: 0",
+      "date": "2026-12-11T10:13:28+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "My GeoGuessr AI accidentally found History [video]",
+      "link": "https://www.youtube.com/watch?v=5x7aI2nE8Lk",
+      "summary": "Article URL: https://www.youtube.com/watch?v=5x7aI2nE8Lk Comments URL: https://news.ycombinator.com/item?id=50850943 Points: 1 # Comments: 1",
+      "date": "2026-12-11T10:09:49+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Flowemy – AI engineering textbooks with audio and interactive examples",
       "link": "https://flowemy.com/en",
-      "summary": "Article URL: https://flowemy.com/en Comments URL: https://news.ycombinator.com/item?id=50850765 Points: 3 # Comments: 0",
+      "summary": "Article URL: https://flowemy.com/en Comments URL: https://news.ycombinator.com/item?id=50850765 Points: 4 # Comments: 0",
       "date": "2026-12-11T09:45:03+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -389,7 +416,7 @@
     {
       "title": "How to Make Real Pixel Art Games with AI",
       "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 123 # Comments: 56",
+      "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 130 # Comments: 59",
       "date": "2026-12-11T06:19:26+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -461,24 +488,8 @@
     {
       "title": "Is your son an open source AI hacker?",
       "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 429 # Comments: 91",
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 449 # Comments: 94",
       "date": "2026-12-11T05:00:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Teen mass murderer's ChatGPT messages show depths of AI's hostility to humanity",
-      "link": "https://www.thehandbasket.co/p/new-post-f2214aaafbb92831",
-      "summary": "Article URL: https://www.thehandbasket.co/p/new-post-f2214aaafbb92831 Comments URL: https://news.ycombinator.com/item?id=50848748 Points: 4 # Comments: 1",
-      "date": "2026-12-11T04:54:50+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Are we ever gonna have open source AI?",
-      "link": "https://idiallo.com/byte-size/where-is-open-source-ai",
-      "summary": "Article URL: https://idiallo.com/byte-size/where-is-open-source-ai Comments URL: https://news.ycombinator.com/item?id=50848739 Points: 2 # Comments: 1",
-      "date": "2026-12-11T04:53:20+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -489,14 +500,6 @@
       "date": "2026-12-11T04:44:15+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "AI Probably Didn't Delete My Home Directory",
-      "link": "https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory",
-      "summary": "Article URL: https://ironrook.ai/blog/ai-probably-didnt-delete-my-home-directory Comments URL: https://news.ycombinator.com/item?id=50848585 Points: 2 # Comments: 0",
-      "date": "2026-12-11T04:27:42+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
@@ -1457,14 +1460,6 @@
       "date": "2026-12-09T18:34:12+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
-      "link": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
-      "summary": "Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft",
-      "date": "2026-12-09T18:32:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5315882&width=800",
-      "source": "The Register"
     },
     {
       "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
