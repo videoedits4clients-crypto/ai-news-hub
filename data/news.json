@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T00:06:41.149469+00:00",
+  "updated": "2026-12-11T00:20:26.223044+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -183,6 +183,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Why packaging is becoming collectable",
+      "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
+      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
+      "date": "2026-12-11T00:02:31+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a81c/live/84c90310-c234-11f1-bc2e-018d645d8d21.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "The Nvidia Scandal Is Derailing the Debate Over US Chip Controls on China",
+      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+      "date": "2026-12-11T00:00:13+00:00",
+      "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg",
+      "source": "Wired AI"
+    },
     {
       "title": "Ask HN: Self-learning in AI era for old devs",
       "link": "https://news.ycombinator.com/item?id=50846561",
@@ -1416,14 +1432,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "Scale Across the New Era of AI Networking",
-      "link": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
-      "summary": "SPONSORED POST: Data center interconnect has been around for years, so The Register’s Tim Phillips asked Cisco’s Rakesh Chopra what makes Scale-Across any different.",
-      "date": "2026-12-09T16:00:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5314745&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -1544,28 +1552,12 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup",
-      "link": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "summary": "The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?",
-      "date": "2026-12-09T11:45:00+00:00",
-      "image": "https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg",
-      "source": "Wired AI"
-    },
-    {
       "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency",
       "link": "https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/",
       "summary": "Google DeepMind released Gemini 4 Live, a real-time voice model with 0.39s time to first audio, and Gemini 4 Live Translate for 70+ languages. Both run on the Gemini Live API at unchanged prices. The post Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency a",
       "date": "2026-12-09T11:34:21+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
-      "link": "https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan.",
-      "date": "2026-12-09T10:44:41+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/959c/live/923c4d30-f3bd-11f1-a094-5fdc692f3e33.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "How much water and electricity does AI use?",
@@ -3382,6 +3374,14 @@
       "date": "2026-10-29T19:19:16+00:00",
       "image": "",
       "source": "Microsoft Research"
+    },
+    {
+      "title": "Gemini 4 Carbon: Our next frontier model",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "summary": "",
+      "date": "2026-10-28T17:00:58+00:00",
+      "image": "",
+      "source": "Google DeepMind"
     }
   ]
 }
