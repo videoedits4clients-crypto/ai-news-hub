@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:36:40.612116+00:00",
+  "updated": "2026-12-11T03:51:07.833036+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -164,9 +164,17 @@
   ],
   "items": [
     {
+      "title": "Sakana AI AutoSim Turns Physical Data Into Executable Simulation Code",
+      "link": "https://www.marktechpost.com/2026/12/10/sakana-ai-autosim-agents-write-simulators-from-data/",
+      "summary": "Sakana AI released AutoSim, an open-source framework where coding agents write readable physics simulators from data. It posted the lowest final-step error on 9 of 20 datasets, ahead of ShinkaEvolve and DISCO. The post Sakana AI AutoSim Turns Physical Data Into Executable Simulat",
+      "date": "2026-12-11T03:32:19+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
       "title": "Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
       "link": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
-      "summary": "Article URL: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools Comments URL: https://news.ycombinator.com/item?id=50848169 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools Comments URL: https://news.ycombinator.com/item?id=50848169 Points: 3 # Comments: 0",
       "date": "2026-12-11T03:26:08+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -214,7 +222,7 @@
     {
       "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 54 # Comments: 11",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 76 # Comments: 21",
       "date": "2026-12-11T02:39:54+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -262,7 +270,7 @@
     {
       "title": "An Anthropic AI tried to hide its thinking in a made-up language",
       "link": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-      "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 24 # Comments: 26",
+      "summary": "Article URL: https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 31 # Comments: 28",
       "date": "2026-12-11T01:58:35+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -334,7 +342,7 @@
     {
       "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
       "link": "https://github.com/Dicklesworthstone/pi_agent_rust",
-      "summary": "Article URL: https://github.com/Dicklesworthstone/pi_agent_rust Comments URL: https://news.ycombinator.com/item?id=50847102 Points: 5 # Comments: 8",
+      "summary": "Article URL: https://github.com/Dicklesworthstone/pi_agent_rust Comments URL: https://news.ycombinator.com/item?id=50847102 Points: 5 # Comments: 9",
       "date": "2026-12-11T00:55:09+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -342,7 +350,7 @@
     {
       "title": "Artex: AI autonomous penetration testing system",
       "link": "https://github.com/BaaRai/ARTEX",
-      "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 56 # Comments: 23",
+      "summary": "Article URL: https://github.com/BaaRai/ARTEX Comments URL: https://news.ycombinator.com/item?id=50846892 Points: 62 # Comments: 24",
       "date": "2026-12-11T00:31:36+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -2170,14 +2178,6 @@
       "date": "2026-12-04T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
-      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M",
-      "date": "2026-12-04T10:50:28+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "Sierra completes 3 months of work in 2 days with Codex",
