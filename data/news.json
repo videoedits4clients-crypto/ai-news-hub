@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:35:54.149684+00:00",
+  "updated": "2026-12-12T00:51:10.546283+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,26 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "datasette-graphql 3.2a0",
+      "date": "2026-12-11T21:16:05+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "datasette-graphql 3.2a0",
+          "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+        },
+        {
+          "source": "Simon Willison",
+          "title": "datasette-llm 0.2a0",
+          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "Who is Time Person of The Year Dario Amodei?",
@@ -102,47 +122,6 @@
     },
     {
       "count": 2,
-      "title": "datasette-llm 0.3a0",
-      "date": "2026-12-07T07:03:41+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "datasette-llm 0.3a0",
-          "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "datasette-llm 0.2a0",
-          "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "date": "2026-12-05T18:13:53+00:00",
-      "sources": [
-        "OpenAI News",
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "Quoting Joint statement from OpenAI and Anthropic",
-          "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
-        },
-        {
-          "source": "OpenAI News",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Introducing Gemini 4 Neon",
       "date": "2026-11-18T21:35:43+00:00",
       "sources": [
@@ -163,6 +142,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Race to protect the internet as AI cracks foundations of digital security",
+      "link": "https://www.rnz.co.nz/news/world/3177830/race-to-protect-the-internet-as-ai-cracks-foundations-of-digital-security",
+      "summary": "Article URL: https://www.rnz.co.nz/news/world/3177830/race-to-protect-the-internet-as-ai-cracks-foundations-of-digital-security Comments URL: https://news.ycombinator.com/item?id=50861300 Points: 5 # Comments: 0",
+      "date": "2026-12-12T00:39:45+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
     {
       "title": "Ryanair reports data breach, affecting half a million passengers",
       "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
@@ -238,10 +225,18 @@
     {
       "title": "AI is about to bestow income inequality we've never seen before",
       "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy Comments URL: https://news.ycombinator.com/item?id=50860283 Points: 14 # Comments: 8",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy Comments URL: https://news.ycombinator.com/item?id=50860283 Points: 17 # Comments: 8",
       "date": "2026-12-11T22:36:40+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per tas",
+      "date": "2026-12-11T22:30:41+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
@@ -322,6 +317,14 @@
       "date": "2026-12-11T21:25:31+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "date": "2026-12-11T21:16:05+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
@@ -406,7 +409,7 @@
     {
       "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
       "link": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/ Comments URL: https://news.ycombinator.com/item?id=50857589 Points: 4 # Comments: 3",
+      "summary": "Article URL: https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/ Comments URL: https://news.ycombinator.com/item?id=50857589 Points: 4 # Comments: 4",
       "date": "2026-12-11T19:08:01+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -464,14 +467,6 @@
       "link": "https://www.micro1.ai/blog/american-data",
       "summary": "Article URL: https://www.micro1.ai/blog/american-data Comments URL: https://news.ycombinator.com/item?id=50857000 Points: 4 # Comments: 1",
       "date": "2026-12-11T18:26:42+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The Big Problem with the Next Leg of AI Funding",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding",
-      "summary": "Article URL: https://www.bloomberg.com/news/newsletters/2026-12-11/the-big-problem-with-the-next-leg-of-ai-funding Comments URL: https://news.ycombinator.com/item?id=50856992 Points: 2 # Comments: 0",
-      "date": "2026-12-11T18:25:35+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -2164,14 +2159,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s",
-      "date": "2026-12-05T18:13:53+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
       "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
       "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The post Sakana AI Introduces HilbNets, a Uni",
@@ -2202,14 +2189,6 @@
       "date": "2026-12-05T09:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Quoting Lawrence Lessig",
-      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said ",
-      "date": "2026-12-05T06:14:18+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Tech Now",
