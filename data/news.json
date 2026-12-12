@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T10:20:53.703890+00:00",
+  "updated": "2026-12-12T10:36:24.898741+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -143,9 +143,33 @@
   ],
   "items": [
     {
+      "title": "Trump memo stresses unmet cyber defenses amid AI-fueled attack surge",
+      "link": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
+      "summary": "Article URL: https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/ Comments URL: https://news.ycombinator.com/item?id=50864380 Points: 3 # Comments: 0",
+      "date": "2026-12-12T10:23:48+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "One-shot fifteen minute game creation as an AI benchmark",
+      "link": "https://news.ycombinator.com/item?id=50864361",
+      "summary": "Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1]. It took 15 minutes on high reasoning effort, no extra skills, no dependencies and no pre-made nor imagegen assets. The game is fully procedural. I wa",
+      "date": "2026-12-12T10:19:00+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Ask HN: Anyone using Agentic AI for business networking?",
+      "link": "https://news.ycombinator.com/item?id=50864296",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50864296 Points: 2 # Comments: 0",
+      "date": "2026-12-12T10:06:32+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Own the Territory: Base-3 Territory V9 Defeats Machine-Speed AI Malware",
       "link": "https://www.reddit.com/u/vrkonstrukt/s/2hKiTzfJaB",
-      "summary": "Article URL: https://www.reddit.com/u/vrkonstrukt/s/2hKiTzfJaB Comments URL: https://news.ycombinator.com/item?id=50864196 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.reddit.com/u/vrkonstrukt/s/2hKiTzfJaB Comments URL: https://news.ycombinator.com/item?id=50864196 Points: 2 # Comments: 0",
       "date": "2026-12-12T09:45:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -201,7 +225,7 @@
     {
       "title": "Is AI killing Advent of Code? It's half the size it used to be",
       "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
-      "summary": "Article URL: https://blog.peng.ly/advent-of-code-is-shrinking/ Comments URL: https://news.ycombinator.com/item?id=50863489 Points: 18 # Comments: 34",
+      "summary": "Article URL: https://blog.peng.ly/advent-of-code-is-shrinking/ Comments URL: https://news.ycombinator.com/item?id=50863489 Points: 21 # Comments: 36",
       "date": "2026-12-12T07:46:04+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -225,7 +249,7 @@
     {
       "title": "Search smuggling: AI rigs its research to prove its point",
       "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 91 # Comments: 26",
+      "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 112 # Comments: 33",
       "date": "2026-12-12T06:09:21+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -313,7 +337,7 @@
     {
       "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
       "link": "https://eraofai.org/",
-      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 63 # Comments: 21",
+      "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 65 # Comments: 21",
       "date": "2026-12-12T01:34:36+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -367,14 +391,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Types of AI-driven disempowerment, good and bad (Tyler Cowen)",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
-      "summary": "Article URL: https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html Comments URL: https://news.ycombinator.com/item?id=50861006 Points: 4 # Comments: 0",
-      "date": "2026-12-12T00:00:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datas",
@@ -383,28 +399,12 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Fit for the race: The anatomy of an AI-native organization",
-      "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
-      "summary": "Article URL: https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization Comments URL: https://news.ycombinator.com/item?id=50860751 Points: 1 # Comments: 0",
-      "date": "2026-12-11T23:27:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, ",
       "date": "2026-12-11T23:13:05+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "FreeBSD Receives $450k+ USD for Work on AI-Assisted Vulnerability Discovery",
-      "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
-      "summary": "Article URL: https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery Comments URL: https://news.ycombinator.com/item?id=50860486 Points: 4 # Comments: 0",
-      "date": "2026-12-11T22:58:18+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "GPT-6.3 Astra",
