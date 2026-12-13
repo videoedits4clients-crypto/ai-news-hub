@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:06:36.905934+00:00",
+  "updated": "2026-12-13T22:21:05.071563+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -83,26 +83,6 @@
     },
     {
       "count": 2,
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "date": "2026-12-09T23:56:27+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-          "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-          "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "datasette-llama-server-mac 1.1.1a0",
       "date": "2026-12-09T22:58:54+00:00",
       "sources": [
@@ -143,6 +123,14 @@
     }
   ],
   "items": [
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie",
+      "date": "2026-12-13T22:16:51+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
     {
       "title": "Next year, Apple could launch smart glasses and so many iPhones",
       "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -2166,14 +2154,6 @@
       "date": "2026-12-07T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In thi",
-      "date": "2026-12-06T21:40:29+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
