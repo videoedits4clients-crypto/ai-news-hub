@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:21:29.730864+00:00",
+  "updated": "2026-12-13T11:36:30.939390+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -142,6 +142,14 @@
     }
   ],
   "items": [
+    {
+      "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-St",
+      "date": "2026-12-13T11:27:32+00:00",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490-150x150.png",
+      "source": "MarkTechPost"
+    },
     {
       "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
       "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
@@ -1445,14 +1453,6 @@
       "date": "2026-12-09T23:56:27+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model",
-      "link": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/",
-      "summary": "Cohere Transcribe 2.0 is a 2B open-weight speech recognition model with word timestamps, 14 languages and an Apache 2.0 license. A 450M Nano variant targets consumer devices and runs 8,120x real time on 1 H100. The post Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recogn",
-      "date": "2026-12-09T23:43:06+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "datasette-llama-server-mac 1.1.1a0",
