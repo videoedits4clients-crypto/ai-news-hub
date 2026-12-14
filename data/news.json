@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T21:50:31.039849+00:00",
+  "updated": "2026-12-14T22:06:54.897691+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -166,6 +166,22 @@
   ],
   "items": [
     {
+      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "date": "2026-12-14T21:56:04+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "summary": "",
+      "date": "2026-12-14T21:49:44+00:00",
+      "image": "",
+      "source": "Hugging Face"
+    },
+    {
       "title": "Rekallix – a story chat and AI companion that remembers what you told it",
       "link": "https://app.rekallix.com/try?src=hn",
       "summary": "Article URL: https://app.rekallix.com/try?src=hn Comments URL: https://news.ycombinator.com/item?id=50897672 Points: 1 # Comments: 0",
@@ -176,18 +192,10 @@
     {
       "title": "The New Science of Managing Agents: Organizing and Scaling AI Agent Systems",
       "link": "https://agent-sciences.org/blog/ams/",
-      "summary": "Article URL: https://agent-sciences.org/blog/ams/ Comments URL: https://news.ycombinator.com/item?id=50897649 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://agent-sciences.org/blog/ams/ Comments URL: https://news.ycombinator.com/item?id=50897649 Points: 2 # Comments: 0",
       "date": "2026-12-14T21:46:22+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "date": "2026-12-14T21:36:24+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Assange on AI",
@@ -200,7 +208,7 @@
     {
       "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
       "link": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
-      "summary": "Article URL: https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ Comments URL: https://news.ycombinator.com/item?id=50897446 Points: 2 # Comments: 2",
+      "summary": "Article URL: https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/ Comments URL: https://news.ycombinator.com/item?id=50897446 Points: 2 # Comments: 3",
       "date": "2026-12-14T21:31:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -400,7 +408,7 @@
     {
       "title": "AI cyberattacks will be good for software engineers",
       "link": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "summary": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50895908 Points: 4 # Comments: 1",
+      "summary": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50895908 Points: 5 # Comments: 1",
       "date": "2026-12-14T19:47:59+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -537,6 +545,14 @@
       "title": "Meet Skydive",
       "link": "https://openai.com/index/meet-skydive",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "2026-12-14T18:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "date": "2026-12-14T18:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -1918,14 +1934,6 @@
       "source": "OpenAI News"
     },
     {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "summary": "",
-      "date": "2026-12-09T17:04:49+00:00",
-      "image": "",
-      "source": "Hugging Face"
-    },
-    {
       "title": "AI Feature Films Test the Limits of Model Consistency",
       "link": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
       "summary": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent. So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the acc",
@@ -2644,14 +2652,6 @@
       "date": "2026-12-02T11:57:59+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "date": "2026-12-02T08:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
     },
     {
       "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
