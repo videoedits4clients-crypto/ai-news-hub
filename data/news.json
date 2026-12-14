@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:20:58.008715+00:00",
+  "updated": "2026-12-14T00:36:31.255422+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -124,6 +124,14 @@
   ],
   "items": [
     {
+      "title": "Who's Liable for AI?",
+      "link": "https://keenen.xyz/whos-liable-for-ai/",
+      "summary": "Article URL: https://keenen.xyz/whos-liable-for-ai/ Comments URL: https://news.ycombinator.com/item?id=50883310 Points: 2 # Comments: 0",
+      "date": "2026-12-14T00:23:53+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Ask HN: What are you working on without AI? (December 2026)",
       "link": "https://news.ycombinator.com/item?id=50883203",
       "summary": "I understand the battle is lost, but for those uninspired by an enormous list of AI powered hobby projects and new agentic coding platforms, what are you building by hand for humans? Comments URL: https://news.ycombinator.com/item?id=50883203 Points: 1 # Comments: 0",
@@ -146,6 +154,14 @@
       "date": "2026-12-14T00:01:40+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML form",
+      "date": "2026-12-13T23:45:15+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Should India's bank customers be worried about their money?",
@@ -348,12 +364,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Claude users' biggest request is AI safety",
+      "title": "Claude users’ biggest request is AI safety",
       "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/ Comments URL: https://news.ycombinator.com/item?id=50880159 Points: 3 # Comments: 1",
-      "date": "2026-12-13T19:34:30+00:00",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date": "2026-12-13T19:33:17+00:00",
       "image": "",
-      "source": "Hacker News AI"
+      "source": "TechCrunch AI"
     },
     {
       "title": "Jason White on the irresistible lure of AI – cartoon",
@@ -2124,14 +2140,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Datasette release notes to Markdown",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-      "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredTe",
-      "date": "2026-12-07T02:22:36+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "Harness Adapters for All, Now!",
       "link": "https://huggingface.co/blog/harness-adapters-for-all",
       "summary": "",
@@ -3314,14 +3322,6 @@
       "date": "2026-11-02T14:30:54+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "Was I wrong about open models & cyber risks?",
-      "link": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
-      "summary": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
-      "date": "2026-10-30T17:36:56+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!NQ70!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff51bb5d0-4390-4676-af4a-6bc8199412d5_2006x1362.png",
-      "source": "Interconnects"
     }
   ]
 }
