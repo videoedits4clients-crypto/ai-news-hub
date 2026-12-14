@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:51:25.761101+00:00",
+  "updated": "2026-12-14T17:06:25.274255+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -120,29 +120,65 @@
           "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "Microsoft Research Focus – Edition #98",
-      "date": "2026-11-12T21:31:57+00:00",
-      "sources": [
-        "Microsoft Research"
-      ],
-      "links": [
-        {
-          "source": "Microsoft Research",
-          "title": "Microsoft Research Focus – Edition #98",
-          "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/"
-        },
-        {
-          "source": "Microsoft Research",
-          "title": "Microsoft Research Focus – Edition #97",
-          "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/"
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more eff",
+      "date": "2026-12-14T17:01:03+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Burnham begins push at G20 summit in Miami for global agreement on AI safety",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "summary": "PM says he hopes to finalise deal when UK hosts meeting next year but it will be ‘challenge’ to win over US and China Andy Burnham has begun a charm offensive at the G20 to convince world leaders to sign up to global AI safety standards, admitting it will be a “challenge” to get ",
+      "date": "2026-12-14T17:00:56+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "link": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, ",
+      "date": "2026-12-14T17:00:41+00:00",
+      "image": "",
+      "source": "Meta AI Engineering"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "date": "2026-12-14T17:00:00+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
+      "link": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/",
+      "summary": "We’re sharing how we applied the methodology we recently used to migrate Meta’s data ingestion system to the migration of our ads ranking data pipelines. This post covers what we reused, what we had to build from scratch, and where we see opportunities to make the next migration ",
+      "date": "2026-12-14T16:59:59+00:00",
+      "image": "",
+      "source": "Meta AI Engineering"
+    },
+    {
+      "title": "Jim Cramer says these are two stocks to buy for your kids",
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "date": "2026-12-14T16:57:26+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated",
+      "date": "2026-12-14T16:49:08+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
@@ -522,7 +558,7 @@
     {
       "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
       "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and r",
+      "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and re",
       "date": "2026-12-13T15:00:07+00:00",
       "image": "",
       "source": "The Guardian AI"
@@ -1048,14 +1084,6 @@
       "source": "Interconnects"
     },
     {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI",
-      "date": "2026-12-11T14:24:25+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
       "link": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
       "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services Your personal in",
@@ -1118,14 +1146,6 @@
       "date": "2026-12-11T12:02:45+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
-      "link": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-      "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, sh",
-      "date": "2026-12-11T12:00:06+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
@@ -1304,14 +1324,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
-      "date": "2026-12-10T21:36:33+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
       "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
@@ -1438,14 +1450,6 @@
       "date": "2026-12-10T15:32:23+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "date": "2026-12-10T15:20:13+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -2832,14 +2836,6 @@
       "source": "Meta AI Engineering"
     },
     {
-      "title": "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem",
-      "link": "https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/",
-      "summary": "As ML ecosystems grow to a large number of production models, the bottleneck is no longer inventing new techniques to improve these models, but rather shipping them reliably and efficiently across a fragmented model space, creating a rising tide that lifts all the boats. At Meta,",
-      "date": "2026-11-18T16:59:38+00:00",
-      "image": "",
-      "source": "Meta AI Engineering"
-    },
-    {
       "title": "Startup Makes Headway Toward Formalizing All of Math With AI",
       "link": "https://spectrum.ieee.org/enormous-theorem-ai",
       "summary": "As Axiom Math ’s AI swarm was putting the final touches on the automatic verification of a 15,000-page proof of the classification of finite simple groups (CFSG) , colloquially referred to as the “enormous theorem,” on Sunday, 25 October, the company’s Founding Mathematician Ken ",
@@ -2966,14 +2962,6 @@
       "date": "2026-11-13T19:00:03+00:00",
       "image": "https://spectrum.ieee.org/media-library/conceptual-illustration-of-planet-earth-surrounded-by-educational-objects-such-as-a-microscope-beaker-and-textbook.jpg?id=68675346&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-      "link": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
-      "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon appeared first on Engineering at Meta .",
-      "date": "2026-11-13T17:00:39+00:00",
-      "image": "",
-      "source": "Meta AI Engineering"
     },
     {
       "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
@@ -3204,14 +3192,6 @@
       "link": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/",
       "summary": "Evaluating Microsoft Copilot at enterprise scale requires test data that captures the full complexity of real organizations, yet real enterprise data contains sensitive information that cannot be used for evaluation under any circumstances. The post From synthetic enterprise data",
       "date": "2026-10-30T13:05:28+00:00",
-      "image": "",
-      "source": "Microsoft Research"
-    },
-    {
-      "title": "Microsoft Research Focus – Edition #97",
-      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-97/",
-      "summary": "Host Sowbhagya Suresh shares some of the latest news and cutting-edge research from across Microsoft—from understanding the challenges facing coding agents to uncovering how people use AI at work and improving extended-range weather forecasting. The post Microsoft Research Focus ",
-      "date": "2026-10-29T19:19:16+00:00",
       "image": "",
       "source": "Microsoft Research"
     },
