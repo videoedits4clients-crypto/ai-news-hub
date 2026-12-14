@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T14:36:22.187565+00:00",
+  "updated": "2026-12-14T14:51:07.856247+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,6 +41,27 @@
   "trending": [
     {
       "count": 2,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "date": "2026-12-14T14:38:35+00:00",
+      "sources": [
+        "Hacker News AI",
+        "TechCrunch AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://agentic.tracebit.com/agents-play-games/"
+        },
+        {
+          "source": "TechCrunch AI",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
       "date": "2026-12-14T13:08:19+00:00",
       "sources": [
@@ -57,27 +78,6 @@
           "source": "BBC Technology",
           "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
           "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "date": "2026-12-13T15:00:00+00:00",
-      "sources": [
-        "TechCrunch AI",
-        "The Verge AI"
-      ],
-      "links": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        },
-        {
-          "source": "The Verge AI",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         }
       ]
     },
@@ -123,6 +123,46 @@
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive",
+      "date": "2026-12-14T14:50:12+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "How long does a Rust rewrite take with AI?",
+      "link": "https://genaipod.substack.com/p/migration-factory",
+      "summary": "Article URL: https://genaipod.substack.com/p/migration-factory Comments URL: https://news.ycombinator.com/item?id=50890630 Points: 1 # Comments: 1",
+      "date": "2026-12-14T14:41:51+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "‘Agency’ named as Merriam-Webster’s word of the year amid AI ‘unease’",
+      "link": "https://www.theguardian.com/us-news/2026/dec/14/merriam-webster-dictionary-word-of-the-year",
+      "summary": "Merriam-Webster’s editor at large says the word speaks to a ‘fundamental understanding of what it means to be human’ In a year of AI doomsday scenarios that prompted some people to stockpile food, water and generators, Merriam-Webster chose a word of the year aligned with those f",
+      "date": "2026-12-14T14:41:21+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+      "date": "2026-12-14T14:40:55+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://agentic.tracebit.com/agents-play-games/",
+      "summary": "Article URL: https://agentic.tracebit.com/agents-play-games/ Comments URL: https://news.ycombinator.com/item?id=50890592 Points: 1 # Comments: 0",
+      "date": "2026-12-14T14:38:35+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
     {
       "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
       "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
@@ -182,7 +222,7 @@
     {
       "title": "Show HN: WriteReplay – get replies written by a human, with AI-likelihood score",
       "link": "https://www.writereplay.com/",
-      "summary": "Article URL: https://www.writereplay.com/ Comments URL: https://news.ycombinator.com/item?id=50890049 Points: 1 # Comments: 2",
+      "summary": "Article URL: https://www.writereplay.com/ Comments URL: https://news.ycombinator.com/item?id=50890049 Points: 1 # Comments: 1",
       "date": "2026-12-14T13:59:38+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -226,14 +266,6 @@
       "date": "2026-12-14T13:45:26+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
-      "date": "2026-12-14T13:43:44+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Opinion: Aerospace Supply Chain's Next Headache–The AI Build-Out",
@@ -342,7 +374,7 @@
     {
       "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
       "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ Comments URL: https://news.ycombinator.com/item?id=50888828 Points: 23 # Comments: 22",
+      "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ Comments URL: https://news.ycombinator.com/item?id=50888828 Points: 26 # Comments: 25",
       "date": "2026-12-14T12:20:10+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -350,32 +382,8 @@
     {
       "title": "AI Is Not Intelligent",
       "link": "https://firstthings.com/ai-is-not-intelligent/",
-      "summary": "Article URL: https://firstthings.com/ai-is-not-intelligent/ Comments URL: https://news.ycombinator.com/item?id=50888819 Points: 26 # Comments: 58",
+      "summary": "Article URL: https://firstthings.com/ai-is-not-intelligent/ Comments URL: https://news.ycombinator.com/item?id=50888819 Points: 27 # Comments: 60",
       "date": "2026-12-14T12:19:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Doomer arguments are surprisingly unpersuasive",
-      "link": "https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/",
-      "summary": "Article URL: https://blog.caseyhandmer.com/2026/12/13/ai-doomer-arguments-are-surprisingly-unpersuasive-given-that-persuasion-is-a-skill-that-can-be-learned/ Comments URL: https://news.ycombinator.com/item?id=50888817 Points: 10 # Comments: 3",
-      "date": "2026-12-14T12:19:29+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "When will AI start improving itself recursively?",
-      "link": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
-      "summary": "Article URL: https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively Comments URL: https://news.ycombinator.com/item?id=50888783 Points: 2 # Comments: 0",
-      "date": "2026-12-14T12:15:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Australian researchers create font to frustrate AI bots",
-      "link": "https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html",
-      "summary": "Article URL: https://techxplore.com/news/2026-12-australian-font-frustrate-ai-bots.html Comments URL: https://news.ycombinator.com/item?id=50888669 Points: 2 # Comments: 0",
-      "date": "2026-12-14T12:03:27+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -754,14 +762,6 @@
       "date": "2026-12-12T20:50:56+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
-      "date": "2026-12-12T19:13:34+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
@@ -1274,14 +1274,6 @@
       "date": "2026-12-11T11:15:53+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "AI is about to bestow income inequality we’ve never seen before",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-      "summary": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality that artificial intelligence is about to bestow on t",
-      "date": "2026-12-11T11:00:04+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -3322,6 +3314,14 @@
       "date": "2026-11-04T18:07:05+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png",
       "source": "Google Research"
+    },
+    {
+      "title": "How big is the open model economy today?",
+      "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+      "summary": "Our first open model economy research note for paid subscribers.",
+      "date": "2026-11-04T16:35:44+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!hFZ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c5f2798-10bc-487a-8932-5f851ad61b24_1600x840.svg",
+      "source": "Interconnects"
     }
   ]
 }
