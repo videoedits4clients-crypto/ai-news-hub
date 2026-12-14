@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T15:20:28.274004+00:00",
+  "updated": "2026-12-14T15:36:37.512833+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,27 +41,6 @@
   "trending": [
     {
       "count": 2,
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "date": "2026-12-14T14:38:35+00:00",
-      "sources": [
-        "Hacker News AI",
-        "TechCrunch AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "Researchers derailed AI cyberattacks with video games",
-          "link": "https://agentic.tracebit.com/agents-play-games/"
-        },
-        {
-          "source": "TechCrunch AI",
-          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
       "date": "2026-12-14T13:08:19+00:00",
       "sources": [
@@ -78,6 +57,27 @@
           "source": "BBC Technology",
           "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
           "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "date": "2026-12-13T15:00:00+00:00",
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "TechCrunch AI",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "source": "The Verge AI",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
         }
       ]
     },
@@ -144,12 +144,28 @@
   ],
   "items": [
     {
+      "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
+      "link": "https://spectrum.ieee.org/ai-painting-dynamic-brushstroke",
+      "summary": "This article is part of our exclusive IEEE Journal Watch series in partnership with IEEE Xplore. Vincent Van Gogh’s The Starry Night has long captivated audiences around the world in large part due to the dynamic brushstrokes the artist used across the canvas. Long swirling brush",
+      "date": "2026-12-14T15:30:01+00:00",
+      "image": "https://spectrum.ieee.org/media-library/close-up-of-an-industrial-robotic-arm-using-a-paint-brush-to-create-a-landscape-scene-on-paper.jpg?id=68899896&width=980",
+      "source": "IEEE Spectrum AI"
+    },
+    {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
       "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o",
-      "date": "2026-12-14T15:15:24+00:00",
+      "date": "2026-12-14T15:16:47+00:00",
       "image": "",
       "source": "The Verge AI"
+    },
+    {
+      "title": "Users report December Windows 11 update falling at the final hurdle",
+      "link": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+      "summary": "Some PCs reach 99% before failing, with October's preview release under suspicion",
+      "date": "2026-12-14T15:15:00+00:00",
+      "image": "https://image.theregister.com/?imageId=226129&width=800",
+      "source": "The Register"
     },
     {
       "title": "Stack Overflow’s boss insists it isn’t dying",
@@ -158,54 +174,6 @@
       "date": "2026-12-14T15:05:50+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
-      "link": "https://nanobanana3generator.com/",
-      "summary": "Article URL: https://nanobanana3generator.com/ Comments URL: https://news.ycombinator.com/item?id=50890909 Points: 1 # Comments: 0",
-      "date": "2026-12-14T15:01:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "All I want for Christmas is a mass casualty AI incident",
-      "link": "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident",
-      "summary": "Article URL: https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident Comments URL: https://news.ycombinator.com/item?id=50890895 Points: 1 # Comments: 1",
-      "date": "2026-12-14T15:01:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI's Biggest Impact on Cyberwarfare Could Go Unnoticed",
-      "link": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
-      "summary": "Article URL: https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/ Comments URL: https://news.ycombinator.com/item?id=50890859 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:58:23+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Project Vellum – Meta's effort to train AI on books without paying the author",
-      "link": "https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors",
-      "summary": "Article URL: https://www.politico.com/news/2026/12/14/project-vellum-inside-metas-effort-train-ai-on-millions-of-books-without-paying-the-authors Comments URL: https://news.ycombinator.com/item?id=50890838 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:56:14+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "link": "https://news.ycombinator.com/item?id=50890747",
-      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive",
-      "date": "2026-12-14T14:50:12+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "How long does a Rust rewrite take with AI?",
-      "link": "https://genaipod.substack.com/p/migration-factory",
-      "summary": "Article URL: https://genaipod.substack.com/p/migration-factory Comments URL: https://news.ycombinator.com/item?id=50890630 Points: 1 # Comments: 1",
-      "date": "2026-12-14T14:41:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "‘Agency’ named as Merriam-Webster’s word of the year amid unease over AI",
@@ -224,100 +192,12 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "link": "https://agentic.tracebit.com/agents-play-games/",
-      "summary": "Article URL: https://agentic.tracebit.com/agents-play-games/ Comments URL: https://news.ycombinator.com/item?id=50890592 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:38:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
       "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
       "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
       "date": "2026-12-14T14:32:45+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-      "link": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f",
-      "summary": "Article URL: https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f Comments URL: https://news.ycombinator.com/item?id=50890400 Points: 1 # Comments: 1",
-      "date": "2026-12-14T14:25:10+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "FAQs on the Commercial Use of Elsevier Content with Generative AI",
-      "link": "https://www.elsevier.support/dataasaservice/news/faqs-on-the-commercial-use-of-elsevier-content-with-generative-ai",
-      "summary": "Article URL: https://www.elsevier.support/dataasaservice/news/faqs-on-the-commercial-use-of-elsevier-content-with-generative-ai Comments URL: https://news.ycombinator.com/item?id=50890379 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:23:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily",
-      "link": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
-      "summary": "Article URL: https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/ Comments URL: https://news.ycombinator.com/item?id=50890349 Points: 2 # Comments: 1",
-      "date": "2026-12-14T14:21:23+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Why the Investment Case for AI Is on Shaky Ground",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-10/why-ai-investment-case-still-looks-fragile-despite-openai-anthropic-valuations Comments URL: https://news.ycombinator.com/item?id=50890241 Points: 2 # Comments: 0",
-      "date": "2026-12-14T14:13:02+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Mico – an AI chat that finds activatable mobile plans in Italy",
-      "link": "https://chiedimico.it",
-      "summary": "Article URL: https://chiedimico.it Comments URL: https://news.ycombinator.com/item?id=50890193 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:09:26+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The era of proactive, adaptive, sentinel AI agents is here",
-      "link": "https://armincat.com/articles/always-on-agents",
-      "summary": "Article URL: https://armincat.com/articles/always-on-agents Comments URL: https://news.ycombinator.com/item?id=50890182 Points: 1 # Comments: 0",
-      "date": "2026-12-14T14:08:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Ask HN: What is your AI coding setup now?",
-      "link": "https://news.ycombinator.com/item?id=50890166",
-      "summary": "I've been using mostly plain Claude Code and Codex (both bubblewrapped on linux) but want to experiment with other harnesses / coding models. Would love to hear how you have your setup especially if you're using open models. Comments URL: https://news.ycombinator.com/item?id=5089",
-      "date": "2026-12-14T14:06:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: WriteReplay – get replies written by a human, with AI-likelihood score",
-      "link": "https://www.writereplay.com/",
-      "summary": "Article URL: https://www.writereplay.com/ Comments URL: https://news.ycombinator.com/item?id=50890049 Points: 1 # Comments: 1",
-      "date": "2026-12-14T13:59:38+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Graduated College for Me",
-      "link": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
-      "summary": "Article URL: https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html Comments URL: https://news.ycombinator.com/item?id=50889996 Points: 6 # Comments: 2",
-      "date": "2026-12-14T13:55:14+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The Myth of a superhuman AI (2017) [pdf]",
-      "link": "https://kk.org/wp-content/uploads/2017/05/Myth_Superhuman_Backchannel.pdf",
-      "summary": "Article URL: https://kk.org/wp-content/uploads/2017/05/Myth_Superhuman_Backchannel.pdf Comments URL: https://news.ycombinator.com/item?id=50889982 Points: 1 # Comments: 0",
-      "date": "2026-12-14T13:54:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
@@ -336,68 +216,12 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Auction Finder USA – AI search across 271K+ live auctions in all 50 states",
-      "link": "https://auctionfinderusa.com/",
-      "summary": "Article URL: https://auctionfinderusa.com/ Comments URL: https://news.ycombinator.com/item?id=50889852 Points: 1 # Comments: 0",
-      "date": "2026-12-14T13:45:26+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Opinion: Aerospace Supply Chain's Next Headache–The AI Build-Out",
-      "link": "https://aviationweek.com/aerospace/manufacturing-supply-chain/opinion-aerospace-supply-chains-next-headache-ai-build-out",
-      "summary": "Article URL: https://aviationweek.com/aerospace/manufacturing-supply-chain/opinion-aerospace-supply-chains-next-headache-ai-build-out Comments URL: https://news.ycombinator.com/item?id=50889726 Points: 1 # Comments: 0",
-      "date": "2026-12-14T13:34:58+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Wealth Is Transforming Philanthropy",
-      "link": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
-      "summary": "Article URL: https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy Comments URL: https://news.ycombinator.com/item?id=50889685 Points: 2 # Comments: 0",
-      "date": "2026-12-14T13:32:39+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Languages, AI and Bhutan",
-      "link": "https://web.archive.org/web/20261211020704/https://kuenselonline.com/news/languages-ai-and-bhutan",
-      "summary": "Article URL: https://web.archive.org/web/20261211020704/https://kuenselonline.com/news/languages-ai-and-bhutan Comments URL: https://news.ycombinator.com/item?id=50889669 Points: 1 # Comments: 1",
-      "date": "2026-12-14T13:31:45+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: WinPod – let your AI agent drive a spare Windows PC over MCP",
-      "link": "https://github.com/shifatmasud/winpod",
-      "summary": "Article URL: https://github.com/shifatmasud/winpod Comments URL: https://news.ycombinator.com/item?id=50889633 Points: 1 # Comments: 0",
-      "date": "2026-12-14T13:29:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
       "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
       "date": "2026-12-14T13:08:19+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Show HN: ChatFerret – local full-text search for your claude.ai history",
-      "link": "https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk",
-      "summary": "Article URL: https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk Comments URL: https://news.ycombinator.com/item?id=50889288 Points: 1 # Comments: 0",
-      "date": "2026-12-14T13:02:33+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Current State of AI for Mathemathics",
-      "link": "https://j-stoerk.github.io/post-popping-the-convex-hull.html",
-      "summary": "Article URL: https://j-stoerk.github.io/post-popping-the-convex-hull.html Comments URL: https://news.ycombinator.com/item?id=50889264 Points: 2 # Comments: 0",
-      "date": "2026-12-14T13:01:08+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
@@ -408,20 +232,20 @@
       "source": "IEEE Spectrum AI"
     },
     {
-      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "link": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/",
-      "summary": "Article URL: https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade/ Comments URL: https://news.ycombinator.com/item?id=50889216 Points: 1 # Comments: 0",
-      "date": "2026-12-14T12:57:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
       "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
       "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
       "date": "2026-12-14T12:53:07+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+      "summary": "Britain's national fusion lab says incident is contained, but full extent of breach remains unclear",
+      "date": "2026-12-14T12:34:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316372&width=800",
+      "source": "The Register"
     },
     {
       "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
@@ -472,6 +296,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "Remember Gumtree? Time to change that password",
+      "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+      "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
+      "date": "2026-12-14T11:33:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5303188&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
       "summary": "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring. The breakthrough could unlock a new generation of smaller, more powerful, and energy-efficient computer chips",
@@ -504,12 +336,28 @@
       "source": "Wired AI"
     },
     {
+      "title": "Travelodge checks in with customers after booking system breach",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
+      "date": "2026-12-14T10:15:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316337&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
       "date": "2026-12-14T10:00:00+00:00",
       "image": "",
       "source": "MIT Tech Review"
+    },
+    {
+      "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+      "link": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+      "summary": "AI does Apple better than Apple does AI",
+      "date": "2026-12-14T09:31:00+00:00",
+      "image": "https://image.theregister.com/?imageId=1685778&width=800",
+      "source": "The Register"
     },
     {
       "title": "Microsoft president warns lack of public trust could hold back AI innovation",
@@ -526,6 +374,14 @@
       "date": "2026-12-14T06:49:05+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+      "link": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+      "summary": "Warns we’re now in ‘a world where even large, for-profit companies are struggling to compete with tech giants for hardware’",
+      "date": "2026-12-14T06:12:56+00:00",
+      "image": "https://image.theregister.com/?imageId=5316312&width=800",
+      "source": "The Register"
     },
     {
       "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
@@ -550,6 +406,14 @@
       "date": "2026-12-14T03:39:58+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+      "link": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "date": "2026-12-14T01:08:39+00:00",
+      "image": "https://image.theregister.com/?imageId=5316296&width=800",
+      "source": "The Register"
     },
     {
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -696,6 +560,14 @@
       "source": "MarkTechPost"
     },
     {
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "link": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115",
+      "summary": "Have you tried turning it off and on again? Allow two days for a reply",
+      "date": "2026-12-13T08:33:00+00:00",
+      "image": "https://image.theregister.com/?imageId=249462&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
       "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
       "summary": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to th",
@@ -742,6 +614,14 @@
       "date": "2026-12-12T20:50:56+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers lef",
+      "date": "2026-12-12T19:13:34+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "The AI ‘race’ is pushing Australia into dangerous territory. We must slow down before it’s too late | Peter Lewis",
@@ -936,6 +816,14 @@
       "source": "The Verge AI"
     },
     {
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "link": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+      "date": "2026-12-11T21:56:04+00:00",
+      "image": "https://image.theregister.com/?imageId=5298012&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
@@ -950,6 +838,14 @@
       "date": "2026-12-11T21:16:05+00:00",
       "image": "",
       "source": "Simon Willison"
+    },
+    {
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "date": "2026-12-11T21:14:28+00:00",
+      "image": "https://image.theregister.com/?imageId=5316242&width=800",
+      "source": "The Register"
     },
     {
       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -1008,12 +904,28 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+      "link": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+      "summary": "A rounding error for Microsoft. A big deal for open source developers",
+      "date": "2026-12-11T17:15:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5309512&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
       "summary": "Health & Bioscience",
       "date": "2026-12-11T17:00:02+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
       "source": "Google Research"
+    },
+    {
+      "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+      "link": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+      "summary": "'Your system is failing, and yet you're getting more money'",
+      "date": "2026-12-11T16:25:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316184&width=800",
+      "source": "The Register"
     },
     {
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
@@ -1056,12 +968,28 @@
       "source": "BBC Technology"
     },
     {
+      "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+      "summary": "SPONSORED FEATURE: After speedy AI code generation rates led to downstream bottlenecks in CodeRabbit's SDLC, it undertook a revamp. It can now release code twenty times faster than just six months before.",
+      "date": "2026-12-11T16:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316035&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Jensen Huang had another bad day in Congress",
       "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "date": "2026-12-11T15:59:27+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "link": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "date": "2026-12-11T15:48:14+00:00",
+      "image": "https://image.theregister.com/?imageId=5316165&width=800",
+      "source": "The Register"
     },
     {
       "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
@@ -1126,6 +1054,14 @@
       "date": "2026-12-11T13:53:36+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+      "link": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+      "summary": "Buyers spent $227.6B in Q3, with GPU-accelerated systems accounting for 57%",
+      "date": "2026-12-11T13:26:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5312623&width=800",
+      "source": "The Register"
     },
     {
       "title": "Humans Have Rights. Machines Do Not",
@@ -3104,14 +3040,6 @@
       "source": "IEEE Spectrum AI"
     },
     {
-      "title": "NSF’s X-Labs Program Draws Support From Charities and Investors",
-      "link": "https://spectrum.ieee.org/national-science-foundation-x-labs",
-      "summary": "When the U.S. National Science Foundation began its X-Labs program in May, the agency said the higher-risk, higher-funded awards would create new kinds of partnerships that would confront urgent scientific and technological challenges. Now the NSF is doubling down on the idea, wi",
-      "date": "2026-11-11T13:00:03+00:00",
-      "image": "https://spectrum.ieee.org/media-library/three-men-conversing-in-front-of-a-construction-sign-on-a-dirt-lot.jpg?id=68653956&width=980",
-      "source": "IEEE Spectrum AI"
-    },
-    {
       "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
       "link": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
       "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or t",
@@ -3341,6 +3269,78 @@
       "summary": "#20",
       "date": "2026-10-25T11:49:00+00:00",
       "image": "",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Bringing foundational models to the front lines of TB screening",
+      "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+      "summary": "Generative AI",
+      "date": "2026-10-23T18:51:33+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "MIT scientists build a tiny robot that swims using living muscle cells",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261022081308.htm",
+      "summary": "MIT engineers have built a paper-thin swimming robot powered by living muscle cells that respond to flashes of light, allowing it to swim and steer through water. The breakthrough could pave the way for tiny, self-healing biological robots capable of exploring fragile environment",
+      "date": "2026-10-23T10:33:56+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261022081312.htm",
+      "summary": "Cambridge researchers have created a groundbreaking $10 optical sensor that delivers the precision of laboratory equipment in a device small enough for wearable technology. It identified foods, plastics, and medicines with 100% accuracy in tests and demonstrated the ability to mo",
+      "date": "2026-10-23T01:21:47+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Beyond tree cover: mapping the world’s forest types",
+      "link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
+      "summary": "A global map categorizing every 10-meter patch of land on Earth into distinct forest types.",
+      "date": "2026-10-22T14:30:24+00:00",
+      "image": "https://lh3.googleusercontent.com/Et3g0tNB_bC00f6cP94Y40QbqshCvf7_fg_gRVfZQoeVSc3Hn9g6jIenf1udZdACY4x-wpY_5tyy_LznFSlu0yhGCqfxKos6QFRRj4lad_hQHOBV8Q=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "People are taking an unapproved weight-loss drug. AI found something surprising",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261020085018.htm",
+      "summary": "Researchers analyzing nearly 150,000 Reddit posts uncovered unexpected symptom reports linked by users to unapproved versions of retatrutide, including increased appetite, sleep disturbances, and elevated heart rates. The findings differ from clinical trial results and highlight ",
+      "date": "2026-10-22T02:37:01+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+      "link": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+      "summary": "Health & Bioscience",
+      "date": "2026-10-21T16:23:53+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
+      "link": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
+      "summary": "Western open models strike back",
+      "date": "2026-10-20T17:04:21+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!ptGw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd500e8ff-94e8-4cf5-b99d-5d9aac7f0a8a_1024x768.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
+      "link": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Here’s a speech I gave on Saturday the 17th of October at the IMF meeting in Bangkok. This speech ",
+      "date": "2026-10-19T12:31:37+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "Meta shakes up the frontiers, open and closed",
+      "link": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+      "summary": "US open weights are back!",
+      "date": "2026-10-17T14:06:54+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/95f73e17-9e3c-49ea-8d4c-e0ae87c89257_3182x1790.png",
       "source": "Interconnects"
     }
   ]
