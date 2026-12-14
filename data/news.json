@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:50:23.464317+00:00",
+  "updated": "2026-12-14T23:06:42.375287+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -83,27 +83,6 @@
     },
     {
       "count": 2,
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "date": "2026-12-14T13:08:19+00:00",
-      "sources": [
-        "BBC Technology",
-        "CNBC Technology"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-          "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-          "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "date": "2026-12-13T15:00:00+00:00",
       "sources": [
@@ -166,20 +145,20 @@
   ],
   "items": [
     {
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "date": "2026-12-14T22:31:57+00:00",
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugi",
+      "date": "2026-12-14T23:01:10+00:00",
       "image": "",
-      "source": "CNBC Technology"
+      "source": "Simon Willison"
     },
     {
-      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "date": "2026-12-14T22:27:41+00:00",
+      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
+      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challe",
+      "date": "2026-12-14T22:54:36+00:00",
       "image": "",
-      "source": "CNBC Technology"
+      "source": "The Guardian AI"
     },
     {
       "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
@@ -222,36 +201,12 @@
       "source": "The Register"
     },
     {
-      "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-      "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
-      "summary": "OpenAI introduced a new interface called Skydive that lets users control a computer by speaking to it.",
-      "date": "2026-12-14T20:12:47+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "link": "https://openai.com/index/norad-tracks-santa-2026",
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "date": "2026-12-14T20:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "summary": "PM hopes to finalise deal on set of international safeguards when UK hosts G20 meeting next year G20 summit – live updates Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it will be a “challe",
-      "date": "2026-12-14T19:52:58+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
-      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-      "date": "2026-12-14T19:41:38+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -316,14 +271,6 @@
       "date": "2026-12-14T18:23:33+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-      "summary": "For years, leaders anticipated that powerful quantum computers would eventually threaten the mathematics underpinning internet security — just not this soon.",
-      "date": "2026-12-14T18:18:13+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
@@ -454,14 +401,6 @@
       "source": "Meta AI Engineering"
     },
     {
-      "title": "Jim Cramer says these are two stocks to buy for your kids",
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-      "date": "2026-12-14T16:57:26+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Gemini AI is getting a Muse-like agentic makeover",
       "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
       "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated",
@@ -542,36 +481,12 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
-      "date": "2026-12-14T14:40:55+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-      "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "summary": "Dutch Prime Minister Rob Jetten plans to press Donald Trump at the G20 in Miami over proposed U.S. curbs that would impact ASML’s China sales.",
-      "date": "2026-12-14T14:32:45+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
       "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
       "date": "2026-12-14T13:46:03+00:00",
       "image": "https://substackcdn.com/image/fetch/$s_!qqG5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5840615-0010-4a1a-bf17-d942c4cda7e7_1024x768.png",
       "source": "Interconnects"
-    },
-    {
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-      "date": "2026-12-14T13:08:19+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
@@ -638,14 +553,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Oracle and Anthropic divide the tech trade",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-      "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
-      "date": "2026-12-14T11:49:05+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Remember Gumtree? Time to change that password",
       "link": "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
       "summary": "Ransomware group n0n claims responsibility for attack, as well as hits on 40 other major organizations",
@@ -708,22 +615,6 @@
       "date": "2026-12-14T09:31:00+00:00",
       "image": "https://image.theregister.com/?imageId=1685778&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
-      "summary": "Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could undermine public trust and hold back innovation.",
-      "date": "2026-12-14T07:36:31+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
-      "date": "2026-12-14T06:49:05+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
@@ -846,14 +737,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-      "link": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-      "date": "2026-12-13T15:46:31+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
       "link": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
       "summary": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25ft down the slope, breaking half of his ribs. A month later, a search and re",
@@ -876,14 +759,6 @@
       "date": "2026-12-13T15:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "link": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-      "date": "2026-12-13T14:50:37+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
@@ -1022,14 +897,6 @@
       "source": "IEEE Spectrum AI"
     },
     {
-      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "link": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
-      "date": "2026-12-12T13:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
@@ -1046,28 +913,12 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-      "link": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-      "summary": "Cyber shortcomings appeared to allow a hacker access to passport scans, biometric data and travel records of dozens of high-profile people.",
-      "date": "2026-12-12T12:06:27+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
       "link": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
       "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain elusive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to face questions on the global espionage scandal sparked by his affair with an alleged Chinese spy and ",
       "date": "2026-12-12T12:00:35+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
-      "link": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-      "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
-      "date": "2026-12-12T12:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
@@ -1092,14 +943,6 @@
       "date": "2026-12-12T10:30:00+00:00",
       "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg",
       "source": "Wired AI"
-    },
-    {
-      "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-      "link": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "summary": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-      "date": "2026-12-12T06:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
@@ -1150,14 +993,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-      "date": "2026-12-11T22:29:18+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
       "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
@@ -1188,14 +1023,6 @@
       "date": "2026-12-11T20:56:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-      "summary": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-      "date": "2026-12-11T19:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Introducing GPT‑6.3 Astra",
@@ -1278,28 +1105,12 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "date": "2026-12-11T15:29:07+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Easing power grid congestion",
       "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "date": "2026-12-11T14:59:34+00:00",
       "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-      "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
-      "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
-      "date": "2026-12-11T14:46:51+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Advice for new people in ML",
@@ -1342,14 +1153,6 @@
       "source": "ScienceDaily AI"
     },
     {
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-      "date": "2026-12-11T12:42:27+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
       "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
       "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusio",
@@ -1364,14 +1167,6 @@
       "date": "2026-12-11T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
-      "link": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html",
-      "summary": "The AI trade and hawkish Fed keep investors on edge",
-      "date": "2026-12-11T11:51:30+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
@@ -1396,14 +1191,6 @@
       "date": "2026-12-11T07:41:20+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-      "date": "2026-12-11T06:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Who is Time Person of The Year Dario Amodei?",
@@ -2138,14 +1925,6 @@
       "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
       "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the ",
       "date": "2026-12-07T07:03:41+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that c",
-      "date": "2026-12-07T05:33:18+00:00",
       "image": "",
       "source": "Simon Willison"
     },
@@ -3364,6 +3143,206 @@
       "date": "2026-10-19T12:31:37+00:00",
       "image": "",
       "source": "Import AI"
+    },
+    {
+      "title": "Meta shakes up the frontiers, open and closed",
+      "link": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
+      "summary": "US open weights are back!",
+      "date": "2026-10-17T14:06:54+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/95f73e17-9e3c-49ea-8d4c-e0ae87c89257_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
+      "link": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
+      "summary": "General Science",
+      "date": "2026-10-16T18:11:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AutonomousWetLabs_Cover.gif",
+      "source": "Google Research"
+    },
+    {
+      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+      "link": "https://deepmind.google/blog/accelerating-antimicrobial-discovery/",
+      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
+      "date": "2026-10-15T16:08:03+00:00",
+      "image": "https://lh3.googleusercontent.com/Xgnc_DxAUS2Fs9H2rokxsYwPnnM_KOkPyPtKm7V2C_sjZ7YS4N1-D6lD8wjYIRQoKaiSwHUXB7qmw77m6FCfHLZenWdNymO7B_JLChlB6ied6emR=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
+      "link": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
+      "summary": "Earth AI",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EarthAITechReport1_Overview.gif",
+      "source": "Google Research"
+    },
+    {
+      "title": "Analyzing technical documents with Deep Review",
+      "link": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
+      "summary": "General Science",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
+      "link": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
+      "summary": "General Science",
+      "date": "2026-10-14T16:14:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+      "link": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
+      "summary": "Learn how Google DeepMind and GovTech Singapore uses lightweight on-device Gemma models to intercept conversational scams in private chats with zero cloud data egress.",
+      "date": "2026-10-14T02:00:14+00:00",
+      "image": "https://lh3.googleusercontent.com/5PC4h7MzjC0ojOxiK-nPcRz0b6kUybKnCBjLL3nsb9T9qt7-2ciORJPnrObeFaYbAMqPxIhH4Wq9HD-U73lCivpFBcK8gABvhXXDo2lzUUSk9olsZQ=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+      "link": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highligh",
+      "date": "2026-10-12T12:30:39+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "I expect rapid progress but not towards general superintelligence",
+      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
+      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
+      "date": "2026-10-09T21:33:47+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
+      "link": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
+      "summary": "OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!",
+      "date": "2026-10-09T05:06:58+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!R3QU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba131027-ff6e-428d-8c3c-29d44aa8ddcd_1128x780.png",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Does better work always mean better workers?",
+      "link": "https://research.google/blog/does-better-work-always-mean-better-workers/",
+      "summary": "",
+      "date": "2026-10-07T20:19:57+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/BetterWork2-AverageRedliningScore.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
+      "link": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
+      "summary": "Earth AI",
+      "date": "2026-10-06T15:05:11+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PDFMPublicHealth1-hero.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "The Cyber Risk Discourse is Broken",
+      "link": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
+      "summary": "Open-weights, ideology, and acknowledging trade-offs.",
+      "date": "2026-10-06T14:22:41+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/12ea1add-1879-4004-a05c-017c3091dd6a_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
+      "link": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
+      "summary": "Generative AI",
+      "date": "2026-10-05T21:08:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PrivacySecurity_ContextualAngle2-ModelOverview.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
+      "link": "https://jack-clark.net/2026/10/05/import-ai-475-swarm-scaling-google-deepmind-watermarks-biology-and-the-ai-science-economy/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now When should you use swarms? When you are in a hurry:…How does swarm scaling work?…Toby Ord has a n",
+      "date": "2026-10-05T12:32:30+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "LWiAI Podcast #258 - Opus 5.5, Sol and Luna, Muse, DeepSeek-V4.1-Flash, Xi",
+      "link": "https://lastweekin.ai/p/lwiai-podcast-258-opus-55-sol-and",
+      "summary": "(Belated post :/ ) Anthropic releases Opus 5.5 with lower prices and Fable-level performance, OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes",
+      "date": "2026-10-03T07:32:03+00:00",
+      "image": "",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Toward provably private learning from federated data",
+      "link": "https://research.google/blog/toward-provably-private-learning-from-federated-data/",
+      "summary": "Mobile Systems",
+      "date": "2026-10-02T14:57:41+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/ProvablyPrivateLearning2-Data_Curves.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Last Week in AI #345 - 5 new models, 9 misalignment incidents, some Dots",
+      "link": "https://lastweekin.ai/p/last-week-in-ai-345-5-new-models",
+      "summary": "Anthropic and OpenAI race to release smarter and cheaper models, OpenAI discloses nine misalignment incidents, and more!",
+      "date": "2026-09-30T11:23:54+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!DNBq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7c4469ba-7850-43e0-a582-d155f7d08ae0_2048x1270.jpeg",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "LWiAI Podcast #257 - GPT 6 Astra, AI Extinction, Security Incidents",
+      "link": "https://lastweekin.ai/p/lwiai-podcast-257-gpt-6-astra-ai",
+      "summary": "A belated discussion of Astra’s release, a bunch of AI incidents, and the broader situation we are in with regards to AI safety.",
+      "date": "2026-09-24T09:12:28+00:00",
+      "image": "",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
+      "link": "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and",
+      "summary": "Podcast #19",
+      "date": "2026-09-22T13:37:45+00:00",
+      "image": "",
+      "source": "Interconnects"
+    },
+    {
+      "title": "The current balance of power in open models",
+      "link": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
+      "summary": "The expanded form of a testimony I prepared for Congress.",
+      "date": "2026-09-21T11:56:56+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/da6bb5fd-56d4-49ec-a19b-dafc917414e1_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Why I still haven’t bought into true RSI",
+      "link": "https://www.interconnects.ai/p/where-i-stand-on-rsi",
+      "summary": "An “AI moderate’s” view on recent events and the trajectory of frontier models.",
+      "date": "2026-09-19T15:42:20+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/db8863aa-02d1-4312-af95-965ef0d7ca9b_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Last Week in AI #344 - Navier–Stokes, Pacing the Frontier, AI Misuse",
+      "link": "https://lastweekin.ai/p/last-week-in-ai-344-navierstokes",
+      "summary": "OpenAI claims a Millennium Prize proof amid a feud with mathematicians, Anthropic's CEO calls to pace the frontier, extinction warnings spur a regulation push, and more!",
+      "date": "2026-09-17T08:02:55+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!8O1b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4e0a37b2-d2dd-46ec-8a9b-2526c35b5a86_1254x1254.webp",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Open-Source AI & Open Models Reading List",
+      "link": "https://www.interconnects.ai/p/open-source-ai-reading-list",
+      "summary": "How to get up to speed on open models and their implications.",
+      "date": "2026-09-11T12:36:25+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/53e3cead-b3c3-4fba-8503-c5a599d5fb01_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "One resignation turned the embers of AI fear into a wildfire",
+      "link": "https://www.interconnects.ai/p/one-resignation-turned-the-embers",
+      "summary": "Some quick notes on a truly weird week.",
+      "date": "2026-09-10T15:28:52+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/dcb4417f-b766-4f5c-9ade-78f591cf0e71_3182x1790.png",
+      "source": "Interconnects"
     }
   ]
 }
