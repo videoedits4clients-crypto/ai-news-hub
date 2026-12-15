@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:50:24.743278+00:00",
+  "updated": "2026-12-15T00:07:14.484884+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -187,6 +187,38 @@
   ],
   "items": [
     {
+      "title": "Rndroid is a Rust reimplementation of Android 14 built with AI vibe coding",
+      "link": "https://github.com/wffy83/Rndroid",
+      "summary": "Article URL: https://github.com/wffy83/Rndroid Comments URL: https://news.ycombinator.com/item?id=50899100 Points: 1 # Comments: 0",
+      "date": "2026-12-15T00:05:55+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Update on Student Access to Google Search and Built-In AI Features",
+      "link": "https://www.cps.edu/media/community-updates/2026/december/ai-features/",
+      "summary": "Article URL: https://www.cps.edu/media/community-updates/2026/december/ai-features/ Comments URL: https://news.ycombinator.com/item?id=50899072 Points: 1 # Comments: 0",
+      "date": "2026-12-15T00:03:15+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one",
+      "date": "2026-12-14T23:52:55+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+      "date": "2026-12-14T23:51:05+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Show HN: AI Keyboard for Android",
       "link": "https://www.aikeyboard.in/",
       "summary": "Write smarter with powerful AI tools built directly into your keyboard. Improve your messages change your tone and communicate with confidence without switching apps. Comments URL: https://news.ycombinator.com/item?id=50898912 Points: 1 # Comments: 0",
@@ -195,20 +227,20 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+      "link": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
+      "summary": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
+      "date": "2026-12-14T23:41:07+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Ukraine achieves first AI-powered head-on interception of jet-powered Geran-5",
       "link": "https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/",
       "summary": "Article URL: https://www.dronewatch.eu/ukraine-uses-ai-powered-interceptor-drone-to-intercept-jet-powered-geran-5/ Comments URL: https://news.ycombinator.com/item?id=50898796 Points: 1 # Comments: 0",
       "date": "2026-12-14T23:30:46+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
-      "date": "2026-12-14T23:28:34+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Put different AI models in a Mayday cockpit",
@@ -241,6 +273,14 @@
       "date": "2026-12-14T22:53:07+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by G",
+      "date": "2026-12-14T22:41:58+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Isolating, observing and controlling AI agents",
@@ -301,7 +341,7 @@
     {
       "title": "Google suspends work with AI data labeling startup Mercor",
       "link": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
-      "summary": "Article URL: https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/ Comments URL: https://news.ycombinator.com/item?id=50897796 Points: 17 # Comments: 0",
+      "summary": "Article URL: https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/ Comments URL: https://news.ycombinator.com/item?id=50897796 Points: 18 # Comments: 0",
       "date": "2026-12-14T21:58:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -365,7 +405,7 @@
     {
       "title": "Finland's Stubb predicts 'AI catastrophe' within the next 6 months",
       "link": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
-      "summary": "Article URL: https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/ Comments URL: https://news.ycombinator.com/item?id=50897035 Points: 7 # Comments: 7",
+      "summary": "Article URL: https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/ Comments URL: https://news.ycombinator.com/item?id=50897035 Points: 7 # Comments: 9",
       "date": "2026-12-14T21:00:43+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -431,22 +471,6 @@
       "link": "https://www.call-with.cc/post/the-software-that-wouldnt-exist",
       "summary": "Article URL: https://www.call-with.cc/post/the-software-that-wouldnt-exist Comments URL: https://news.ycombinator.com/item?id=50896680 Points: 3 # Comments: 0",
       "date": "2026-12-14T20:34:34+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Chinese AI Models Refuse, Distort Falun Gong Information, Spread CCP Censorship",
-      "link": "https://www.ntd.com/chinese-ai-models-refuse-distort-falun-gong-information-spread-censorship-beyond-chinas-borders_1191024.html",
-      "summary": "Article URL: https://www.ntd.com/chinese-ai-models-refuse-distort-falun-gong-information-spread-censorship-beyond-chinas-borders_1191024.html Comments URL: https://news.ycombinator.com/item?id=50896604 Points: 1 # Comments: 1",
-      "date": "2026-12-14T20:30:17+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Haiku OS board member resigns due to no-AI policy",
-      "link": "https://gcdnb.pbrd.co/images/aAp3iZlXZkTf.jpg",
-      "summary": "Article URL: https://gcdnb.pbrd.co/images/aAp3iZlXZkTf.jpg Comments URL: https://news.ycombinator.com/item?id=50896572 Points: 10 # Comments: 5",
-      "date": "2026-12-14T20:28:03+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1619,14 +1643,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-      "date": "2026-12-11T06:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Who is Time Person of The Year Dario Amodei?",
       "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
       "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
@@ -2259,14 +2275,6 @@
       "source": "Interconnects"
     },
     {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live tran",
-      "date": "2026-12-07T21:46:56+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
       "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
       "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
@@ -2353,14 +2361,6 @@
       "date": "2026-12-07T11:21:08+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the ",
-      "date": "2026-12-07T07:03:41+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Harness Adapters for All, Now!",
