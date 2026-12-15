@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:06:13.574762+00:00",
+  "updated": "2026-12-15T19:20:49.842949+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -57,27 +57,6 @@
           "source": "The Register",
           "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
           "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "date": "2026-12-14T19:32:28+00:00",
-      "sources": [
-        "TechCrunch AI",
-        "The Verge AI"
-      ],
-      "links": [
-        {
-          "source": "TechCrunch AI",
-          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-          "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-        },
-        {
-          "source": "The Verge AI",
-          "title": "Apple is delaying Siri Recap and Live Rewind",
-          "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
         }
       ]
     },
@@ -166,12 +145,36 @@
   ],
   "items": [
     {
-      "title": "Wikipedia publisher’s hardware costs tripled as AI data centers drive up prices",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "date": "2026-12-15T19:05:34+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
+      "date": "2026-12-15T18:51:38+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
       "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
       "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
       "date": "2026-12-15T18:49:20+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
       "source": "Ars Technica AI"
+    },
+    {
+      "title": "Muse AI now has a Windows app",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac ",
+      "date": "2026-12-15T18:46:25+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
@@ -334,6 +337,14 @@
       "source": "The Register"
     },
     {
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "summary": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he ",
+      "date": "2026-12-15T15:58:40+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
       "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
       "summary": "As companies increase use of buyouts and reduce severance, workers need to know what is realistic to negotiate, and what they probably can't in an exit.",
@@ -398,14 +409,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "date": "2026-12-15T14:43:24+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Trade tensions and the tech trade keep investors on the sidelines",
       "link": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html",
       "summary": "Day two of the G20 summit set to be dominated by U.S.-China relations.",
@@ -440,7 +443,7 @@
     {
       "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
       "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a r",
+      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for Labor Get our breaking news email , free app or daily news podcast Australians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll find",
       "date": "2026-12-15T14:00:03+00:00",
       "image": "",
       "source": "The Guardian AI"
@@ -910,14 +913,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fro",
-      "date": "2026-12-14T18:24:00+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
       "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
       "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appear",
@@ -972,14 +967,6 @@
       "date": "2026-12-14T18:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the comp",
-      "date": "2026-12-14T17:37:01+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
@@ -2196,14 +2183,6 @@
       "date": "2026-12-08T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two bigges",
-      "date": "2026-12-07T23:57:32+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
