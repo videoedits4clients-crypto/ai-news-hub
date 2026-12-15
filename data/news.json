@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T18:36:38.609653+00:00",
+  "updated": "2026-12-15T18:50:27.491585+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -166,9 +166,25 @@
   ],
   "items": [
     {
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+      "date": "2026-12-15T18:38:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5225140&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Show HN: Still Human? A one-minute game about judging what AI agents ship",
+      "link": "https://lazybuild.xyz/human",
+      "summary": "Article URL: https://lazybuild.xyz/human Comments URL: https://news.ycombinator.com/item?id=50908827 Points: 1 # Comments: 0",
+      "date": "2026-12-15T18:36:51+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Just the Links – EFF's AI Overview Blocker",
       "link": "https://www.eff.org/pages/just-links",
-      "summary": "Article URL: https://www.eff.org/pages/just-links Comments URL: https://news.ycombinator.com/item?id=50908802 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.eff.org/pages/just-links Comments URL: https://news.ycombinator.com/item?id=50908802 Points: 3 # Comments: 0",
       "date": "2026-12-15T18:35:05+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -188,14 +204,6 @@
       "date": "2026-12-15T18:17:10+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so y",
-      "date": "2026-12-15T18:17:00+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "AI uncovers hidden Ozempic side effects in 400k Reddit posts",
@@ -474,14 +482,6 @@
       "link": "https://github.com/rajrajak99/kavach-ai",
       "summary": "Hey HN, I built Kavach AI (Apache-2.0, https://github.com/rajrajak99/kavach-ai ) because most SAST tools I tried in CI either took 30-60+ seconds per run, uploaded source code to external clouds, or spammed pull requests with style/false-positive noise so devs muted the bot. What",
       "date": "2026-12-15T16:23:46+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Autoheal Agents: AI that solves driver problems",
-      "link": "https://autoheal.app/",
-      "summary": "Article URL: https://autoheal.app/ Comments URL: https://news.ycombinator.com/item?id=50906791 Points: 3 # Comments: 0",
-      "date": "2026-12-15T16:20:36+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1158,14 +1158,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "NASA explains how to stop Mars Odyssey coming back from the dead",
-      "link": "https://www.theregister.com/science/2026/12/14/nasa-explains-how-to-stop-mars-odyssey-coming-back-from-the-dead/5316342",
-      "summary": "Mission scientist walks us through a shutdown with no second chances",
-      "date": "2026-12-14T17:29:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5315882&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
       "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
       "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
@@ -1236,6 +1228,14 @@
       "date": "2026-12-14T16:57:26+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated",
+      "date": "2026-12-14T16:49:08+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "UK must build more data centres to support AI, says ex-PM Blair",
