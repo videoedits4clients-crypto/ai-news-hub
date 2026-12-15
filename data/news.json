@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T21:06:53.999234+00:00",
+  "updated": "2026-12-15T21:20:23.961345+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -145,12 +145,36 @@
   ],
   "items": [
     {
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to ",
+      "date": "2026-12-15T21:11:25+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "Tesla gets EU approval for assisted driving system",
+      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "date": "2026-12-15T21:10:18+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "Oracle pops 10% as analysts applaud earnings momentum",
       "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
       "summary": "Oracle is heavily indebted, and free cash flow remains negative, but Evercore analysts said Monday's results were \"a solid start to balancing the narrative.\"",
       "date": "2026-12-15T21:01:02+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Tech Life",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "summary": "A music streaming platform is banning fully AI-generated content.",
+      "date": "2026-12-15T21:00:00+00:00",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
+      "source": "BBC Technology"
     },
     {
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
@@ -199,14 +223,6 @@
       "date": "2026-12-15T20:23:29+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-      "date": "2026-12-15T20:01:12+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "AI agents are running into a busywork problem",
@@ -343,14 +359,6 @@
       "date": "2026-12-15T16:46:04+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "date": "2026-12-15T16:42:22+00:00",
-      "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
-      "source": "Wired AI"
     },
     {
       "title": "Public’s new trading platform is built around AI",
@@ -943,14 +951,6 @@
       "date": "2026-12-14T19:00:13+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
-      "date": "2026-12-14T18:32:19+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
@@ -1713,6 +1713,14 @@
       "source": "Simon Willison"
     },
     {
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+      "date": "2026-12-10T23:21:20+00:00",
+      "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg",
+      "source": "Wired AI"
+    },
+    {
       "title": "sqlite-utils 4.3",
       "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
       "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creat",
@@ -2039,14 +2047,6 @@
       "date": "2026-12-08T22:34:04+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
       "source": "Google Research"
-    },
-    {
-      "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-      "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-      "date": "2026-12-08T21:00:00+00:00",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ps64ts.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
