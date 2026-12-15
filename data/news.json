@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:36:42.341297+00:00",
+  "updated": "2026-12-15T12:50:26.964658+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "date": "2026-12-15T12:45:00+00:00",
+      "sources": [
+        "BBC Technology",
+        "The Register"
+      ],
+      "links": [
+        {
+          "source": "The Register",
+          "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+          "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
@@ -187,6 +208,38 @@
   ],
   "items": [
     {
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+      "date": "2026-12-15T12:45:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5301929&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "date": "2026-12-15T12:41:58+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "Burnham’s Russia comment sounded like ‘walking back of strategy’, claims Badenoch – UK politics live",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+      "summary": "Tory leader says Burnham may need to explain to parliament what he meant by saying the UK was not seeking ‘strategic defeat of Russia’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chine",
+      "date": "2026-12-15T12:39:46+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation Trump faces criticism for hosting G20 at his own resorts Sign up to the Breaking News US email Seven years ago, when Trump announced he’d hold a meeting of the world’s major ec",
+      "date": "2026-12-15T12:33:59+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "Black Myth: Wukong's Creator Just Wrote an AI Manifesto",
       "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
       "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=50903995 Points: 1 # Comments: 1",
@@ -227,28 +280,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Burnham’s Russia comment sounded like ‘walking back of strategy’, claims Badenoch – UK politics live",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
-      "summary": "Tory leader says Burnham may need to explain to parliament what he meant by saying the UK was not seeking ‘strategic defeat of Russia’ Andy Burnham met Xi Jinping , the Chinese president, at the G20 summit last night. Here is the readout from Mao Ning , spokesperson for the Chine",
-      "date": "2026-12-15T12:05:44+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "Show HN: I scanned 3k Show HN launches (2024-2026) as AI – 63.6% sites are blank",
       "link": "https://silentgaps.online/research/show-hn-ai-visibility",
       "summary": "Article URL: https://silentgaps.online/research/show-hn-ai-visibility Comments URL: https://news.ycombinator.com/item?id=50903768 Points: 1 # Comments: 0",
       "date": "2026-12-15T12:04:46+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Trump to host day two of G20 after saying he does not like or respect some of his fellow leaders – US politics live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "summary": "There will be focus on topics including energy while Trump will also host a discussion on AI innovation Trump faces criticism for hosting G20 at his own resorts Sign up to the Breaking News US email Russian president Vladimir Putin stayed tuned in at the G20 summit – in which he ",
-      "date": "2026-12-15T12:04:27+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Can you trust Hugging Face downloads as a metric of success?",
@@ -477,7 +514,7 @@
     {
       "title": "Ask HN: I'm tired of hearing about what AI will do. What have you done with it?",
       "link": "https://news.ycombinator.com/item?id=50902355",
-      "summary": "We're always hearing about how AI \"will eventually\" do X or do Y for people. But what has it done for you? What have you done with it? Comments URL: https://news.ycombinator.com/item?id=50902355 Points: 3 # Comments: 11",
+      "summary": "We're always hearing about how AI \"will eventually\" do X or do Y for people. But what has it done for you? What have you done with it? Comments URL: https://news.ycombinator.com/item?id=50902355 Points: 3 # Comments: 12",
       "date": "2026-12-15T08:34:17+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1139,14 +1176,6 @@
       "source": "Wired AI"
     },
     {
-      "title": "Travelodge checks in with customers after booking system breach",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-      "summary": "Hotel chain disables online cancellations and amendments days after Premier Inn 'fessed up to security snafu",
-      "date": "2026-12-14T10:15:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5316337&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
@@ -1649,14 +1678,6 @@
       "date": "2026-12-11T16:02:35+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3db4/live/37c74ee0-f57a-11f1-bfbb-f7af3aca34ba.png",
       "source": "BBC Technology"
-    },
-    {
-      "title": "Jensen Huang had another bad day in Congress",
-      "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "date": "2026-12-11T15:59:27+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "In 2026, AI entertainment was still too sloppy for its own good",
