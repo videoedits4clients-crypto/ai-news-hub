@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:36:54.729616+00:00",
+  "updated": "2026-12-16T20:51:23.278238+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,27 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 2,
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "date": "2026-12-16T20:38:07+00:00",
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "TechCrunch AI",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+        },
+        {
+          "source": "The Verge AI",
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+        }
+      ]
+    },
     {
       "count": 2,
       "title": "New AI signs created for British Sign Language, including Deepfake, AI slop",
@@ -144,6 +165,22 @@
   ],
   "items": [
     {
+      "title": "An AI Agent Earned a College Degree. The University Missed the Point",
+      "link": "https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point",
+      "summary": "Article URL: https://forta.com/blog/an-ai-agent-earned-a-college-degree-the-university-missed-the-point Comments URL: https://news.ycombinator.com/item?id=50925747 Points: 1 # Comments: 0",
+      "date": "2026-12-16T20:38:35+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "date": "2026-12-16T20:38:07+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "Kentucky Attorney General joins multi-state lawsuit against major AI companies",
       "link": "https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations",
       "summary": "Article URL: https://www.wkyufm.org/news/2026-12-16/kentucky-attorney-general-joins-multi-state-lawsuit-against-major-ai-companies-seeking-industry-regulations Comments URL: https://news.ycombinator.com/item?id=50925708 Points: 1 # Comments: 0",
@@ -160,9 +197,17 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+      "date": "2026-12-16T20:33:59+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "You have to be disagreeable to use AI well",
       "link": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/ Comments URL: https://news.ycombinator.com/item?id=50925606 Points: 3 # Comments: 0",
       "date": "2026-12-16T20:28:57+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -440,28 +485,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Show HN: Notedux MCP – No-login notes for AI agents",
-      "link": "https://mcp.notedux.com/",
-      "summary": "Article URL: https://mcp.notedux.com/ Comments URL: https://news.ycombinator.com/item?id=50923536 Points: 1 # Comments: 2",
-      "date": "2026-12-16T18:18:29+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
       "link": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
       "summary": "'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
       "date": "2026-12-16T18:08:14+00:00",
       "image": "https://image.theregister.com/?imageId=5317112&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
-      "date": "2026-12-16T18:01:41+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "You can talk to Muse on Meta’s AI smart glasses now",
@@ -1574,14 +1603,6 @@
       "date": "2026-12-14T22:41:58+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "date": "2026-12-14T20:41:52+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
