@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:06:28.788270+00:00",
+  "updated": "2026-12-16T11:20:43.228622+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -184,6 +184,38 @@
     }
   ],
   "items": [
+    {
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology “Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases. Previou",
+      "date": "2026-12-16T11:08:31+00:00",
+      "image": "https://i.guim.co.uk/img/media/675d5abdec6b3c036e504e7b9fec32795c22ccf4/53_0_425_340/master/425.jpg?width=140&quality=85&auto=format&fit=max&s=b1c1ea9c07b98d477d9e971a2c3d758a",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+      "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+      "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents a",
+      "date": "2026-12-16T11:04:07+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that w",
+      "date": "2026-12-16T11:01:36+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "date": "2026-12-16T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+      "source": "Wired AI"
+    },
     {
       "title": "What can slime mould teach us about intelligence? - video",
       "link": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
@@ -1129,14 +1161,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
-      "link": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-      "summary": "PM hopes to finalise deal on international safeguards when UK hosts G20 next year but says getting US and China onboard will be ‘challenge’ Andy Burnham has begun a charm offensive at the G20 to try to convince world leaders to sign up to global AI safety standards, admitting it ",
-      "date": "2026-12-14T22:54:36+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "sqlite-utils 4.4",
       "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
       "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by G",
@@ -1223,14 +1247,6 @@
       "date": "2026-12-14T18:18:13+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Burnham will take us from neoliberalism to total dystopia if he ignores AI’s conquest of the world of work | Gaby Hinsliff",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-jobs-unemployment-labour-andy-burnham-tech-tax",
-      "summary": "Youngsters are being frozen out of the job market. Yet the party of organised labour is doing precious little to help them Imagine a future where a lone entrepreneur can make billions without ever employing another fellow human, by controlling swarms of AI agents. Or if that’s no",
-      "date": "2026-12-14T18:13:09+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "We might be easier to clone than we think",
@@ -1585,14 +1601,6 @@
       "source": "MarkTechPost"
     },
     {
-      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Pr",
-      "date": "2026-12-13T03:17:46+00:00",
-      "image": "",
-      "source": "MarkTechPost"
-    },
-    {
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasett",
@@ -1807,14 +1815,6 @@
       "date": "2026-12-10T23:29:13+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-      "link": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "summary": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
-      "date": "2026-12-10T23:21:20+00:00",
-      "image": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg",
-      "source": "Wired AI"
     },
     {
       "title": "sqlite-utils 4.3",
