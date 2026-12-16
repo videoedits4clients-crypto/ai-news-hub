@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:21:24.583741+00:00",
+  "updated": "2026-12-16T00:36:26.755906+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -303,6 +303,14 @@
       "date": "2026-12-15T22:27:56+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "datasette-secrets 0.3a1",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "date": "2026-12-15T22:27:05+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Before AI, some of us used to be cool",
@@ -2375,14 +2383,6 @@
       "date": "2026-12-08T05:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "datasette 0.65.7",
-      "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-      "summary": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query. ( #3172 ) Tags: datasette",
-      "date": "2026-12-08T03:34:43+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Post-quantum SSH on the Hub",
