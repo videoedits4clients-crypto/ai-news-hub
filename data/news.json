@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:45:54.414367+00:00",
+  "updated": "2026-12-16T14:51:30.037270+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -56,27 +56,6 @@
           "source": "Simon Willison",
           "title": "datasette-agent-sandbox 0.1a0",
           "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Dangerous AI incident could be weeks away, warns PM",
-      "date": "2026-12-15T13:21:46+00:00",
-      "sources": [
-        "BBC Technology",
-        "The Register"
-      ],
-      "links": [
-        {
-          "source": "BBC Technology",
-          "title": "Dangerous AI incident could be weeks away, warns PM",
-          "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source": "The Register",
-          "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-          "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"
         }
       ]
     },
@@ -163,6 +142,22 @@
     }
   ],
   "items": [
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "date": "2026-12-16T14:46:00+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+      "date": "2026-12-16T14:45:46+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
     {
       "title": "Apple announces $8.5 billion deal with Micron for memory",
       "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
@@ -304,14 +299,6 @@
       "link": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
       "summary": "Wall Street is under pressure as the major averages are on the verge of losing their gains for the year.",
       "date": "2026-12-16T12:10:11+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "date": "2026-12-16T12:00:01+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -1028,14 +1015,6 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
-      "date": "2026-12-15T12:45:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5301929&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
@@ -1530,14 +1509,6 @@
       "date": "2026-12-14T10:00:00+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
-      "date": "2026-12-14T04:45:19+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "How teams across MIXI build software with Codex",
@@ -3362,6 +3333,14 @@
       "date": "2026-10-21T16:23:53+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
       "source": "Google Research"
+    },
+    {
+      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
+      "link": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
+      "summary": "Western open models strike back",
+      "date": "2026-10-20T17:04:21+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!ptGw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd500e8ff-94e8-4cf5-b99d-5d9aac7f0a8a_1024x768.png",
+      "source": "Interconnects"
     }
   ]
 }
