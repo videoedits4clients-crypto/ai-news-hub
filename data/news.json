@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:20:28.046493+00:00",
+  "updated": "2026-12-16T12:36:39.673569+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -103,27 +103,6 @@
     },
     {
       "count": 2,
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "date": "2026-12-14T13:08:19+00:00",
-      "sources": [
-        "BBC Technology",
-        "CNBC Technology"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-          "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-          "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "datasette-llama-server-mac 1.1.1a0",
       "date": "2026-12-09T22:58:54+00:00",
       "sources": [
@@ -165,12 +144,36 @@
   ],
   "items": [
     {
+      "title": "What makes this AI revolution scary – A SWE perspective",
+      "link": "https://bytesizedchunks.net/blog/20261216/",
+      "summary": "Article URL: https://bytesizedchunks.net/blog/20261216/ Comments URL: https://news.ycombinator.com/item?id=50918684 Points: 1 # Comments: 1",
+      "date": "2026-12-16T12:33:43+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
       "link": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3",
-      "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3 Comments URL: https://news.ycombinator.com/item?id=50918504 Points: 1",
+      "summary": "Article URL: https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3 Comments URL: https://news.ycombinator.com/item?id=50918504 Points: 2",
       "date": "2026-12-16T12:16:56+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "date": "2026-12-16T12:15:53+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg",
+      "source": "Ars Technica AI"
+    },
+    {
+      "title": "Wall Street under pressure as 2026 gains slip away",
+      "link": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
+      "summary": "Wall Street is under pressure as the major averages are on the verge of losing their gains for the year.",
+      "date": "2026-12-16T12:10:11+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
@@ -183,10 +186,18 @@
     {
       "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
       "link": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment",
-      "summary": "Article URL: https://thezvi.substack.com/p/dario-amodei-downplays-misalignment Comments URL: https://news.ycombinator.com/item?id=50918411 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://thezvi.substack.com/p/dario-amodei-downplays-misalignment Comments URL: https://news.ycombinator.com/item?id=50918411 Points: 4 # Comments: 0",
       "date": "2026-12-16T12:08:18+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
+      "date": "2026-12-16T12:00:01+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
@@ -221,6 +232,14 @@
       "source": "Wired AI"
     },
     {
+      "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "link": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
+      "summary": "Retail group urges password changes as breach exposes personal, order, and limited card details",
+      "date": "2026-12-16T11:45:00+00:00",
+      "image": "https://image.theregister.com/?imageId=259272&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Show HN: AI-Swarms – Connect local LLMs across locations into one network",
       "link": "https://github.com/rainer-sharp/Ai-Swarms.net",
       "summary": "Article URL: https://github.com/rainer-sharp/Ai-Swarms.net Comments URL: https://news.ycombinator.com/item?id=50918053 Points: 2 # Comments: 1",
@@ -231,7 +250,7 @@
     {
       "title": "Study links AI to rising unemployment in Switzerland",
       "link": "https://www.kadoa.com/companies/insights/generative-ai-unemployment",
-      "summary": "Article URL: https://www.kadoa.com/companies/insights/generative-ai-unemployment Comments URL: https://news.ycombinator.com/item?id=50917920 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://www.kadoa.com/companies/insights/generative-ai-unemployment Comments URL: https://news.ycombinator.com/item?id=50917920 Points: 2 # Comments: 1",
       "date": "2026-12-16T11:19:29+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -255,7 +274,7 @@
     {
       "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
       "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 174 # Comments: 104",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 219 # Comments: 125",
       "date": "2026-12-16T11:02:32+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -448,14 +467,6 @@
       "title": "I asked AI to design a logo for my cafe",
       "link": "https://kumailht.com/i-asked-ai-to-design-a-logo-for-my-cafe/",
       "summary": "Article URL: https://kumailht.com/i-asked-ai-to-design-a-logo-for-my-cafe/ Comments URL: https://news.ycombinator.com/item?id=50915678 Points: 1 # Comments: 1",
-      "date": "2026-12-16T06:22:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
-      "link": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01",
-      "summary": "Article URL: https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01 Comments URL: https://news.ycombinator.com/item?id=50915677 Points: 7 # Comments: 0",
       "date": "2026-12-16T06:22:35+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1157,14 +1168,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other th",
-      "date": "2026-12-15T11:30:59+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
       "link": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
       "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urg",
@@ -1573,14 +1576,6 @@
       "source": "Interconnects"
     },
     {
-      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-      "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-      "date": "2026-12-14T13:08:19+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "AI Agents Are Handling People’s Money—What if They Make Mistakes?",
       "link": "https://spectrum.ieee.org/agentic-ai-in-banking-finance",
       "summary": "During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial institutions. These mea",
@@ -1627,14 +1622,6 @@
       "date": "2026-12-14T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Oracle and Anthropic divide the tech trade",
-      "link": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
-      "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
-      "date": "2026-12-14T11:49:05+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Tiny wires that outperform copper could revolutionize computer chips",
@@ -1875,6 +1862,14 @@
       "date": "2026-12-11T18:23:07+00:00",
       "image": "",
       "source": "MIT Tech Review"
+    },
+    {
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed",
+      "date": "2026-12-11T17:44:06+00:00",
+      "image": "",
+      "source": "The Verge AI"
     },
     {
       "title": "10 years: From a landmark paper to one million AI eye screenings",
@@ -2701,14 +2696,6 @@
       "source": "Interconnects"
     },
     {
-      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-      "date": "2026-12-02T19:21:36+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-      "source": "Ars Technica AI"
-    },
-    {
       "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
       "link": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
       "summary": "We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher. We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fra",
@@ -3355,14 +3342,6 @@
       "date": "2026-11-09T19:51:47+00:00",
       "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem:…An evocative taste of the singula",
-      "date": "2026-11-09T13:31:34+00:00",
-      "image": "",
-      "source": "Import AI"
     }
   ]
 }
