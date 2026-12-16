@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:05:28.512920+00:00",
+  "updated": "2026-12-16T06:20:50.499512+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -56,6 +56,27 @@
           "source": "Simon Willison",
           "title": "datasette-agent-sandbox 0.1a0",
           "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "date": "2026-12-15T13:21:46+00:00",
+      "sources": [
+        "BBC Technology",
+        "The Register"
+      ],
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "Dangerous AI incident could be weeks away, warns PM",
+          "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "The Register",
+          "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+          "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631"
         }
       ]
     },
@@ -164,6 +185,14 @@
   ],
   "items": [
     {
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could",
+      "date": "2026-12-16T06:02:47+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "The key questions Lutnick could face over Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "summary": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
@@ -242,6 +271,14 @@
       "date": "2026-12-16T01:13:58+00:00",
       "image": "",
       "source": "MarkTechPost"
+    },
+    {
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "summary": "Meet 'dynamic weird machine programming'",
+      "date": "2026-12-16T00:27:41+00:00",
+      "image": "https://image.theregister.com/?imageId=5316884&width=800",
+      "source": "The Register"
     },
     {
       "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -332,6 +369,14 @@
       "source": "Simon Willison"
     },
     {
+      "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "link": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+      "summary": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
+      "date": "2026-12-15T21:58:23+00:00",
+      "image": "https://image.theregister.com/?imageId=233597&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact",
       "link": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement",
       "summary": "Andy Burnham has promised agreement will be voluntary as the US expresses misgivings over regulations Andy Burnham has promised the UK is seeking only voluntary agreement on AI safety standards after the US expressed deep misgivings about the international pact the prime minister",
@@ -354,6 +399,14 @@
       "date": "2026-12-15T21:10:18+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "I spy with my little AI",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+      "summary": "Bots are faster and cheaper than private investigators",
+      "date": "2026-12-15T21:08:31+00:00",
+      "image": "https://image.theregister.com/?imageId=5316842&width=800",
+      "source": "The Register"
     },
     {
       "title": "Oracle pops 10% as analysts applaud earnings momentum",
@@ -434,6 +487,14 @@
       "date": "2026-12-15T18:49:20+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
       "source": "Ars Technica AI"
+    },
+    {
+      "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
+      "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
+      "date": "2026-12-15T18:38:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5225140&width=800",
+      "source": "The Register"
     },
     {
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -524,6 +585,14 @@
       "source": "Google DeepMind"
     },
     {
+      "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "link": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+      "summary": "Email client maker patches supply chain compromise but can't rule out data theft",
+      "date": "2026-12-15T17:33:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316712&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mill",
@@ -546,6 +615,14 @@
       "date": "2026-12-15T16:00:52+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "AI agents: be prepared to fail",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
+      "summary": "SPONSORED FEATURE: Getting the business process up and running again takes clear leadership, a coordinated team and a rehearsed recovery plan",
+      "date": "2026-12-15T16:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5315804&width=800",
+      "source": "The Register"
     },
     {
       "title": "Ask HN: How do I stop getting dumber",
@@ -580,6 +657,14 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "Apple delays Watch features that overheard more than wearers bargained for",
+      "link": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
+      "summary": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
+      "date": "2026-12-15T15:46:00+00:00",
+      "image": "https://image.theregister.com/?imageId=202657&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "summary": "",
@@ -596,6 +681,14 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "link": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
+      "summary": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+      "date": "2026-12-15T14:51:57+00:00",
+      "image": "https://image.theregister.com/?imageId=5316733&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, c",
@@ -610,6 +703,14 @@
       "date": "2026-12-15T14:38:01+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "link": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+      "summary": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+      "date": "2026-12-15T14:07:00+00:00",
+      "image": "https://image.theregister.com/?imageId=225298&width=800",
+      "source": "The Register"
     },
     {
       "title": "Tesla's self-driving system approved for whole of EU",
@@ -660,6 +761,14 @@
       "source": "CNBC Technology"
     },
     {
+      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "link": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+      "summary": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+      "date": "2026-12-15T13:29:00+00:00",
+      "image": "https://image.theregister.com/?imageId=254388&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "AI could help prevent rheumatoid arthritis before the pain begins",
       "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
       "summary": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the dis",
@@ -698,6 +807,14 @@
       "date": "2026-12-15T12:55:37+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+      "link": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+      "summary": "Burnham promises human oversight as government pitches cancer screening, tailored tuition, and faster planning decisions",
+      "date": "2026-12-15T12:45:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5301929&width=800",
+      "source": "The Register"
     },
     {
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
@@ -740,6 +857,14 @@
       "source": "Interconnects"
     },
     {
+      "title": "Microsoft hotpatches a hotpatch again",
+      "link": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
+      "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
+      "date": "2026-12-15T12:02:00+00:00",
+      "image": "https://image.theregister.com/?imageId=254208&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
@@ -778,6 +903,14 @@
       "date": "2026-12-15T11:01:02+00:00",
       "image": "",
       "source": "MarkTechPost"
+    },
+    {
+      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+      "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+      "date": "2026-12-15T10:29:00+00:00",
+      "image": "https://image.theregister.com/?imageId=4094220&width=800",
+      "source": "The Register"
     },
     {
       "title": "Karan Johar on ending 'Koffee', single parenting and AI",
@@ -892,6 +1025,14 @@
       "source": "BBC Technology"
     },
     {
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+      "summary": "We'll stream your screen to our AI model and operate your computer for you",
+      "date": "2026-12-15T00:02:29+00:00",
+      "image": "https://image.theregister.com/?imageId=5316578&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
       "link": "https://huggingface.co/blog/diffusersjs",
       "summary": "",
@@ -962,6 +1103,14 @@
       "date": "2026-12-14T22:27:41+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+      "summary": "Zuckercorp takes a page from Anthropic as it struggles to catch up",
+      "date": "2026-12-14T22:02:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5316550&width=800",
+      "source": "The Register"
     },
     {
       "title": "Perplexity raises at $35B valuation with participation from Nvidia",
@@ -1218,14 +1367,6 @@
       "date": "2026-12-14T12:00:59+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "‘It was abuse’: Paris Hilton leads charge against pornographic deepfakes",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes",
-      "summary": "The 45-year-old has recently joined lawmakers on Capitol Hill to urge Congress to pass bipartisan Defiance Act More than two decades after a former boyfriend leaked an intimate video of her online without her consent, Paris Hilton is now at the forefront of the fight against deep",
-      "date": "2026-12-14T12:00:52+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
@@ -3242,126 +3383,6 @@
       "date": "2026-10-23T01:21:47+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Empowering frontline maternal care with AI-assisted ultrasound",
-      "link": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
-      "summary": "Health & Bioscience",
-      "date": "2026-10-21T16:23:53+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
-      "source": "Google Research"
-    },
-    {
-      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
-      "link": "https://www.interconnects.ai/p/latest-open-artifacts-25-deepseek",
-      "summary": "Western open models strike back",
-      "date": "2026-10-20T17:04:21+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!ptGw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd500e8ff-94e8-4cf5-b99d-5d9aac7f0a8a_1024x768.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
-      "link": "https://jack-clark.net/2026/10/19/import-ai-477-in-which-i-tell-the-imf-the-singularity-has-begun/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now Here’s a speech I gave on Saturday the 17th of October at the IMF meeting in Bangkok. This speech ",
-      "date": "2026-10-19T12:31:37+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "Meta shakes up the frontiers, open and closed",
-      "link": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
-      "summary": "US open weights are back!",
-      "date": "2026-10-17T14:06:54+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/95f73e17-9e3c-49ea-8d4c-e0ae87c89257_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
-      "link": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs/",
-      "summary": "General Science",
-      "date": "2026-10-16T18:11:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AutonomousWetLabs_Cover.gif",
-      "source": "Google Research"
-    },
-    {
-      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
-      "link": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges/",
-      "summary": "Earth AI",
-      "date": "2026-10-14T16:14:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EarthAITechReport1_Overview.gif",
-      "source": "Google Research"
-    },
-    {
-      "title": "Analyzing technical documents with Deep Review",
-      "link": "https://research.google/blog/analyzing-technical-documents-with-deep-review/",
-      "summary": "General Science",
-      "date": "2026-10-14T16:14:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/DeepReview2.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
-      "link": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity/",
-      "summary": "General Science",
-      "date": "2026-10-14T16:14:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/USS0291-Google_Research_Anthem_Film_Thumbnail4_1.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "link": "https://jack-clark.net/2026/10/12/import-ai-476-creativity-and-rsi-worse-than-china-open-weight-models-ai-goes-to-space/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now New benchmark shows how AI models lack intuitive visual reasoning:…Humanity’s Sixth Sense highligh",
-      "date": "2026-10-12T12:30:39+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "I expect rapid progress but not towards general superintelligence",
-      "link": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-      "summary": "I’ve often been surprised when I hear from top researchers in industry that they think AI will be better than them at their job in a few years, and I didn’t really know why I doubted it.",
-      "date": "2026-10-09T21:33:47+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fe890df0-8dfe-4dfb-9fb9-659d721e2d76_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Last Week in AI #346 - 719 math manuscripts, 2 Western open models, 1 more safety resignation",
-      "link": "https://lastweekin.ai/p/last-week-in-ai-346-719-math-manuscripts",
-      "summary": "OpenAI publishes hundreds of math proofs from unreleased frontier model, Mistral and Reflection AI launch open-weight models to rival China, and more!",
-      "date": "2026-10-09T05:06:58+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!R3QU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba131027-ff6e-428d-8c3c-29d44aa8ddcd_1128x780.png",
-      "source": "Last Week in AI"
-    },
-    {
-      "title": "Does better work always mean better workers?",
-      "link": "https://research.google/blog/does-better-work-always-mean-better-workers/",
-      "summary": "",
-      "date": "2026-10-07T20:19:57+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/BetterWork2-AverageRedliningScore.png",
-      "source": "Google Research"
-    },
-    {
-      "title": "Unlocking Earth AI’s planetary geospatial foundation models for global public health",
-      "link": "https://research.google/blog/earth-ais-planetary-geospatial-foundation-models-for-global-public-health/",
-      "summary": "Earth AI",
-      "date": "2026-10-06T15:05:11+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PDFMPublicHealth1-hero.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "The Cyber Risk Discourse is Broken",
-      "link": "https://www.interconnects.ai/p/the-cyber-risk-discourse-is-broken",
-      "summary": "Open-weights, ideology, and acknowledging trade-offs.",
-      "date": "2026-10-06T14:22:41+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/12ea1add-1879-4004-a05c-017c3091dd6a_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Open and Emergent Problems in Agentic Privacy and Security: A Contextual Angle",
-      "link": "https://research.google/blog/open-and-emergent-problems-in-agentic-privacy-and-security-a-contextual-angle/",
-      "summary": "Generative AI",
-      "date": "2026-10-05T21:08:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/PrivacySecurity_ContextualAngle2-ModelOverview.png",
-      "source": "Google Research"
     }
   ]
 }
