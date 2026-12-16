@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T13:51:30.307841+00:00",
+  "updated": "2026-12-16T14:06:27.588810+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -163,6 +163,14 @@
     }
   ],
   "items": [
+    {
+      "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+      "link": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+      "summary": "For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately. The post 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance appeared first on Towards Data Science .",
+      "date": "2026-12-16T14:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
     {
       "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
       "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
@@ -613,7 +621,7 @@
     },
     {
       "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
       "summary": "A music streaming platform is banning fully AI-generated content.",
       "date": "2026-12-15T21:00:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
@@ -1044,14 +1052,6 @@
       "source": "Interconnects"
     },
     {
-      "title": "Microsoft hotpatches a hotpatch again",
-      "link": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
-      "summary": "December update left some internal enterprise devices unable to boot – fix rolls out without a restart",
-      "date": "2026-12-15T12:02:00+00:00",
-      "image": "https://image.theregister.com/?imageId=254208&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
       "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
@@ -1082,14 +1082,6 @@
       "date": "2026-12-15T11:01:02+00:00",
       "image": "",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
-      "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
-      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
-      "date": "2026-12-15T10:29:00+00:00",
-      "image": "https://image.theregister.com/?imageId=4094220&width=800",
-      "source": "The Register"
     },
     {
       "title": "Karan Johar on ending 'Koffee', single parenting and AI",
@@ -2396,14 +2388,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases",
-      "link": "https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/",
-      "summary": "An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%. The post Why Softmax Classifiers Never Say \"None\" Until You Train on No-Answer Cases appeared first on Towards Data Science .",
-      "date": "2026-12-05T15:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
-    },
-    {
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -3361,6 +3345,22 @@
       "summary": "Generative AI",
       "date": "2026-10-23T18:51:33+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Cambridge scientists create a $10 chip that could put a medical lab on your wrist",
+      "link": "https://www.sciencedaily.com/releases/2026/10/261022081312.htm",
+      "summary": "Cambridge researchers have created a groundbreaking $10 optical sensor that delivers the precision of laboratory equipment in a device small enough for wearable technology. It identified foods, plastics, and medicines with 100% accuracy in tests and demonstrated the ability to mo",
+      "date": "2026-10-23T01:21:47+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Empowering frontline maternal care with AI-assisted ultrasound",
+      "link": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound/",
+      "summary": "Health & Bioscience",
+      "date": "2026-10-21T16:23:53+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/FrontlineMaternalCarewithAI2_ModelOverview.png",
       "source": "Google Research"
     }
   ]
