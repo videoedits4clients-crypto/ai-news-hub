@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T03:21:04.915422+00:00",
+  "updated": "2026-12-16T03:26:38.203167+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -219,6 +219,14 @@
       "date": "2026-12-16T02:14:03+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+      "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+      "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer",
+      "date": "2026-12-16T02:12:42+00:00",
+      "image": "",
+      "source": "MarkTechPost"
     },
     {
       "title": "AI in Science: Early Insights",
@@ -1705,14 +1713,6 @@
       "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
       "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Pr",
       "date": "2026-12-13T03:17:46+00:00",
-      "image": "",
-      "source": "MarkTechPost"
-    },
-    {
-      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-      "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-      "summary": "Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens. The post Cloudflare Releases Clef 2, an Open-Weight Decision ",
-      "date": "2026-12-13T02:41:28+00:00",
       "image": "",
       "source": "MarkTechPost"
     },
