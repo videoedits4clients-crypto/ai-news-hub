@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:06:56.782779+00:00",
+  "updated": "2026-12-17T00:20:25.253344+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -145,12 +145,36 @@
   ],
   "items": [
     {
+      "title": "Teens using educational AI trail peers by nearly 9 cognitive points",
+      "link": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+      "summary": "Article URL: https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/ Comments URL: https://news.ycombinator.com/item?id=50928335 Points: 1 # Comments: 0",
+      "date": "2026-12-17T00:14:54+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI and the Practical Scientist",
+      "link": "https://scholarlyfutures.substack.com/p/ai-and-the-practical-scientist",
+      "summary": "Article URL: https://scholarlyfutures.substack.com/p/ai-and-the-practical-scientist Comments URL: https://news.ycombinator.com/item?id=50928287 Points: 1 # Comments: 0",
+      "date": "2026-12-17T00:10:52+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "House Democrats Target AI with New Taxes and Regulations",
       "link": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250",
-      "summary": "Article URL: https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250 Comments URL: https://news.ycombinator.com/item?id=50928107 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250 Comments URL: https://news.ycombinator.com/item?id=50928107 Points: 3 # Comments: 0",
       "date": "2026-12-16T23:56:44+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now ",
+      "date": "2026-12-16T23:54:15+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "The centaur phase is over. The AI labs have set Talos in motion",
@@ -163,7 +187,7 @@
     {
       "title": "Dejpeg – AI JPEG/WebP/AVIF artifact removal, saved as lossless PNG",
       "link": "https://enhancer.englyk.com/",
-      "summary": "Article URL: https://enhancer.englyk.com/ Comments URL: https://news.ycombinator.com/item?id=50927993 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://enhancer.englyk.com/ Comments URL: https://news.ycombinator.com/item?id=50927993 Points: 2 # Comments: 0",
       "date": "2026-12-16T23:46:02+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -219,7 +243,7 @@
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "link": "https://wisdomtable.ai/",
-      "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 33 # Comments: 4",
+      "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 39 # Comments: 5",
       "date": "2026-12-16T23:02:25+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -405,22 +429,6 @@
       "link": "https://ai.google/static/documents/AIinScience2.0.pdf",
       "summary": "Article URL: https://ai.google/static/documents/AIinScience2.0.pdf Comments URL: https://news.ycombinator.com/item?id=50926114 Points: 1 # Comments: 0",
       "date": "2026-12-16T21:04:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Including AI Features in Software",
-      "link": "https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-products-with-human-judgment-and-automation/",
-      "summary": "Article URL: https://www.thebuilders.fm/podcast/episode-307-max-dunn-part-2-why-ai-comes-last-building-better-products-with-human-judgment-and-automation/ Comments URL: https://news.ycombinator.com/item?id=50926108 Points: 2 # Comments: 1",
-      "date": "2026-12-16T21:04:04+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "MNT Research: AI Policy",
-      "link": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
-      "summary": "Article URL: https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html Comments URL: https://news.ycombinator.com/item?id=50926101 Points: 1 # Comments: 0",
-      "date": "2026-12-16T21:03:38+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -2237,14 +2245,6 @@
       "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
       "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Ag",
       "date": "2026-12-09T23:56:27+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent + llama-se",
-      "date": "2026-12-09T22:58:54+00:00",
       "image": "",
       "source": "Simon Willison"
     },
