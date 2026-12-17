@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:20:39.482667+00:00",
+  "updated": "2026-12-17T09:36:33.162346+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -123,6 +123,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Kids' card details caught up in HyperJar payment processor breach",
+      "link": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+      "summary": "Prepaid provider won't name affected partner or say how many customers were exposed",
+      "date": "2026-12-17T09:30:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5317056&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+      "link": "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/",
+      "summary": "TypeSafe AI has released Jev 1.16, a decision model guaranteed through at least December 16, 2028. It adds workspaces, HIPAA support and a US-only endpoint, at $0.021 per 1M input tokens until December 31. The post TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Suppor",
+      "date": "2026-12-17T09:25:17+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
     {
       "title": "Pamet: Local-first, event-sourced AI agent memory in Rust/SQLite",
       "link": "https://github.com/thewulf7/pamet",
@@ -490,6 +506,14 @@
       "date": "2026-12-17T00:18:13+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c796/live/4e192ea0-f9eb-11f1-857b-116d6e26972c.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17T00:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
     },
     {
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -1420,17 +1444,17 @@
       "source": "Ars Technica AI"
     },
     {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date": "2026-12-15T18:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date": "2026-12-15T18:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -1610,14 +1634,6 @@
       "date": "2026-12-15T06:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026)",
-      "link": "https://www.marktechpost.com/2026/12/14/best-inference-platforms-kimi-k3-1-pro-deepseek-v4-1-flash/",
-      "summary": "Kimi K3.1 Pro and DeepSeek V4.1 Flash now run on 30+ inference hosts. We compare price, throughput, latency and agent-task error rates, plus hardware needs and licenses, to find the best provider for each workload. The post Best Inference Platforms for Kimi K3.1 Pro and DeepSeek ",
-      "date": "2026-12-15T00:10:03+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
@@ -1836,9 +1852,9 @@
       "source": "MIT Tech Review"
     },
     {
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "date": "2026-12-14T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -1852,9 +1868,9 @@
       "source": "OpenAI News"
     },
     {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "date": "2026-12-14T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2472,14 +2488,6 @@
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
       "date": "2026-12-08T08:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "2026-12-08T05:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
@@ -3314,14 +3322,6 @@
       "date": "2026-11-10T11:13:04+00:00",
       "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Exploring the world's languages with Language Explorer",
-      "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-      "summary": "Natural Language Processing",
-      "date": "2026-11-09T20:29:39+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png",
-      "source": "Google Research"
     }
   ]
 }
