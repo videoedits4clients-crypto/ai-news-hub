@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:20:24.878520+00:00",
+  "updated": "2026-12-17T05:36:36.325531+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -124,6 +124,14 @@
   ],
   "items": [
     {
+      "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+      "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+      "summary": "Perplexity has released Guardian 1 Decider, a security detection model that scores logs and agent sessions in 1 forward pass. It reports 0.923 AUPRC on SecDetect, its internal benchmark, at $0.02 per 1M input tokens. The post Perplexity AI Releases Guardian 1 Decider, a Decision ",
+      "date": "2026-12-17T05:25:14+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
       "title": "Ask HN: What's the new paradigm for AI-native Cloud Computing Infrastructure?",
       "link": "https://news.ycombinator.com/item?id=50931036",
       "summary": "Now I noticed new cloud companies like CoreWeave, Modal, E2B, etc. Over the past few decades, the cloud has been used by humans, but now agents are using the cloud. How will cloud computing evolve? Is the most important abstraction security and permissions? Will more interfaces b",
@@ -134,10 +142,18 @@
     {
       "title": "Local-first calls where each character is a distinct AI inference",
       "link": "https://imperialdaily.com",
-      "summary": "Article URL: https://imperialdaily.com Comments URL: https://news.ycombinator.com/item?id=50931024 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://imperialdaily.com Comments URL: https://news.ycombinator.com/item?id=50931024 Points: 1 # Comments: 1",
       "date": "2026-12-17T05:12:49+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "date": "2026-12-17T05:07:40+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
@@ -1172,14 +1188,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "date": "2026-12-15T23:41:39+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
@@ -1666,14 +1674,6 @@
       "date": "2026-12-14T19:00:13+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-      "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
-      "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls appear",
-      "date": "2026-12-14T18:23:33+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "We might be easier to clone than we think",
