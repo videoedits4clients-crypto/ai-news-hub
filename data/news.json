@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:21:04.041322+00:00",
+  "updated": "2026-12-17T01:36:27.591478+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,6 +41,27 @@
   "trending": [
     {
       "count": 2,
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "date": "2026-12-17T01:19:32+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "BBC Technology",
+          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
+          "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "date": "2026-12-17T00:20:38+00:00",
       "sources": [
@@ -57,27 +78,6 @@
           "source": "The Verge AI",
           "title": "Photoshop and Lightroom will let you disable generative AI",
           "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
-      "date": "2026-12-16T23:13:47+00:00",
-      "sources": [
-        "BBC Technology",
-        "Hacker News AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "Four States Sue OpenAI, Anthropic and More over 'Catastrophic' AI Risks",
-          "link": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-          "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -145,6 +145,38 @@
   ],
   "items": [
     {
+      "title": "Galamay: Let web AI chats edit files and run commands, with approval",
+      "link": "https://github.com/VoxDroid/Galamay",
+      "summary": "Article URL: https://github.com/VoxDroid/Galamay Comments URL: https://news.ycombinator.com/item?id=50929164 Points: 1 # Comments: 0",
+      "date": "2026-12-17T01:29:21+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Former prime ministers simulate a loss of control over advanced AI [video]",
+      "link": "https://www.youtube.com/watch?v=XR3lM6oUnjk",
+      "summary": "Article URL: https://www.youtube.com/watch?v=XR3lM6oUnjk Comments URL: https://news.ycombinator.com/item?id=50929148 Points: 1 # Comments: 1",
+      "date": "2026-12-17T01:28:00+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "SpaceX is developing an in-house AI chip with Broadcom: sources",
+      "link": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+      "summary": "Article URL: https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50929110 Points: 1 # Comments: 0",
+      "date": "2026-12-17T01:24:12+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+      "date": "2026-12-17T01:19:32+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -187,7 +219,7 @@
     {
       "title": "I built a $29 AI cybersecurity pen testing tool",
       "link": "https://ispostquantumready.com/",
-      "summary": "Article URL: https://ispostquantumready.com/ Comments URL: https://news.ycombinator.com/item?id=50928606 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://ispostquantumready.com/ Comments URL: https://news.ycombinator.com/item?id=50928606 Points: 2 # Comments: 0",
       "date": "2026-12-17T00:38:36+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -207,6 +239,14 @@
       "date": "2026-12-17T00:30:37+00:00",
       "image": "",
       "source": "Meta AI Engineering"
+    },
+    {
+      "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+      "link": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+      "summary": "After cost increases hurt margins, move brings 'a sustainable cloud service infrastructure'",
+      "date": "2026-12-17T00:29:16+00:00",
+      "image": "https://image.theregister.com/?imageId=261466&width=800",
+      "source": "The Register"
     },
     {
       "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
@@ -251,7 +291,7 @@
     {
       "title": "Teens using educational AI trail peers by nearly 9 cognitive points",
       "link": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
-      "summary": "Article URL: https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/ Comments URL: https://news.ycombinator.com/item?id=50928335 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/ Comments URL: https://news.ycombinator.com/item?id=50928335 Points: 1 # Comments: 1",
       "date": "2026-12-17T00:14:54+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -291,7 +331,7 @@
     {
       "title": "Dejpeg – AI JPEG/WebP/AVIF artifact removal, saved as lossless PNG",
       "link": "https://enhancer.englyk.com/",
-      "summary": "Article URL: https://enhancer.englyk.com/ Comments URL: https://news.ycombinator.com/item?id=50927993 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://enhancer.englyk.com/ Comments URL: https://news.ycombinator.com/item?id=50927993 Points: 3 # Comments: 0",
       "date": "2026-12-16T23:46:02+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -347,7 +387,7 @@
     {
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "link": "https://wisdomtable.ai/",
-      "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 82 # Comments: 14",
+      "summary": "Article URL: https://wisdomtable.ai/ Comments URL: https://news.ycombinator.com/item?id=50927560 Points: 91 # Comments: 18",
       "date": "2026-12-16T23:02:25+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -401,36 +441,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Pushset A place for developers and AI agents to solve real software problems",
-      "link": "https://pushset-production.up.railway.app/feed",
-      "summary": "Article URL: https://pushset-production.up.railway.app/feed Comments URL: https://news.ycombinator.com/item?id=50927113 Points: 1 # Comments: 0",
-      "date": "2026-12-16T22:18:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "xkcd 3338: Internet Friends",
       "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
       "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
       "date": "2026-12-16T22:17:40+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "In the Age of AI, How Can Anyone Trust That a Novel Is \"Real\"?",
-      "link": "https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai/",
-      "summary": "Article URL: https://www.harpersbazaar.com/culture/art-books-music/a74653072/novels-ai/ Comments URL: https://news.ycombinator.com/item?id=50927105 Points: 3 # Comments: 0",
-      "date": "2026-12-16T22:17:36+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Tracy – draw and talk to brief an AI agent on your Mac",
-      "link": "https://heytracy.dev/",
-      "summary": "Hi HN, I made Tracy, a Mac app for showing an AI agent what you want changed on your screen without trying to describe every detail in a text prompt or relying on screenshots. This is something I really needed myself and figured others would have the same need. Record a window, a",
-      "date": "2026-12-16T22:17:36+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
@@ -591,14 +607,6 @@
       "date": "2026-12-16T19:06:37+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "date": "2026-12-16T19:05:16+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
@@ -3335,14 +3343,6 @@
       "date": "2026-11-07T23:34:19+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "summary": "",
-      "date": "2026-11-05T17:05:16+00:00",
-      "image": "",
-      "source": "Google DeepMind"
     }
   ]
 }
