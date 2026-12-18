@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:36:32.496091+00:00",
+  "updated": "2026-12-18T00:50:24.930697+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,33 +40,6 @@
   ],
   "trending": [
     {
-      "count": 3,
-      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-      "date": "2026-12-17T21:43:56+00:00",
-      "sources": [
-        "BBC Technology",
-        "Hacker News AI",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-          "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-          "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
-        },
-        {
-          "source": "BBC Technology",
-          "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-          "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "count": 2,
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "date": "2026-12-17T22:51:03+00:00",
@@ -84,6 +57,27 @@
           "source": "MarkTechPost",
           "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
           "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
+      "date": "2026-12-17T21:43:56+00:00",
+      "sources": [
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
+          "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+          "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
         }
       ]
     },
@@ -151,20 +145,28 @@
   ],
   "items": [
     {
+      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign u",
+      "date": "2026-12-18T00:37:46+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "date": "2026-12-18T00:32:48+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "Quoting Gilad Edelman",
       "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
       "date": "2026-12-18T00:27:27+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "summary": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign u",
-      "date": "2026-12-18T00:20:08+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Amazon versus Walmart – the race for faster delivery",
@@ -193,7 +195,7 @@
     {
       "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
       "link": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
-      "summary": "Article URL: https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/ Comments URL: https://news.ycombinator.com/item?id=50944875 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/ Comments URL: https://news.ycombinator.com/item?id=50944875 Points: 2 # Comments: 0",
       "date": "2026-12-17T23:53:57+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -201,7 +203,7 @@
     {
       "title": "Great Minds Shouldn't Think Alike: Why AI Needs Many Ways of Learning",
       "link": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959",
-      "summary": "Article URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959 Comments URL: https://news.ycombinator.com/item?id=50944858 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7829959 Comments URL: https://news.ycombinator.com/item?id=50944858 Points: 2 # Comments: 0",
       "date": "2026-12-17T23:52:12+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -225,7 +227,7 @@
     {
       "title": "\"Using AI is mandatory. Refusing has consequences.\"",
       "link": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
-      "summary": "Article URL: https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/ Comments URL: https://news.ycombinator.com/item?id=50944706 Points: 6 # Comments: 2",
+      "summary": "Article URL: https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/ Comments URL: https://news.ycombinator.com/item?id=50944706 Points: 7 # Comments: 2",
       "date": "2026-12-17T23:38:19+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -417,7 +419,7 @@
     {
       "title": "AI companies said the quiet part out loud",
       "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 120 # Comments: 143",
+      "summary": "Article URL: https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud Comments URL: https://news.ycombinator.com/item?id=50943084 Points: 122 # Comments: 149",
       "date": "2026-12-17T21:33:07+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -1580,14 +1582,6 @@
       "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
       "date": "2026-12-16T07:42:40+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "date": "2026-12-16T06:21:05+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51ae/live/e54506b0-f91d-11f1-a11e-7d1d67700488.jpg",
       "source": "BBC Technology"
     },
     {
