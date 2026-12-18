@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:26:27.402687+00:00",
+  "updated": "2026-12-18T23:36:36.984829+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -333,6 +333,22 @@
       "date": "2026-12-18T19:58:58+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "date": "2026-12-18T19:58:31+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "date": "2026-12-18T19:54:46+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
@@ -2141,22 +2157,6 @@
       "date": "2026-12-14T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "link": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML form",
-      "date": "2026-12-13T23:45:15+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achie",
-      "date": "2026-12-13T22:16:51+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
