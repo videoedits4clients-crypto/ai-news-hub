@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:36:01.723504+00:00",
+  "updated": "2026-12-18T16:50:28.849925+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,6 +40,31 @@
   ],
   "trending": [
     {
+      "count": 3,
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08T14:20:38+00:00",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "links": [
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini Helium",
+          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Neon",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+        }
+      ]
+    },
+    {
       "count": 2,
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "date": "2026-12-15T22:58:14+00:00",
@@ -58,29 +83,25 @@
           "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "Introducing Gemini 4 Neon",
-      "date": "2026-11-18T21:35:43+00:00",
-      "sources": [
-        "Google DeepMind"
-      ],
-      "links": [
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-        },
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Hydrogen",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "date": "2026-12-18T16:35:38+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Google drops AI version numbers, announces Gemini Helium as new lightweight option",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "date": "2026-12-18T16:33:45+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+      "source": "Ars Technica AI"
+    },
     {
       "title": "Show HN: AI agents pick PCB parts from memory, so I measured which ones",
       "link": "https://socketindex.com/",
@@ -92,7 +113,7 @@
     {
       "title": "Ask HN: If you could put the AI genie back in the bottle would you?",
       "link": "https://news.ycombinator.com/item?id=50953552",
-      "summary": "Comments URL: https://news.ycombinator.com/item?id=50953552 Points: 1 # Comments: 0",
+      "summary": "Comments URL: https://news.ycombinator.com/item?id=50953552 Points: 2 # Comments: 1",
       "date": "2026-12-18T16:30:54+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -100,7 +121,7 @@
     {
       "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
       "link": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
-      "summary": "Article URL: https://github.com/mmmcreativemarketingsolutions-hue/theta-organism Comments URL: https://news.ycombinator.com/item?id=50953507 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/mmmcreativemarketingsolutions-hue/theta-organism Comments URL: https://news.ycombinator.com/item?id=50953507 Points: 2 # Comments: 0",
       "date": "2026-12-18T16:27:39+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -112,14 +133,6 @@
       "date": "2026-12-18T16:25:48+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "Google launches Gemini Helium AI model that can cut coding costs",
-      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-      "date": "2026-12-18T16:02:11+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "OpenAI adds live video chat to ChatGPT",
@@ -2498,6 +2511,14 @@
       "source": "Google DeepMind"
     },
     {
+      "title": "Introducing Gemini Helium",
+      "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "summary": "",
+      "date": "2026-12-08T14:20:38+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
       "title": "Federated Learning for Generative AI, Explained",
       "link": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
       "summary": "How LoRA adapters, secure aggregation, and differential privacy let hospitals and banks fine-tune GenAI on data that never leaves their servers. The post Federated Learning for Generative AI, Explained appeared first on Towards Data Science .",
@@ -2552,14 +2573,6 @@
       "date": "2026-12-07T22:01:39+00:00",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png",
       "source": "Interconnects"
-    },
-    {
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "date": "2026-12-07T19:02:43+00:00",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
-      "source": "Ars Technica AI"
     },
     {
       "title": "Meta Is Contributing Velox to the Linux Foundation",
@@ -3272,14 +3285,6 @@
       "date": "2026-11-09T19:51:47+00:00",
       "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
-    },
-    {
-      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem:…An evocative taste of the singula",
-      "date": "2026-11-09T13:31:34+00:00",
-      "image": "",
-      "source": "Import AI"
     }
   ]
 }
