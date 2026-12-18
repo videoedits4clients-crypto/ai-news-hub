@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:20:23.347972+00:00",
+  "updated": "2026-12-18T04:36:36.574431+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,6 +41,27 @@
   "trending": [
     {
       "count": 2,
+      "title": "How one AI tool is supercharging hacking",
+      "date": "2026-12-18T04:16:22+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "How one AI tool is supercharging hacking",
+          "link": "https://www.bbc.com/news/articles/cm879zv1v791o"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
       "date": "2026-12-17T22:51:03+00:00",
       "sources": [
@@ -57,27 +78,6 @@
           "source": "MarkTechPost",
           "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
           "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-      "date": "2026-12-17T21:43:56+00:00",
-      "sources": [
-        "Hacker News AI",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-          "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-          "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language"
         }
       ]
     },
@@ -124,6 +124,14 @@
   ],
   "items": [
     {
+      "title": "How one AI tool is supercharging hacking",
+      "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cm879zv1v791o Comments URL: https://news.ycombinator.com/item?id=50946888 Points: 3 # Comments: 0",
+      "date": "2026-12-18T04:16:22+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
       "link": "https://github.com/SikamikanikoBG/patzer",
       "summary": "Article URL: https://github.com/SikamikanikoBG/patzer Comments URL: https://news.ycombinator.com/item?id=50946799 Points: 1 # Comments: 0",
@@ -166,7 +174,7 @@
     {
       "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
       "link": "https://www.science.org/content/article/breakthrough-2026",
-      "summary": "Article URL: https://www.science.org/content/article/breakthrough-2026 Comments URL: https://news.ycombinator.com/item?id=50946534 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.science.org/content/article/breakthrough-2026 Comments URL: https://news.ycombinator.com/item?id=50946534 Points: 2 # Comments: 0",
       "date": "2026-12-18T03:23:53+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -522,14 +530,6 @@
       "date": "2026-12-17T21:45:45+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "'Deepfake' among 100 new AI terms developed for British Sign Language (BSL)",
-      "link": "https://www.bbc.com/news/articles/c6kg7leedxvlo",
-      "summary": "Article URL: https://www.bbc.com/news/articles/c6kg7leedxvlo Comments URL: https://news.ycombinator.com/item?id=50943219 Points: 4 # Comments: 0",
-      "date": "2026-12-17T21:43:56+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
