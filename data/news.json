@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:50:52.755349+00:00",
+  "updated": "2026-12-18T05:07:03.138172+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -62,27 +62,6 @@
     },
     {
       "count": 2,
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "date": "2026-12-17T22:51:03+00:00",
-      "sources": [
-        "Hugging Face",
-        "MarkTechPost"
-      ],
-      "links": [
-        {
-          "source": "Hugging Face",
-          "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
-        },
-        {
-          "source": "MarkTechPost",
-          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
-          "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "date": "2026-12-15T22:58:14+00:00",
       "sources": [
@@ -123,6 +102,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "date": "2026-12-18T05:00:52+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "summary": "",
+      "date": "2026-12-18T05:00:13+00:00",
+      "image": "",
+      "source": "Hugging Face"
+    },
     {
       "title": "How one AI tool is supercharging hacking",
       "link": "https://www.bbc.com/news/articles/cm879zv1v791o",
@@ -436,14 +431,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "summary": "",
-      "date": "2026-12-17T22:51:03+00:00",
-      "image": "",
-      "source": "Hugging Face"
-    },
-    {
       "title": "Checkpoint Forensics 2: Blackwell Clusters, Disguised B300s, 6 Chinese AI Labs",
       "link": "https://unemploymentlabs.com/checkpoint-forensics-2",
       "summary": "Article URL: https://unemploymentlabs.com/checkpoint-forensics-2 Comments URL: https://news.ycombinator.com/item?id=50944030 Points: 2 # Comments: 0",
@@ -570,14 +557,6 @@
       "date": "2026-12-17T21:14:21+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "date": "2026-12-17T21:10:37+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
