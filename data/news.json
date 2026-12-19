@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:50:35.341803+00:00",
+  "updated": "2026-12-19T18:06:37.002865+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -66,6 +66,26 @@
     },
     {
       "count": 2,
+      "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "date": "2026-12-19T18:05:19+00:00",
+      "sources": [
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+          "link": "https://github.com/kate8382/AURA"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+          "link": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "date": "2026-12-15T22:58:14+00:00",
       "sources": [
@@ -87,6 +107,38 @@
   ],
   "items": [
     {
+      "title": "AI stress-testing AI: system simulates workflow ripple effects to catch harms",
+      "link": "https://arxiv.org/abs/2612.21973",
+      "summary": "Article URL: https://arxiv.org/abs/2612.21973 Comments URL: https://news.ycombinator.com/item?id=50968076 Points: 1 # Comments: 0",
+      "date": "2026-12-19T18:05:30+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)",
+      "link": "https://github.com/kate8382/AURA",
+      "summary": "Article URL: https://github.com/kate8382/AURA Comments URL: https://news.ycombinator.com/item?id=50968071 Points: 1 # Comments: 0",
+      "date": "2026-12-19T18:05:19+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Aura v0.3.0: Shipping a Deterministic Guard for AI Agents as an NPM Package",
+      "link": "https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9",
+      "summary": "Article URL: https://medium.com/@kate8382/aura-v0-3-0-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-e5cdb5eba4b9 Comments URL: https://news.ycombinator.com/item?id=50968027 Points: 2 # Comments: 0",
+      "date": "2026-12-19T18:02:11+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "summary": "Article URL: https://www.interconnects.ai/p/anthropics-guardrails-against-open Comments URL: https://news.ycombinator.com/item?id=50967884 Points: 1 # Comments: 0",
+      "date": "2026-12-19T17:50:54+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
       "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "summary": "Article URL: https://www.manifold.security/blog/chicane-open-source-web-decoy Comments URL: https://news.ycombinator.com/item?id=50967788 Points: 3 # Comments: 0",
@@ -105,7 +157,7 @@
     {
       "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
       "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown Comments URL: https://news.ycombinator.com/item?id=50967763 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown Comments URL: https://news.ycombinator.com/item?id=50967763 Points: 2 # Comments: 0",
       "date": "2026-12-19T17:39:48+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -113,7 +165,7 @@
     {
       "title": "HSBC blocks customers from linking AI tools to accounts",
       "link": "https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf",
-      "summary": "Article URL: https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf Comments URL: https://news.ycombinator.com/item?id=50967756 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf Comments URL: https://news.ycombinator.com/item?id=50967756 Points: 4 # Comments: 0",
       "date": "2026-12-19T17:39:15+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -121,7 +173,7 @@
     {
       "title": "Show HN: Chicane, a proxy that answers AI pentest agents with fake secrets",
       "link": "https://github.com/manifold-security/chicane",
-      "summary": "Article URL: https://github.com/manifold-security/chicane Comments URL: https://news.ycombinator.com/item?id=50967734 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://github.com/manifold-security/chicane Comments URL: https://news.ycombinator.com/item?id=50967734 Points: 3 # Comments: 0",
       "date": "2026-12-19T17:37:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -129,7 +181,7 @@
     {
       "title": "Zed fork without AI service, collaboration and telemetry",
       "link": "https://github.com/dstrml/wu",
-      "summary": "Article URL: https://github.com/dstrml/wu Comments URL: https://news.ycombinator.com/item?id=50967704 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/dstrml/wu Comments URL: https://news.ycombinator.com/item?id=50967704 Points: 3 # Comments: 0",
       "date": "2026-12-19T17:35:26+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -255,52 +307,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "A college student used AI to reassemble shredded Epstei [video]",
-      "link": "https://www.youtube.com/watch?v=-10cRlg4pSk",
-      "summary": "Article URL: https://www.youtube.com/watch?v=-10cRlg4pSk Comments URL: https://news.ycombinator.com/item?id=50965788 Points: 1 # Comments: 0",
-      "date": "2026-12-19T15:16:13+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
       "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
       "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
       "date": "2026-12-19T14:59:19+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "EFF Just the Links: Giving You Control over AI Overviews",
-      "link": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews Comments URL: https://news.ycombinator.com/item?id=50965561 Points: 4 # Comments: 0",
-      "date": "2026-12-19T14:56:12+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
-      "link": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
-      "summary": "Article URL: https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024 Comments URL: https://news.ycombinator.com/item?id=50965404 Points: 1 # Comments: 0",
-      "date": "2026-12-19T14:39:22+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
-      "link": "https://github.com/samarkandiy/eyro.ai",
-      "summary": "Article URL: https://github.com/samarkandiy/eyro.ai Comments URL: https://news.ycombinator.com/item?id=50965387 Points: 2 # Comments: 0",
-      "date": "2026-12-19T14:37:56+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-      "date": "2026-12-19T14:24:43+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
-      "source": "Interconnects"
     },
     {
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
@@ -3285,6 +3297,14 @@
       "date": "2026-11-10T11:13:04+00:00",
       "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
       "source": "Google DeepMind"
+    },
+    {
+      "title": "Exploring the world's languages with Language Explorer",
+      "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+      "summary": "Natural Language Processing",
+      "date": "2026-11-09T20:29:39+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png",
+      "source": "Google Research"
     }
   ]
 }
