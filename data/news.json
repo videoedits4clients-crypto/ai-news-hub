@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:20:26.334239+00:00",
+  "updated": "2026-12-19T09:36:22.792668+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -86,6 +86,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post Liquid AI’s ParaTTT Trains 7.3× Faster Than T",
+      "date": "2026-12-19T09:26:59+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
     {
       "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
       "link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
@@ -1327,14 +1335,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Google Releases Gemini Decision 2, a Multimodal Model Scoring 79 on AA",
-      "link": "https://www.marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model/",
-      "summary": "Google has released Gemini Decision 2, a multimodal decision model that returns probabilities instead of text. It scores 79 on the Artificial Analysis Decision Index and costs $0.10 per 1M input tokens, with free output. The post Google Releases Gemini Decision 2, a Multimodal Mo",
-      "date": "2026-12-17T01:08:19+00:00",
-      "image": "",
-      "source": "MarkTechPost"
-    },
-    {
       "title": "datasette-enrichments-re2 0.2a0",
       "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
       "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new r",
@@ -1608,7 +1608,7 @@
     },
     {
       "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz0?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_americas?at_medium=RSS&at_campaign=rss",
       "summary": "A music streaming platform is banning fully AI-generated content.",
       "date": "2026-12-15T21:00:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
