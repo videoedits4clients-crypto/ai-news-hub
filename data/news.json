@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T08:50:25.451020+00:00",
+  "updated": "2026-12-19T09:06:26.522763+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -87,6 +87,14 @@
   ],
   "items": [
     {
+      "title": "Anthropic expands Claude safeguards on AI research",
+      "link": "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/",
+      "summary": "Article URL: https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50963093 Points: 2 # Comments: 0",
+      "date": "2026-12-19T08:50:35+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Show HN: Control AI agents on your Mac with iPhone",
       "link": "https://www.macremote.io",
       "summary": "I had enough of waiting for agents to finish running on my laptop before I head out with my laptop. Got myself a Mac mini and built this to control it with both my Macbook and iPhone on the go. Started initially with screen sharing, then added terminals, the now 2-way audio sync ",
@@ -145,7 +153,7 @@
     {
       "title": "I'm resigning from Google DeepMind. We must slow AI development – now",
       "link": "https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
-      "summary": "Article URL: https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development Comments URL: https://news.ycombinator.com/item?id=50961831 Points: 3 # Comments: 1",
+      "summary": "Article URL: https://www.theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development Comments URL: https://news.ycombinator.com/item?id=50961831 Points: 4 # Comments: 1",
       "date": "2026-12-19T05:29:31+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -217,7 +225,7 @@
     {
       "title": "Expanding our safeguards on AI research",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 488 # Comments: 491",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 497 # Comments: 516",
       "date": "2026-12-19T01:45:19+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -307,14 +315,6 @@
       "link": "https://news.ycombinator.com/item?id=50958895",
       "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze it. The model I mostly used in the last 6 weeks was Opis 5.5.",
       "date": "2026-12-18T23:23:35+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Doctors fear AI could hurt patients, but they're still training it",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai Comments URL: https://news.ycombinator.com/item?id=50958877 Points: 2 # Comments: 0",
-      "date": "2026-12-18T23:22:14+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -645,6 +645,14 @@
       "date": "2026-12-18T12:53:19+00:00",
       "image": "",
       "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT ",
+      "date": "2026-12-18T12:51:48+00:00",
+      "image": "",
+      "source": "The Guardian AI"
     },
     {
       "title": "How managers can coach their teams as AI changes the job",
@@ -3277,14 +3285,6 @@
       "date": "2026-11-09T20:29:39+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png",
       "source": "Google Research"
-    },
-    {
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "date": "2026-11-09T19:51:47+00:00",
-      "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
     }
   ]
 }
