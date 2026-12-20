@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:21:29.090262+00:00",
+  "updated": "2026-12-20T15:36:39.635822+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -87,9 +87,25 @@
   ],
   "items": [
     {
+      "title": "Singularity Index: What changes as AI advances?",
+      "link": "https://singularity-index.org/",
+      "summary": "Article URL: https://singularity-index.org/ Comments URL: https://news.ycombinator.com/item?id=50977824 Points: 1 # Comments: 0",
+      "date": "2026-12-20T15:23:11+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "link": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "summary": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type s",
+      "date": "2026-12-20T15:20:41+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
       "title": "AI cyberattacks will be good for software engineers",
       "link": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
-      "summary": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50977765 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/ Comments URL: https://news.ycombinator.com/item?id=50977765 Points: 2 # Comments: 0",
       "date": "2026-12-20T15:17:28+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -233,7 +249,7 @@
     {
       "title": "Let Us Decide If AI Bots Can Read Our ArXiv Papers",
       "link": "https://math.mit.edu/~elmos/petition.html",
-      "summary": "Article URL: https://math.mit.edu/~elmos/petition.html Comments URL: https://news.ycombinator.com/item?id=50976527 Points: 2 # Comments: 6",
+      "summary": "Article URL: https://math.mit.edu/~elmos/petition.html Comments URL: https://news.ycombinator.com/item?id=50976527 Points: 2 # Comments: 7",
       "date": "2026-12-20T13:10:41+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -307,14 +323,6 @@
       "link": "https://news.ycombinator.com/item?id=50975620",
       "summary": "Yesterday I received an email from OpenAI that they had noticed suspicious activity on one of my API keys. This turned out to be a key that I used with PromptLayer in the past. A couple of hours later I received an email from PromptLayer about an incident. I'm sharing it below, a",
       "date": "2026-12-20T11:11:20+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Doctors Fear AI Could Hurt Patients, but They're Still Training It",
-      "link": "https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/",
-      "summary": "Article URL: https://www.proofnews.org/doctors-are-making-up-to-400-an-hour-training-ai-some-fear-the-risks-for-patients/ Comments URL: https://news.ycombinator.com/item?id=50975589 Points: 5 # Comments: 0",
-      "date": "2026-12-20T11:06:24+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -903,6 +911,14 @@
       "source": "ScienceDaily AI"
     },
     {
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT ",
+      "date": "2026-12-18T12:51:48+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "How managers can coach their teams as AI changes the job",
       "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
       "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
@@ -1437,14 +1453,6 @@
       "date": "2026-12-17T14:30:01+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "summary": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task. TL;DR Size: 321B total parameters, 8 of 28",
-      "date": "2026-12-17T14:14:33+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
@@ -3277,14 +3285,6 @@
       "date": "2026-11-05T03:47:09+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Agile Deliberation: How AI helps humans define the gray areas",
-      "link": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
-      "summary": "Data Mining & Modeling",
-      "date": "2026-11-04T18:07:05+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png",
-      "source": "Google Research"
     }
   ]
 }
