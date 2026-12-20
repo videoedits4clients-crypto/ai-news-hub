@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:56:03.417777+00:00",
+  "updated": "2026-12-20T23:06:36.539434+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -66,6 +66,26 @@
     },
     {
       "count": 2,
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "date": "2026-12-20T22:50:17+00:00",
+      "sources": [
+        "Simon Willison"
+      ],
+      "links": [
+        {
+          "source": "Simon Willison",
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        },
+        {
+          "source": "Simon Willison",
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "date": "2026-12-15T22:58:14+00:00",
       "sources": [
@@ -86,6 +106,22 @@
     }
   ],
   "items": [
+    {
+      "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
+      "link": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
+      "summary": "Article URL: https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/ Comments URL: https://news.ycombinator.com/item?id=50982851 Points: 1 # Comments: 1",
+      "date": "2026-12-20T23:00:27+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an und",
+      "date": "2026-12-20T22:50:17+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
     {
       "title": "Unversal Paperclips – Simulation of an AI Played by an AI",
       "link": "https://banyek.net/language/en/universal-paperclips-2/",
@@ -113,7 +149,7 @@
     {
       "title": "'Strict liability': The legal standard states are using to try to rein in AI",
       "link": "https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348",
-      "summary": "Article URL: https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348 Comments URL: https://news.ycombinator.com/item?id=50982629 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348 Comments URL: https://news.ycombinator.com/item?id=50982629 Points: 7 # Comments: 0",
       "date": "2026-12-20T22:35:00+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -201,7 +237,7 @@
     {
       "title": "AI Scandals Have Publishing in Its Sports Doping Era",
       "link": "https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its",
-      "summary": "Article URL: https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its Comments URL: https://news.ycombinator.com/item?id=50982097 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://countercraft.substack.com/p/ai-scandals-have-publishing-in-its Comments URL: https://news.ycombinator.com/item?id=50982097 Points: 4 # Comments: 1",
       "date": "2026-12-20T21:40:29+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -325,14 +361,6 @@
       "date": "2026-12-20T19:30:58+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
-      "link": "https://motionscript.dev",
-      "summary": "Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it. Comments URL: https://news.ycombinator.com/item?id=50980645 Points: 6 # Comments: 5",
-      "date": "2026-12-20T19:30:58+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -2037,14 +2065,6 @@
       "date": "2026-12-15T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "summary": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one",
-      "date": "2026-12-14T23:52:55+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
