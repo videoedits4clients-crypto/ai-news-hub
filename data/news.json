@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:50:22.740940+00:00",
+  "updated": "2026-12-21T04:05:53.182255+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -127,12 +127,28 @@
   ],
   "items": [
     {
+      "title": "Show HN: Open-source guardrails for AI coding agents",
+      "link": "https://github.com/sigmashakeinc/sigmashake",
+      "summary": "Spent the last 8 months to solve this problem: - Centralized configurations with all my AI tools (Claude Code, Codex, OpenCode and others) - Examples: domain allowlist, guardrail rules, firewall, tokenomics, etc. - OS Agnostic Terminal - Software Factory implemented on day 1 - Sh",
+      "date": "2026-12-21T03:50:33+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
       "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
       "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
       "date": "2026-12-21T03:38:01+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "link": "https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/world/schumer-says-putting-guardrails-ai-will-top-democrats-agenda-new-congress-2026-12-18/ Comments URL: https://news.ycombinator.com/item?id=50985192 Points: 3 # Comments: 0",
+      "date": "2026-12-21T03:37:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "AI Lab Bets Agents Can Boost Manufacturing. Read Its Pitch Deck",
@@ -209,7 +225,7 @@
     {
       "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
       "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 40 # Comments: 14",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 70 # Comments: 29",
       "date": "2026-12-21T01:58:31+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -217,7 +233,7 @@
     {
       "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
       "link": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
-      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals Comments URL: https://news.ycombinator.com/item?id=50984205 Points: 11 # Comments: 2",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals Comments URL: https://news.ycombinator.com/item?id=50984205 Points: 13 # Comments: 2",
       "date": "2026-12-21T01:55:11+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -225,7 +241,7 @@
     {
       "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 71 # Comments: 23",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 84 # Comments: 43",
       "date": "2026-12-21T01:45:19+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -257,7 +273,7 @@
     {
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 148 # Comments: 29",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 176 # Comments: 35",
       "date": "2026-12-21T01:30:52+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -289,7 +305,7 @@
     {
       "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
       "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 205 # Comments: 57",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 257 # Comments: 71",
       "date": "2026-12-21T00:41:17+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -359,28 +375,12 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "He studied AI's inner mind at Google – wants the world to know what he's seeing",
-      "link": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-      "summary": "Article URL: https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/ Comments URL: https://news.ycombinator.com/item?id=50982851 Points: 4 # Comments: 2",
-      "date": "2026-12-20T23:00:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "The Web Component (Datasette Advent Day 20)",
       "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an und",
       "date": "2026-12-20T22:50:17+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Unversal Paperclips – Simulation of an AI Played by an AI",
-      "link": "https://banyek.net/language/en/universal-paperclips-2/",
-      "summary": "Article URL: https://banyek.net/language/en/universal-paperclips-2/ Comments URL: https://news.ycombinator.com/item?id=50982729 Points: 1 # Comments: 0",
-      "date": "2026-12-20T22:46:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "SpaceX aborts Starship test flight due to fuel leak",
