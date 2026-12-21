@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:36:53.940331+00:00",
+  "updated": "2026-12-21T17:50:27.315749+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -106,6 +106,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "date": "2026-12-21T17:42:29+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
+      "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "summary": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+      "date": "2026-12-21T17:09:46+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
     {
       "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
       "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -1235,14 +1251,6 @@
       "source": "ScienceDaily AI"
     },
     {
-      "title": "Blue Badge holders' personal details exposed in parking supplier breach",
-      "link": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-      "summary": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-      "date": "2026-12-18T09:30:00+00:00",
-      "image": "https://image.theregister.com/?imageId=249585&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
       "link": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
       "summary": "Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA. The post Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models appeared first on Mark",
@@ -1371,14 +1379,6 @@
       "source": "Hugging Face"
     },
     {
-      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-      "link": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-      "summary": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
-      "date": "2026-12-17T23:38:41+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
       "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
       "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
@@ -1423,14 +1423,6 @@
       "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "date": "2026-12-17T20:58:38+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "date": "2026-12-17T20:52:29+00:00",
       "image": "",
       "source": "TechCrunch AI"
     },
@@ -3305,6 +3297,14 @@
       "date": "2026-10-25T11:49:00+00:00",
       "image": "",
       "source": "Interconnects"
+    },
+    {
+      "title": "Bringing foundational models to the front lines of TB screening",
+      "link": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
+      "summary": "Generative AI",
+      "date": "2026-10-23T18:51:33+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIforTBScreening2_Xray.png",
+      "source": "Google Research"
     }
   ]
 }
