@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:20:33.153238+00:00",
+  "updated": "2026-12-21T18:36:40.525561+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,48 @@
           "source": "Google DeepMind",
           "title": "Introducing Gemini 4 Hydrogen",
           "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "His exam results sparked suspicions of AI cheating – then he was found dead",
+      "date": "2026-12-21T18:17:23+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "His exam results sparked suspicions of AI cheating – then he was found dead",
+          "link": "https://www.bbc.com/news/articles/cwgklldrp8lko"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+      "date": "2026-12-21T17:54:23+00:00",
+      "sources": [
+        "CNBC Technology",
+        "TechCrunch AI"
+      ],
+      "links": [
+        {
+          "source": "CNBC Technology",
+          "title": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+          "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
+        },
+        {
+          "source": "TechCrunch AI",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         }
       ]
     },
@@ -128,6 +170,38 @@
   ],
   "items": [
     {
+      "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understanding In Greek mythology, the priestess Cassandra was granted the gift of prophecy, but cursed never to be believed. In AI, safety res",
+      "date": "2026-12-21T18:25:41+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Is the No. 1 show on Apple written by AI?",
+      "link": "https://twitter.com/jimmyhooverdc/status/2133754694199611874",
+      "summary": "Article URL: https://twitter.com/jimmyhooverdc/status/2133754694199611874 Comments URL: https://news.ycombinator.com/item?id=50994465 Points: 3 # Comments: 0",
+      "date": "2026-12-21T18:20:59+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Poros – Open-source job search engine for AI agents via MCP",
+      "link": "https://poros-mcp.vercel.app/",
+      "summary": "Poros is an MIT-licensed, open-source job search engine and MCP server for AI agents. It searches across job APIs, web discovery and ATS boards, deduplicates listings across sources, and ranks results with explainable scores while retaining source evidence. The same core can be u",
+      "date": "2026-12-21T18:19:52+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "His exam results sparked suspicions of AI cheating – then he was found dead",
+      "link": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cwgklldrp8lko Comments URL: https://news.ycombinator.com/item?id=50994411 Points: 2 # Comments: 0",
+      "date": "2026-12-21T18:17:23+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Ask HN: Are you entitled to unrestricted AI models?",
       "link": "https://news.ycombinator.com/item?id=50994369",
       "summary": "Everyone is upset that Anthropic is limiting use of their newer models for AI pre training research. I can understand why this would make people upset, but Anthropic’s models aren’t a public utility, they can serve them in the manner that best fits their overall business goals. I",
@@ -174,6 +248,14 @@
       "date": "2026-12-21T18:00:38+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "summary": "Timothée Chalamet pushed for AI guardrails during his final moments guest hosting SNL. Democrats took the moment to speak out.",
+      "date": "2026-12-21T17:54:23+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "AI Tokens Are the New Money. Who Owns the Mint?",
@@ -306,7 +388,7 @@
     {
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 41 # Comments: 26",
+      "summary": "Article URL: https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds Comments URL: https://news.ycombinator.com/item?id=50993159 Points: 48 # Comments: 40",
       "date": "2026-12-21T16:49:21+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -372,30 +454,6 @@
       "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
       "summary": "Article URL: https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models Comments URL: https://news.ycombinator.com/item?id=50992664 Points: 2 # Comments: 0",
       "date": "2026-12-21T16:14:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "TideRT – open-source back end for putting AI agents in your product",
-      "link": "https://tidert.dev/blog/the-backend-for-ai-agents",
-      "summary": "Article URL: https://tidert.dev/blog/the-backend-for-ai-agents Comments URL: https://news.ycombinator.com/item?id=50992612 Points: 1 # Comments: 0",
-      "date": "2026-12-21T16:10:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Microsoft's Nadella warns AI is making cyberattacks easier",
-      "link": "https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/",
-      "summary": "Article URL: https://www.reuters.com/legal/litigation/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50992514 Points: 1 # Comments: 0",
-      "date": "2026-12-21T16:03:20+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: AI-bill-to-focus – AI provider bills to FinOps FOCUS CSV, locally",
-      "link": "https://github.com/cognocient-ai/ai-bill-to-focus",
-      "summary": "Article URL: https://github.com/cognocient-ai/ai-bill-to-focus Comments URL: https://news.ycombinator.com/item?id=50992503 Points: 1 # Comments: 0",
-      "date": "2026-12-21T16:02:31+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -616,19 +674,19 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "date": "2026-12-21T11:00:00+00:00",
-      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-      "source": "Wired AI"
-    },
-    {
       "title": "Why People Hate Data Centers This Time Around",
       "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
       "date": "2026-12-21T11:00:00+00:00",
       "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "source": "Wired AI"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "date": "2026-12-21T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
       "source": "Wired AI"
     },
     {
@@ -1360,14 +1418,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent ",
-      "date": "2026-12-18T14:57:29+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
       "link": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
       "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biome",
@@ -1406,14 +1456,6 @@
       "date": "2026-12-18T12:53:19+00:00",
       "image": "",
       "source": "ScienceDaily AI"
-    },
-    {
-      "title": "How managers can coach their teams as AI changes the job",
-      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-      "date": "2026-12-18T12:36:59+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
