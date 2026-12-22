@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:50:41.064793+00:00",
+  "updated": "2026-12-22T09:06:24.692532+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -132,6 +132,14 @@
     }
   ],
   "items": [
+    {
+      "title": "The missing middle of AI infrastructure",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+      "date": "2026-12-22T09:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5317765&width=800",
+      "source": "The Register"
+    },
     {
       "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
       "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
@@ -701,19 +709,19 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Why People Hate Data Centers This Time Around",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
-      "date": "2026-12-21T11:00:00+00:00",
-      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
-      "source": "Wired AI"
-    },
-    {
       "title": "2026 Was the Year of ‘Too Big to Fire’",
       "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
       "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
       "date": "2026-12-21T11:00:00+00:00",
       "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
+      "source": "Wired AI"
+    },
+    {
+      "title": "Why People Hate Data Centers This Time Around",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+      "date": "2026-12-21T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
       "source": "Wired AI"
     },
     {
@@ -3323,14 +3331,6 @@
       "date": "2026-10-28T12:58:39+00:00",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/6a847075-78be-45e9-b554-ae9abc6f9296_3182x1790.png",
       "source": "Interconnects"
-    },
-    {
-      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-      "link": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-      "summary": "Education Innovation",
-      "date": "2026-10-27T17:35:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LLMSleep_Cover.jpg",
-      "source": "Google Research"
     }
   ]
 }
