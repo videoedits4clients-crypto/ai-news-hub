@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:54:30.706425+00:00",
+  "updated": "2026-12-22T00:06:52.338813+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -129,29 +129,17 @@
           "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "date": "2026-12-15T22:58:14+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "datasette-agent-sandbox-sprites 0.1a0",
-          "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "datasette-agent-sandbox 0.1a0",
-          "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previo",
+      "date": "2026-12-21T23:59:32+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
     {
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
       "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
@@ -2053,14 +2041,6 @@
       "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
       "date": "2026-12-15T22:58:14+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
-      "date": "2026-12-15T22:50:58+00:00",
       "image": "",
       "source": "Simon Willison"
     },
