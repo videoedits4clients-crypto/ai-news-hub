@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:20:55.636765+00:00",
+  "updated": "2026-12-22T19:36:32.392054+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -133,6 +133,14 @@
   ],
   "items": [
     {
+      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on w",
+      "date": "2026-12-22T19:16:50+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
@@ -147,14 +155,6 @@
       "date": "2026-12-22T19:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
-    },
-    {
-      "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on w",
-      "date": "2026-12-22T18:37:49+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
@@ -403,6 +403,14 @@
       "date": "2026-12-22T12:18:08+00:00",
       "image": "https://image.theregister.com/?imageId=5318137&width=800",
       "source": "The Register"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date": "2026-12-22T12:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
     },
     {
       "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
@@ -1101,17 +1109,17 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "date": "2026-12-21T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "date": "2026-12-21T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -1629,6 +1637,14 @@
       "source": "Simon Willison"
     },
     {
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "date": "2026-12-18T00:00:00+00:00",
+      "image": "",
+      "source": "OpenAI News"
+    },
+    {
       "title": "Market beyond your means",
       "link": "https://openai.com/index/market-beyond-your-means",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
@@ -1648,14 +1664,6 @@
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "link": "https://openai.com/business/customer-stories/qodo",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "date": "2026-12-18T00:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date": "2026-12-18T00:00:00+00:00",
       "image": "",
       "source": "OpenAI News"
@@ -2283,14 +2291,6 @@
       "date": "2026-12-14T12:00:59+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14T12:00:00+00:00",
-      "image": "",
-      "source": "OpenAI News"
     },
     {
       "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
