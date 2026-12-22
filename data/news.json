@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T14:06:31.842908+00:00",
+  "updated": "2026-12-22T14:20:30.897392+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,27 @@
           "source": "Simon Willison",
           "title": "Datasette Enrichments (Datasette Advent Day 16)",
           "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+      "date": "2026-12-22T14:11:32+00:00",
+      "sources": [
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+          "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Facing AI fears, Trump task force says it will enforce laws to protect Americans",
+          "link": "https://apnews.com/article/trump-ai-guardrails-nvidia-openai-6c095e3a3ca9e7fe69ff90e9dbfdde0c"
         }
       ]
     },
@@ -128,9 +149,33 @@
   ],
   "items": [
     {
+      "title": "Please Stop Talking to Me with AI",
+      "link": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "summary": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 1 # Comments: 0",
+      "date": "2026-12-22T14:13:17+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "White House AI task force reportedly says US will enforce existing laws to protect Americans - live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "summary": "Memo acknowledges broad risks posed by AI yet underscores Trump’s belief that excessive regulation would hinder its potential military and financial upsides, the AP reports Sign up for the Breaking News US email As public pressure grows for new guardrails on artificial intelligen",
+      "date": "2026-12-22T14:11:32+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary": "Article URL: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=51006894 Points: 1 # Comments: 0",
+      "date": "2026-12-22T14:07:26+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Tzivia – MCP memory for AI agents, 53.9% on LoCoMo vs. Mem0's 44.1%",
       "link": "https://tzivia.dev/",
-      "summary": "Article URL: https://tzivia.dev/ Comments URL: https://news.ycombinator.com/item?id=51006870 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://tzivia.dev/ Comments URL: https://news.ycombinator.com/item?id=51006870 Points: 1 # Comments: 0",
       "date": "2026-12-22T14:05:57+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -168,17 +213,9 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "summary": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Sign up for the Breaking News US email As we mentioned earlier, Donald Trump and Israel ’s new prime minister Gadi Eisenkot will meet for the first time a",
-      "date": "2026-12-22T13:59:20+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982 Comments URL: https://news.ycombinator.com/item?id=51006698 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982 Comments URL: https://news.ycombinator.com/item?id=51006698 Points: 3 # Comments: 1",
       "date": "2026-12-22T13:54:00+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -440,14 +477,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Rebuilding the product loop for AI agents",
-      "link": "https://www.productledalliance.com/rebuilding-the-product-loop-for-ai-agents/",
-      "summary": "Article URL: https://www.productledalliance.com/rebuilding-the-product-loop-for-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=51004995 Points: 1 # Comments: 0",
-      "date": "2026-12-22T11:19:36+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
       "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six",
@@ -486,14 +515,6 @@
       "date": "2026-12-22T10:41:22+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Hacker News sentiment towards AI labs",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment Comments URL: https://news.ycombinator.com/item?id=51004622 Points: 4 # Comments: 1",
-      "date": "2026-12-22T10:38:59+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
@@ -1064,19 +1085,19 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "2026 Was the Year of ‘Too Big to Fire’",
-      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
-      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
-      "date": "2026-12-21T11:00:00+00:00",
-      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
-      "source": "Wired AI"
-    },
-    {
       "title": "Why People Hate Data Centers This Time Around",
       "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
       "date": "2026-12-21T11:00:00+00:00",
       "image": "https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg",
+      "source": "Wired AI"
+    },
+    {
+      "title": "2026 Was the Year of ‘Too Big to Fire’",
+      "link": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+      "date": "2026-12-21T11:00:00+00:00",
+      "image": "https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg",
       "source": "Wired AI"
     },
     {
