@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:06:53.280011+00:00",
+  "updated": "2026-12-22T17:20:30.629994+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -66,6 +66,26 @@
     },
     {
       "count": 2,
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "date": "2026-12-22T17:04:39+00:00",
+      "sources": [
+        "CNBC Technology"
+      ],
+      "links": [
+        {
+          "source": "CNBC Technology",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "date": "2026-12-22T12:36:52+00:00",
       "sources": [
@@ -82,26 +102,6 @@
           "source": "TechCrunch AI",
           "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
           "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "date": "2026-12-21T22:08:11+00:00",
-      "sources": [
-        "CNBC Technology"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-          "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-        },
-        {
-          "source": "CNBC Technology",
-          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
         }
       ]
     },
@@ -128,20 +128,28 @@
   ],
   "items": [
     {
+      "title": "Trump says Red Cross headquarters will be acquired by his foundation and will become part of White House – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on w",
+      "date": "2026-12-22T17:09:01+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "date": "2026-12-22T17:04:39+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "A Walkthrough of My Most Brand Acquisition with the Help of AI",
       "link": "https://theautomatedoperator.substack.com/p/a-walkthrough-of-my-most-brand-acquisition",
       "summary": "Article URL: https://theautomatedoperator.substack.com/p/a-walkthrough-of-my-most-brand-acquisition Comments URL: https://news.ycombinator.com/item?id=51009623 Points: 1 # Comments: 0",
       "date": "2026-12-22T17:01:01+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "summary": "In Eisenkot’s first appearance on the world stage, he carries Israel’s battered reputation and strained ties with Washington into this first meeting with the US president Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald",
-      "date": "2026-12-22T17:00:39+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Show HN: Boltex 1.0.7 - Local-first AI desktop, zero-CDP browser & E2E sync",
@@ -234,7 +242,7 @@
     {
       "title": "PromptLayer is shutting down after attackers stole customer AI API keys",
       "link": "https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit",
-      "summary": "Article URL: https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit Comments URL: https://news.ycombinator.com/item?id=51008665 Points: 3 # Comments: 5",
+      "summary": "Article URL: https://docs.google.com/document/d/16wFwo4O3GJU-HvmZ2vqo0UtzBjVEdu6rI_wLTUm_1Zs/edit Comments URL: https://news.ycombinator.com/item?id=51008665 Points: 3 # Comments: 6",
       "date": "2026-12-22T16:04:35+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -282,7 +290,7 @@
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "link": "https://mistral.ai/news/mistral-discovery/",
-      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 206 # Comments: 44",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 285 # Comments: 69",
       "date": "2026-12-22T15:58:09+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -322,7 +330,7 @@
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 62 # Comments: 84",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 64 # Comments: 89",
       "date": "2026-12-22T15:33:22+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -362,7 +370,7 @@
     {
       "title": "AI giants seek to shape US rules ahead of Democratic takeover of Congress",
       "link": "https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/",
-      "summary": "Article URL: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/ Comments URL: https://news.ycombinator.com/item?id=51008060 Points: 9 # Comments: 0",
+      "summary": "Article URL: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/ Comments URL: https://news.ycombinator.com/item?id=51008060 Points: 12 # Comments: 0",
       "date": "2026-12-22T15:26:40+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -750,14 +758,6 @@
       "date": "2026-12-21T22:46:57+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
-      "date": "2026-12-21T22:08:11+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Anthropic's AI-first language rattles suspicious programmers",
