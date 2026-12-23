@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:50:23.431892+00:00",
+  "updated": "2026-12-23T14:06:25.791608+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -91,6 +91,14 @@
     }
   ],
   "items": [
+    {
+      "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+      "link": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers. The post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science .",
+      "date": "2026-12-23T14:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
     {
       "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
       "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
@@ -341,7 +349,7 @@
     },
     {
       "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
       "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
       "date": "2026-12-22T22:30:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
@@ -2354,14 +2362,6 @@
       "date": "2026-12-11T14:29:50+00:00",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/7a5fb258-1c3e-401e-a072-5353219cb9c5_3182x1790.png",
       "source": "Interconnects"
-    },
-    {
-      "title": "DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested",
-      "link": "https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/",
-      "summary": "A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files. The post DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested appeared first on Towards Data Science .",
-      "date": "2026-12-11T14:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Humans Have Rights. Machines Do Not.",
