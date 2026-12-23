@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:50:54.576770+00:00",
+  "updated": "2026-12-23T00:07:00.657753+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -107,12 +107,60 @@
   ],
   "items": [
     {
+      "title": "AI Is the New PC",
+      "link": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
+      "summary": "Article URL: https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/ Comments URL: https://news.ycombinator.com/item?id=51016112 Points: 1 # Comments: 0",
+      "date": "2026-12-23T00:03:03+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AmtPilot: AI Guide to German Administration",
+      "link": "https://github.com/saeed-mh/amt-pilot",
+      "summary": "Article URL: https://github.com/saeed-mh/amt-pilot Comments URL: https://news.ycombinator.com/item?id=51016101 Points: 2 # Comments: 0",
+      "date": "2026-12-23T00:02:27+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "date": "2026-12-22T23:57:20+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
+      "link": "https://arena.salihy.com",
+      "summary": "Article URL: https://arena.salihy.com Comments URL: https://news.ycombinator.com/item?id=51016012 Points: 2 # Comments: 0",
+      "date": "2026-12-22T23:54:26+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "date": "2026-12-22T23:53:09+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
       "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G2",
-      "date": "2026-12-22T23:41:32+00:00",
+      "date": "2026-12-22T23:51:44+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large respon",
+      "date": "2026-12-22T23:49:26+00:00",
+      "image": "",
+      "source": "Simon Willison"
     },
     {
       "title": "Show HN: Loopi, AI/Automation power tools for everyone",
@@ -149,10 +197,18 @@
     {
       "title": "How to Tax the AI Economy",
       "link": "https://www.ippr.org/articles/how-to-tax-the-ai-economy",
-      "summary": "Article URL: https://www.ippr.org/articles/how-to-tax-the-ai-economy Comments URL: https://news.ycombinator.com/item?id=51015283 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://www.ippr.org/articles/how-to-tax-the-ai-economy Comments URL: https://news.ycombinator.com/item?id=51015283 Points: 6 # Comments: 0",
       "date": "2026-12-22T22:55:22+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "date": "2026-12-22T22:48:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5318243&width=800",
+      "source": "The Register"
     },
     {
       "title": "How to Write a Year-in-Review Blog Post That Earns AI Citations (Not Just Pagev",
@@ -205,7 +261,7 @@
     {
       "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
       "link": "https://silkcompute.com/",
-      "summary": "Article URL: https://silkcompute.com/ Comments URL: https://news.ycombinator.com/item?id=51014633 Points: 10 # Comments: 0",
+      "summary": "Article URL: https://silkcompute.com/ Comments URL: https://news.ycombinator.com/item?id=51014633 Points: 13 # Comments: 0",
       "date": "2026-12-22T22:12:15+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -277,7 +333,7 @@
     {
       "title": "Making AI represent knowledge more accurately using less space",
       "link": "https://arxiv.org/abs/2612.32595",
-      "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 42 # Comments: 5",
+      "summary": "Article URL: https://arxiv.org/abs/2612.32595 Comments URL: https://news.ycombinator.com/item?id=51013783 Points: 44 # Comments: 7",
       "date": "2026-12-22T21:20:14+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -293,7 +349,7 @@
     {
       "title": "AI-Assisted Programming and Labor Demand [pdf]",
       "link": "https://economics.mit.edu/sites/default/files/inline-files/AILaborDemand_23Nov2026%20%281%29.pdf",
-      "summary": "Article URL: https://economics.mit.edu/sites/default/files/inline-files/AILaborDemand_23Nov2026%20%281%29.pdf Comments URL: https://news.ycombinator.com/item?id=51013487 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://economics.mit.edu/sites/default/files/inline-files/AILaborDemand_23Nov2026%20%281%29.pdf Comments URL: https://news.ycombinator.com/item?id=51013487 Points: 3 # Comments: 0",
       "date": "2026-12-22T21:03:21+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -309,7 +365,7 @@
     {
       "title": "AI is worse for the climate than previously known",
       "link": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 198 # Comments: 116",
+      "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 210 # Comments: 128",
       "date": "2026-12-22T21:02:33+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -349,24 +405,8 @@
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "summary": "Article URL: https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/ Comments URL: https://news.ycombinator.com/item?id=51012497 Points: 17 # Comments: 7",
+      "summary": "Article URL: https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/ Comments URL: https://news.ycombinator.com/item?id=51012497 Points: 17 # Comments: 10",
       "date": "2026-12-22T20:06:29+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
-      "link": "https://geteverydaytools.com/ai/token-counter",
-      "summary": "Article URL: https://geteverydaytools.com/ai/token-counter Comments URL: https://news.ycombinator.com/item?id=51012473 Points: 1 # Comments: 0",
-      "date": "2026-12-22T20:04:53+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The Trilemma of AI Risk",
-      "link": "https://alexcbecker.net/blog/ai-risk-trilemma.html",
-      "summary": "Article URL: https://alexcbecker.net/blog/ai-risk-trilemma.html Comments URL: https://news.ycombinator.com/item?id=51012431 Points: 2 # Comments: 0",
-      "date": "2026-12-22T20:02:31+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -377,14 +417,6 @@
       "date": "2026-12-22T19:54:24+00:00",
       "image": "",
       "source": "The Verge AI"
-    },
-    {
-      "title": "Jonathan Blow: If AI Makes Us 10x Faster, Where's the Software? [video]",
-      "link": "https://www.youtube.com/watch?v=KNFvvAEeWZ0",
-      "summary": "Article URL: https://www.youtube.com/watch?v=KNFvvAEeWZ0 Comments URL: https://news.ycombinator.com/item?id=51012130 Points: 6 # Comments: 0",
-      "date": "2026-12-22T19:45:10+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
@@ -1217,14 +1249,6 @@
       "date": "2026-12-21T12:35:50+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-      "summary": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
-      "date": "2026-12-21T12:32:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5317911&width=800",
-      "source": "The Register"
     },
     {
       "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -2139,14 +2163,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also feature",
-      "date": "2026-12-16T05:30:37+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "How Deutsche Telekom turns conversation into connection",
       "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -2169,22 +2185,6 @@
       "date": "2026-12-16T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed co",
-      "date": "2026-12-15T23:54:07+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
-      "date": "2026-12-15T22:58:14+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
