@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:07:00.657753+00:00",
+  "updated": "2026-12-23T00:20:26.796597+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -107,6 +107,14 @@
   ],
   "items": [
     {
+      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+      "date": "2026-12-23T00:08:53+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "AI Is the New PC",
       "link": "https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/",
       "summary": "Article URL: https://surfingcomplexity.blog/2026/12/22/ai-as-the-new-pc/ Comments URL: https://news.ycombinator.com/item?id=51016112 Points: 1 # Comments: 0",
@@ -123,12 +131,28 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "date": "2026-12-23T00:01:37+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "datasette-export-database 0.3a3",
       "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
       "date": "2026-12-22T23:57:20+00:00",
       "image": "",
       "source": "Simon Willison"
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "date": "2026-12-22T23:56:51+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Show HN: Compare AI agents by letting them play the same seeded game over MCP",
@@ -185,14 +209,6 @@
       "date": "2026-12-22T23:27:42+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-      "date": "2026-12-22T23:20:25+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "How to Tax the AI Economy",
@@ -1331,6 +1347,14 @@
       "source": "OpenAI News"
     },
     {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "link": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "summary": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy acces",
+      "date": "2026-12-21T04:55:00+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
       "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
       "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
       "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared",
@@ -1519,14 +1543,6 @@
       "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
       "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
       "date": "2026-12-19T18:19:58+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "date": "2026-12-19T14:59:19+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -1827,14 +1843,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "date": "2026-12-18T02:13:28+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bc7/live/62559d30-fa7d-11f1-b074-9b5124c6ac0e.jpg",
-      "source": "BBC Technology"
-    },
-    {
       "title": "Quoting Gilad Edelman",
       "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world …",
@@ -2081,14 +2089,6 @@
       "date": "2026-12-16T17:49:10+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "California Brown Pelican",
-      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding sea",
-      "date": "2026-12-16T16:35:00+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
