@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:36:27.922059+00:00",
+  "updated": "2026-12-23T03:43:24.153628+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -128,6 +128,22 @@
   ],
   "items": [
     {
+      "title": "How AI is forcing entry-level workers to 'seniorize'",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
+      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai Comments URL: https://news.ycombinator.com/item?id=51017995 Points: 2 # Comments: 0",
+      "date": "2026-12-23T03:31:15+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "GronnFalk, the search engine with no AI",
+      "link": "https://github.com/LiamProsser77/gronnfalk",
+      "summary": "Article URL: https://github.com/LiamProsser77/gronnfalk Comments URL: https://news.ycombinator.com/item?id=51017984 Points: 1 # Comments: 1",
+      "date": "2026-12-23T03:29:47+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "The bank emailed a code to make sure it's you. The AI typed it in",
       "link": "https://recued.github.io/inbox-over-christmas/code.html",
       "summary": "Article URL: https://recued.github.io/inbox-over-christmas/code.html Comments URL: https://news.ycombinator.com/item?id=51017854 Points: 2 # Comments: 1",
@@ -146,7 +162,7 @@
     {
       "title": "AI didn't replace the craft. It gave us room to think",
       "link": "https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/",
-      "summary": "Article URL: https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/ Comments URL: https://news.ycombinator.com/item?id=51017656 Points: 3 # Comments: 1",
+      "summary": "Article URL: https://dustingoodman.dev/blog/20261221-ai-didnt-replace-the-craft/ Comments URL: https://news.ycombinator.com/item?id=51017656 Points: 4 # Comments: 1",
       "date": "2026-12-23T02:46:30+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -416,22 +432,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Repository Intelligence – Architectural memory for AI coding agents",
-      "link": "https://github.com/shulabhb/repository_intelligence",
-      "summary": "Article URL: https://github.com/shulabhb/repository_intelligence Comments URL: https://news.ycombinator.com/item?id=51014787 Points: 1 # Comments: 0",
-      "date": "2026-12-22T22:22:53+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
-      "link": "https://silkcompute.com/",
-      "summary": "Article URL: https://silkcompute.com/ Comments URL: https://news.ycombinator.com/item?id=51014633 Points: 22 # Comments: 1",
-      "date": "2026-12-22T22:12:15+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
       "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
       "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
@@ -566,14 +566,6 @@
       "date": "2026-12-22T16:32:32+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin softw",
-      "date": "2026-12-22T16:00:07+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Memory-centric design helps AI data centers work smarter, not harder",
@@ -3326,6 +3318,14 @@
       "date": "2026-11-17T00:20:40+00:00",
       "image": "",
       "source": "ScienceDaily AI"
+    },
+    {
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spen",
+      "date": "2026-11-16T17:01:35+00:00",
+      "image": "",
+      "source": "Microsoft Research"
     }
   ]
 }
