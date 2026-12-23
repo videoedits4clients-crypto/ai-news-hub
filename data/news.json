@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:50:44.081533+00:00",
+  "updated": "2026-12-23T20:05:54.680302+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -108,6 +108,30 @@
   ],
   "items": [
     {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 2 # Comments: 0",
+      "date": "2026-12-23T19:56:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Frontier AI labs must follow the norms of science",
+      "link": "https://www.nature.com/articles/d41586-026-03980-6",
+      "summary": "Article URL: https://www.nature.com/articles/d41586-026-03980-6 Comments URL: https://news.ycombinator.com/item?id=51028021 Points: 2 # Comments: 0",
+      "date": "2026-12-23T19:52:44+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "date": "2026-12-23T19:49:30+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
       "title": "The Ideological Totalism of AI Eschatology",
       "link": "https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=4101261",
       "summary": "Article URL: https://muse.jhu.edu/verify?url=%2Fpub%2F1%2Farticle%2F1010131&r=4101261 Comments URL: https://news.ycombinator.com/item?id=51027969 Points: 2 # Comments: 0",
@@ -142,7 +166,7 @@
     {
       "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
       "link": "https://gpumart.com/listings",
-      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 3 # Comments: 2",
+      "summary": "Article URL: https://gpumart.com/listings Comments URL: https://news.ycombinator.com/item?id=51027798 Points: 17 # Comments: 19",
       "date": "2026-12-23T19:34:22+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -174,7 +198,7 @@
     {
       "title": "Why I don't use AI in research",
       "link": "https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/",
-      "summary": "Article URL: https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/ Comments URL: https://news.ycombinator.com/item?id=51027608 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://gravityandlevity.wordpress.com/2026/12/23/why-i-dont-use-ai-in-research/ Comments URL: https://news.ycombinator.com/item?id=51027608 Points: 6 # Comments: 0",
       "date": "2026-12-23T19:18:38+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -262,18 +286,10 @@
     {
       "title": "No human or AI has collected our security bounty yet",
       "link": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 41 # Comments: 26",
+      "summary": "Article URL: https://blog.okturtles.org/2026/12/chelonia-bounty/ Comments URL: https://news.ycombinator.com/item?id=51026753 Points: 50 # Comments: 29",
       "date": "2026-12-23T18:20:05+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-      "date": "2026-12-23T18:14:15+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "Show HN: Saypace – Offline 45-IPA American English Audio Lab and Android AI",
@@ -318,7 +334,7 @@
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 129 # Comments: 50",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 142 # Comments: 64",
       "date": "2026-12-23T17:46:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -388,28 +404,12 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
-      "link": "https://singularityrecord.com",
-      "summary": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev t",
-      "date": "2026-12-23T17:11:26+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
       "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
       "date": "2026-12-23T17:10:38+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Shamshi AI new AI cool",
-      "link": "https://shamshiai.multiscreensite.com/",
-      "summary": "Article URL: https://shamshiai.multiscreensite.com/ Comments URL: https://news.ycombinator.com/item?id=51025840 Points: 1 # Comments: 0",
-      "date": "2026-12-23T17:09:39+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "See the data behind our investigation of deaths at the border",
