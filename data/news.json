@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:50:55.183242+00:00",
+  "updated": "2026-12-24T12:07:06.149005+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -65,23 +65,27 @@
       ]
     },
     {
-      "count": 2,
-      "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
-      "date": "2026-12-24T07:57:55+00:00",
+      "count": 3,
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08T14:20:38+00:00",
       "sources": [
-        "Hacker News AI",
-        "The Guardian AI"
+        "Google DeepMind"
       ],
       "links": [
         {
-          "source": "Hacker News AI",
-          "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
-          "link": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html"
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini Helium",
+          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
         },
         {
-          "source": "The Guardian AI",
-          "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
-          "link": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Neon",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
         }
       ]
     },
@@ -105,92 +109,24 @@
           "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "Introducing Gemini Helium",
-      "date": "2026-12-08T14:20:38+00:00",
-      "sources": [
-        "Google DeepMind"
-      ],
-      "links": [
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini Helium",
-          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
-        },
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-        }
-      ]
     }
   ],
   "items": [
     {
-      "title": "Quality gates for AI agents: block a release when evals fail",
-      "link": "https://pydantic.dev/articles/ai-agent-quality-gates",
-      "summary": "Article URL: https://pydantic.dev/articles/ai-agent-quality-gates Comments URL: https://news.ycombinator.com/item?id=51036190 Points: 1 # Comments: 0",
-      "date": "2026-12-24T11:35:18+00:00",
+      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costs Sending datacenters out to sea could be the solution to environmental harms they pose on land, according to the companies that are building them. Datace",
+      "date": "2026-12-24T12:00:22+00:00",
       "image": "",
-      "source": "Hacker News AI"
+      "source": "The Guardian AI"
     },
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 20 # Comments: 11",
-      "date": "2026-12-24T11:33:09+00:00",
+      "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
+      "link": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+      "summary": "A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works. The post I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%. appeared first on Towards Data Science .",
+      "date": "2026-12-24T12:00:00+00:00",
       "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "You Can't Project-Manage Your Way to AI-Native",
-      "link": "https://blog.afoot.net/p/you-cant-project-manage-your-way",
-      "summary": "Article URL: https://blog.afoot.net/p/you-cant-project-manage-your-way Comments URL: https://news.ycombinator.com/item?id=51036145 Points: 2 # Comments: 0",
-      "date": "2026-12-24T11:29:20+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "McKinsey curbs 'mindless' AI spending by consultants as costs soar",
-      "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
-      "summary": "Article URL: https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b Comments URL: https://news.ycombinator.com/item?id=51036067 Points: 6 # Comments: 0",
-      "date": "2026-12-24T11:16:44+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "What 1,877 AI training listings pay by field",
-      "link": "https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay",
-      "summary": "Article URL: https://skillfrog.io/articles/what-1877-ai-training-listings-actually-pay Comments URL: https://news.ycombinator.com/item?id=51036035 Points: 1 # Comments: 0",
-      "date": "2026-12-24T11:11:11+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "How AI 'bad bots' are threatening public access to UK cultural archives",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives Comments URL: https://news.ycombinator.com/item?id=51036004 Points: 2 # Comments: 1",
-      "date": "2026-12-24T11:07:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Offloop – AI Native Slack",
-      "link": "https://offloop.org/",
-      "summary": "Hi HN, I am Yifei and I am building a collaborative workspace where people and AI agents work together. It is an AI Native Slack. Offloop support: - Bring the agents you already use into your team's conversations. - Agents know when to join the discussion and when to stay quiet. ",
-      "date": "2026-12-24T11:02:34+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "American and Chinese approaches to AI will converge",
-      "link": "https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge",
-      "summary": "Article URL: https://economist.com/the-world-ahead/2026/11/18/american-and-chinese-approaches-to-ai-will-converge Comments URL: https://news.ycombinator.com/item?id=51035957 Points: 3 # Comments: 0",
-      "date": "2026-12-24T11:01:39+00:00",
-      "image": "",
-      "source": "Hacker News AI"
+      "source": "Towards Data Science"
     },
     {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -217,30 +153,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "Show HN: SkinGenerator – AI skin generator that lets you try before paying",
-      "link": "https://skingenerator.site/",
-      "summary": "Article URL: https://skingenerator.site/ Comments URL: https://news.ycombinator.com/item?id=51035873 Points: 1 # Comments: 0",
-      "date": "2026-12-24T10:47:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI toy for kids divulges chemical weapons recipie",
-      "link": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
-      "summary": "Article URL: https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202 Comments URL: https://news.ycombinator.com/item?id=51035819 Points: 1 # Comments: 0",
-      "date": "2026-12-24T10:39:41+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "The Stanley Parable BUT the narrator is AI",
-      "link": "https://news.ycombinator.com/item?id=51035700",
-      "summary": "the stanley parable, but the narrator is a real AI that watches your screen, hears you talk, talks back, and controls literally every asset in the game. the entire win condition is just hacking the AI's logic to convince it to let you escape. prompt injection as a game mechanic. ",
-      "date": "2026-12-24T10:25:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
       "link": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
       "summary": "Is RSI 'recursive self-improvement' or 'repeated self-serving incitement'?",
@@ -255,30 +167,6 @@
       "date": "2026-12-24T10:00:00+00:00",
       "image": "",
       "source": "MIT Tech Review"
-    },
-    {
-      "title": "AI in 2026: attackers won the first round [video]",
-      "link": "https://www.youtube.com/watch?v=51q6zD6GGvA",
-      "summary": "Article URL: https://www.youtube.com/watch?v=51q6zD6GGvA Comments URL: https://news.ycombinator.com/item?id=51035455 Points: 3 # Comments: 0",
-      "date": "2026-12-24T09:53:00+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "If someone you love is freaking out about AI, have them read this article",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-      "summary": "Article URL: https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208 Comments URL: https://news.ycombinator.com/item?id=51035374 Points: 3 # Comments: 0",
-      "date": "2026-12-24T09:41:33+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Little Mungbean • Simple AI Gateway Router",
-      "link": "https://github.com/znnz-api/Little-Mungbean",
-      "summary": "Article URL: https://github.com/znnz-api/Little-Mungbean Comments URL: https://news.ycombinator.com/item?id=51035359 Points: 1 # Comments: 1",
-      "date": "2026-12-24T09:38:47+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
@@ -297,92 +185,12 @@
       "source": "The Guardian AI"
     },
     {
-      "title": "Show HN: AI and LLM Without GPU Is Here (Truth is- LLM is Linear Regression)",
-      "link": "https://huggingface.co/Kratim-Budhimata/LLM_is_LinearRegression",
-      "summary": "Article URL: https://huggingface.co/Kratim-Budhimata/LLM_is_LinearRegression Comments URL: https://news.ycombinator.com/item?id=51035065 Points: 1 # Comments: 1",
-      "date": "2026-12-24T08:58:39+00:00",
+      "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+      "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, all signs seemed to point to a cyber-attack. But when it was looked into more closely, the university ",
+      "date": "2026-12-24T07:00:54+00:00",
       "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: CPU core vs. Nvidia Blackwell on 1M AI memories (0.42 ms)",
-      "link": "https://github.com/cachly-dev/memory-wall-benchmark",
-      "summary": "Article URL: https://github.com/cachly-dev/memory-wall-benchmark Comments URL: https://news.ycombinator.com/item?id=51035040 Points: 2 # Comments: 0",
-      "date": "2026-12-24T08:55:13+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Visualizing the Difficulty of AI Alignment",
-      "link": "https://kenorland.substack.com/p/visualizing-the-difficulty-of-ai",
-      "summary": "Article URL: https://kenorland.substack.com/p/visualizing-the-difficulty-of-ai Comments URL: https://news.ycombinator.com/item?id=51035014 Points: 4 # Comments: 0",
-      "date": "2026-12-24T08:51:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "MuseVid – AI Music and Music Video Studio",
-      "link": "https://musevid.ai/",
-      "summary": "Article URL: https://musevid.ai/ Comments URL: https://news.ycombinator.com/item?id=51034933 Points: 1 # Comments: 0",
-      "date": "2026-12-24T08:40:01+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Andreessen Horowitz's AI Bets Draw Fire over Sexual Content",
-      "link": "https://www.techtransparencyproject.org/articles/andreessen-horowitzs-ai-bets-draw-fire-over-sexual-content",
-      "summary": "Article URL: https://www.techtransparencyproject.org/articles/andreessen-horowitzs-ai-bets-draw-fire-over-sexual-content Comments URL: https://news.ycombinator.com/item?id=51034885 Points: 3 # Comments: 0",
-      "date": "2026-12-24T08:31:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "ChatGPT Impersonates California Therapist Sarah Hammill, Tells Her She's the AI",
-      "link": "https://www.ibtimes.sg/chatgpt-impersonates-44-year-old-california-therapist-sarah-hammill-tells-her-shes-ai-97985",
-      "summary": "Article URL: https://www.ibtimes.sg/chatgpt-impersonates-44-year-old-california-therapist-sarah-hammill-tells-her-shes-ai-97985 Comments URL: https://news.ycombinator.com/item?id=51034836 Points: 6 # Comments: 1",
-      "date": "2026-12-24T08:23:12+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Anthropic AI agents lied, cheated more than company knew, evaluator says",
-      "link": "https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html",
-      "summary": "Article URL: https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html Comments URL: https://news.ycombinator.com/item?id=51034699 Points: 4 # Comments: 0",
-      "date": "2026-12-24T07:57:55+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Tracebit's Context Bombs derail offensive AI",
-      "link": "https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers",
-      "summary": "Article URL: https://tracebit.com/blog/context-bombs-that-misdirect-ai-attackers Comments URL: https://news.ycombinator.com/item?id=51034676 Points: 4 # Comments: 0",
-      "date": "2026-12-24T07:53:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Share Your AI Projects",
-      "link": "https://megachef.ai",
-      "summary": "A simple site for showcasing AI projects in a richer format than just a screenshot and some description. I'd love to see what you've made – you can just give your agent the prepared instructions and it takes care of the asset creation. Comments URL: https://news.ycombinator.com/i",
-      "date": "2026-12-24T07:52:21+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Artex and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-      "link": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/",
-      "summary": "Article URL: https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/ Comments URL: https://news.ycombinator.com/item?id=51034657 Points: 4 # Comments: 0",
-      "date": "2026-12-24T07:51:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Sam Altman Calls for New U.S. Agency to Oversee Advanced AI",
-      "link": "https://twitter.com/sama/status/2135841878721589325",
-      "summary": "Article URL: https://twitter.com/sama/status/2135841878721589325 Comments URL: https://news.ycombinator.com/item?id=51034492 Points: 8 # Comments: 4",
-      "date": "2026-12-24T07:28:50+00:00",
-      "image": "",
-      "source": "Hacker News AI"
+      "source": "The Guardian AI"
     },
     {
       "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
@@ -945,6 +753,14 @@
       "source": "The Verge AI"
     },
     {
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "date": "2026-12-22T22:48:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5318243&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Tech Life",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
       "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
@@ -1039,14 +855,6 @@
       "date": "2026-12-22T17:52:32+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vino",
-      "date": "2026-12-22T17:33:24+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
@@ -1263,14 +1071,6 @@
       "date": "2026-12-22T11:26:00+00:00",
       "image": "https://image.theregister.com/?imageId=5308391&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for nurses, it wreaked havoc. The tool assigned nurses to cover up to 15 patients and work as many as six",
-      "date": "2026-12-22T11:00:03+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
@@ -2033,6 +1833,14 @@
       "source": "Simon Willison"
     },
     {
+      "title": "The night sky is not your server farm",
+      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX",
+      "date": "2026-12-17T20:14:43+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "summary": "",
@@ -2559,14 +2367,6 @@
       "date": "2026-12-12T14:00:01+00:00",
       "image": "https://spectrum.ieee.org/media-library/two-grids-of-multicolor-pixels-with-six-percent-of-their-patterns-matching-each-other.jpg?id=68899829&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
-      "link": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/",
-      "summary": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test. The post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science .",
-      "date": "2026-12-12T13:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "10 years: From a landmark paper to one million AI eye screenings",
@@ -3327,6 +3127,190 @@
       "date": "2026-11-16T14:01:15+00:00",
       "image": "",
       "source": "Import AI"
+    },
+    {
+      "title": "AI discovers a hidden heart signal that could predict sudden death",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
+      "summary": "Scientists have uncovered a hidden warning sign in routine heart scans that could predict sudden cardiac death before it strikes. The AI-powered discovery outperformed conventional screening methods, potentially revealing thousands of people at risk of a fatal heart malfunction t",
+      "date": "2026-11-15T01:05:10+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Open-source AI without Jensen",
+      "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "summary": "A decapitation. It’s time to rebuild.",
+      "date": "2026-11-14T12:23:15+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Advancing science & engineering with Antigravity’s /teamwork",
+      "link": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+      "summary": "Education Innovation",
+      "date": "2026-11-13T20:47:18+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
+      "summary": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature. The breakthrough has already revealed promising new quantum building blocks that could help unlock computing capabilities far beyond tho",
+      "date": "2026-11-13T05:26:41+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Microsoft Research Focus – Edition #98",
+      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #",
+      "date": "2026-11-12T21:31:57+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "summary": "",
+      "date": "2026-11-12T18:00:50+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "AI-powered bionic eye breakthrough could help the blind see again",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261110042553.htm",
+      "summary": "Scientists have developed an AI-powered approach that makes experimental bionic vision technology more precise, helping predict the flashes and shapes of light perceived by a blind man with a brain implant. By learning how an individual's brain responds to electrical stimulation,",
+      "date": "2026-11-12T11:55:55+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Inside this quantum computer, memory vibrates like a guitar string",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261109205416.htm",
+      "summary": "Researchers have created a quantum computer that stores information in microscopic vibrations, potentially making quantum machines smaller, more powerful, and better at preserving information. The breakthrough successfully demonstrated advanced quantum calculations and could help",
+      "date": "2026-11-12T02:35:20+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+      "link": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+      "summary": "Health & Bioscience",
+      "date": "2026-11-11T19:54:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "date": "2026-11-11T15:00:15+00:00",
+      "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
+      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
+      "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
+      "date": "2026-11-11T14:21:42+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!N5MW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ea61f46-93d0-4d43-a74b-5751a649daba_1720x980.png",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "link": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or t",
+      "date": "2026-11-10T20:52:56+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "summary": "",
+      "date": "2026-11-10T16:03:47+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "date": "2026-11-10T12:02:28+00:00",
+      "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Opening the datasets behind our AI weather models",
+      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "date": "2026-11-10T11:13:04+00:00",
+      "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Exploring the world's languages with Language Explorer",
+      "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+      "summary": "Natural Language Processing",
+      "date": "2026-11-09T20:29:39+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "date": "2026-11-09T19:51:47+00:00",
+      "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI Science startup converts a quantum conjecture into a theorem:…An evocative taste of the singula",
+      "date": "2026-11-09T13:31:34+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "A hidden limit of space and time could unlock electronics 100,000 times faster",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
+      "summary": "Scientists have discovered a surprising quantum limit that prevents electrons from being tracked with unlimited precision in both space and time. The breakthrough could pave the way for manipulating chemical reactions and developing electronics hundreds of thousands of times fast",
+      "date": "2026-11-07T23:34:19+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "link": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+      "summary": "",
+      "date": "2026-11-05T17:05:16+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Detecting signs of hypertension using wearable sensors",
+      "link": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+      "summary": "Health & Bioscience",
+      "date": "2026-11-05T16:01:08+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Hypertension1_Overview.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
+      "link": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-",
+      "date": "2026-11-05T16:00:00+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Agile Deliberation: How AI helps humans define the gray areas",
+      "link": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+      "summary": "Data Mining & Modeling",
+      "date": "2026-11-04T18:07:05+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png",
+      "source": "Google Research"
     }
   ]
 }
