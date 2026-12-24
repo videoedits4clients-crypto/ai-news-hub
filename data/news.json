@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:20:25.512428+00:00",
+  "updated": "2026-12-24T10:36:24.824221+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -119,6 +119,14 @@
       "date": "2026-12-24T10:03:00+00:00",
       "image": "https://image.theregister.com/?imageId=5317857&width=800",
       "source": "The Register"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a ",
+      "date": "2026-12-24T10:00:00+00:00",
+      "image": "",
+      "source": "MIT Tech Review"
     },
     {
       "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
@@ -1103,14 +1111,6 @@
       "date": "2026-12-22T00:12:34+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
-      "date": "2026-12-22T00:02:45+00:00",
-      "image": "https://image.theregister.com/?imageId=252487&width=800",
-      "source": "The Register"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -2281,14 +2281,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "We might be easier to clone than we think",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), ",
-      "date": "2026-12-14T18:07:49+00:00",
-      "image": "",
-      "source": "MIT Tech Review"
-    },
-    {
       "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
       "link": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
       "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against Sparbliterate, a new technique that removed refusal more eff",
@@ -3311,6 +3303,14 @@
       "date": "2026-11-05T16:01:08+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/Hypertension1_Overview.png",
       "source": "Google Research"
+    },
+    {
+      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
+      "link": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/",
+      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-",
+      "date": "2026-11-05T16:00:00+00:00",
+      "image": "",
+      "source": "Microsoft Research"
     }
   ]
 }
