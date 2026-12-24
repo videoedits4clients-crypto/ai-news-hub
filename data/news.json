@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:50:55.472675+00:00",
+  "updated": "2026-12-24T04:05:53.857672+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -65,31 +65,6 @@
       ]
     },
     {
-      "count": 3,
-      "title": "Introducing Gemini Helium",
-      "date": "2026-12-08T14:20:38+00:00",
-      "sources": [
-        "Google DeepMind"
-      ],
-      "links": [
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini Helium",
-          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
-        },
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-        },
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Hydrogen",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-        }
-      ]
-    },
-    {
       "count": 2,
       "title": "Friend’s AI pendant is now $999 per month",
       "date": "2026-12-23T15:45:35+00:00",
@@ -107,6 +82,26 @@
           "source": "TechCrunch AI",
           "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
           "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08T14:20:38+00:00",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "links": [
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini Helium",
+          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Neon",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
         }
       ]
     }
@@ -385,6 +380,14 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "Developers share 3 ways to keep your AI agents from going rogue",
+      "link": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+      "summary": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+      "date": "2026-12-23T22:18:13+00:00",
+      "image": "https://image.theregister.com/?imageId=5318338&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
       "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
       "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
@@ -433,6 +436,22 @@
       "source": "Ars Technica AI"
     },
     {
+      "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+      "link": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+      "summary": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
+      "date": "2026-12-23T18:29:19+00:00",
+      "image": "https://image.theregister.com/?imageId=5311670&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "date": "2026-12-23T18:12:10+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
       "link": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
       "summary": "Continue reading...",
@@ -455,6 +474,14 @@
       "date": "2026-12-23T17:22:03+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
       "source": "Ars Technica AI"
+    },
+    {
+      "title": "Train schedule board derails to demand an update",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
+      "summary": "Wellington Station's old system was 'unreliable with little resilience,' so how about using Windows?",
+      "date": "2026-12-23T17:20:09+00:00",
+      "image": "https://image.theregister.com/?imageId=5318291&width=800",
+      "source": "The Register"
     },
     {
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -569,6 +596,14 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "SpaceX ticks full recovery off its Starship list",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+      "summary": "Catch a falling Starship, and then launch it again",
+      "date": "2026-12-23T14:12:53+00:00",
+      "image": "https://image.theregister.com/?imageId=5318276&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
       "link": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
       "summary": "A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers. The post How to Share Claude Dashboards With Row-Level Security on Google Cloud appeared first on Towards Data Science .",
@@ -583,6 +618,14 @@
       "date": "2026-12-23T13:27:10+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Former Acorn bigwig on taking the BBC Micro to market",
+      "link": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
+      "summary": "It was acceptable in the '80s: Imagine being tasked with explaining what this mysterious beeping box could actually do...",
+      "date": "2026-12-23T13:03:00+00:00",
+      "image": "https://image.theregister.com/?imageId=183275&width=800",
+      "source": "The Register"
     },
     {
       "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
@@ -793,6 +836,14 @@
       "source": "The Verge AI"
     },
     {
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "date": "2026-12-22T22:48:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5318243&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Tech Life",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
       "summary": "A fictional scenario tests international experts on how to handle an AI emergency.",
@@ -839,6 +890,14 @@
       "date": "2026-12-22T19:54:24+00:00",
       "image": "",
       "source": "The Verge AI"
+    },
+    {
+      "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+      "link": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+      "summary": "Most of the restrictions were already in force, and what remained were threats of action to be determined at a later date",
+      "date": "2026-12-22T19:20:23+00:00",
+      "image": "https://image.theregister.com/?imageId=5318216&width=800",
+      "source": "The Register"
     },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -929,6 +988,14 @@
       "source": "The Guardian AI"
     },
     {
+      "title": "Memory-centric design helps AI data centers work smarter, not harder",
+      "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+      "summary": "PARTNER CONTENT: A new center of gravity",
+      "date": "2026-12-22T16:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5317248&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Embedding-free topic discovery in Google Shopping",
       "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
       "summary": "Machine Intelligence",
@@ -953,6 +1020,14 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+      "link": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+      "summary": "Meet Rambler Bench",
+      "date": "2026-12-22T15:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5318065&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
       "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial i",
@@ -967,6 +1042,14 @@
       "date": "2026-12-22T14:33:22+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+      "link": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+      "summary": "Watchdog wonders whether punters are getting the AI and gaming goodies they paid for",
+      "date": "2026-12-22T14:16:13+00:00",
+      "image": "https://image.theregister.com/?imageId=5318169&width=800",
+      "source": "The Register"
     },
     {
       "title": "Bringing real-time security oversight to AI agents",
@@ -1009,12 +1092,44 @@
       "source": "TechCrunch AI"
     },
     {
+      "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+      "summary": "Britain's reliance on taxing wages for revenue could backfire if enough workers get replaced by AI in future",
+      "date": "2026-12-22T13:30:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5239850&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
+      "link": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
+      "summary": "The space station might get extended to 2032, and, oh dear, the cooling system has broken down again",
+      "date": "2026-12-22T13:21:56+00:00",
+      "image": "https://image.theregister.com/?imageId=5313436&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
       "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
       "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
       "date": "2026-12-22T12:54:40+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+      "link": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+      "summary": "Why? Warning: You'll groan. Department was mid-migration so it thought it should JUST WAIT FOR THE NEW SYSTEM",
+      "date": "2026-12-22T12:32:00+00:00",
+      "image": "https://image.theregister.com/?imageId=4094072&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "date": "2026-12-22T12:18:08+00:00",
+      "image": "https://image.theregister.com/?imageId=5318137&width=800",
+      "source": "The Register"
     },
     {
       "title": "An update on OpenAI’s approach to safety cases",
@@ -1039,6 +1154,14 @@
       "date": "2026-12-22T11:56:42+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ceb1/live/a9362ce0-fdf9-11f1-9c21-952c94c219bc.jpg",
       "source": "BBC Technology"
+    },
+    {
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+      "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "date": "2026-12-22T11:26:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5308391&width=800",
+      "source": "The Register"
     },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
@@ -1081,12 +1204,28 @@
       "source": "The Verge AI"
     },
     {
+      "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+      "summary": "The 'more eyes on the code' idea is amplified with LLMs",
+      "date": "2026-12-22T10:34:00+00:00",
+      "image": "https://image.theregister.com/?imageId=240906&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "AI in science: 5 existential questions, answered",
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast",
       "date": "2026-12-22T10:00:00+00:00",
       "image": "",
       "source": "MIT Tech Review"
+    },
+    {
+      "title": "The missing middle of AI infrastructure",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+      "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+      "date": "2026-12-22T09:00:00+00:00",
+      "image": "https://image.theregister.com/?imageId=5317765&width=800",
+      "source": "The Register"
     },
     {
       "title": "This bacteria-powered computer gets more powerful as it grows",
@@ -1111,6 +1250,14 @@
       "date": "2026-12-22T00:12:34+00:00",
       "image": "",
       "source": "CNBC Technology"
+    },
+    {
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "link": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+      "summary": "All of those 'we don't hurt people' claims seem a little suspect",
+      "date": "2026-12-22T00:02:45+00:00",
+      "image": "https://image.theregister.com/?imageId=252487&width=800",
+      "source": "The Register"
     },
     {
       "title": "Opening an OpenAI Office in Canada",
@@ -1161,6 +1308,14 @@
       "source": "BBC Technology"
     },
     {
+      "title": "Anthropic's AI-first language rattles suspicious programmers",
+      "link": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+      "summary": "Rattle aims to cut down on bugs with contracts, but haters gonna hate",
+      "date": "2026-12-21T22:07:38+00:00",
+      "image": "https://image.theregister.com/?imageId=5318068&width=800",
+      "source": "The Register"
+    },
+    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
       "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
@@ -1191,6 +1346,14 @@
       "date": "2026-12-21T21:35:40+00:00",
       "image": "",
       "source": "TechCrunch AI"
+    },
+    {
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "link": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+      "summary": "The model is the problem and the solution",
+      "date": "2026-12-21T21:18:51+00:00",
+      "image": "https://image.theregister.com/?imageId=5318062&width=800",
+      "source": "The Register"
     },
     {
       "title": "When AI can outthink us, what still makes humans special?",
@@ -1341,14 +1504,6 @@
       "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
       "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "date": "2026-12-21T14:52:36+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
-    },
-    {
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
-      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "date": "2026-12-21T14:34:10+00:00",
       "image": "",
       "source": "TechCrunch AI"
     },
@@ -3151,166 +3306,6 @@
       "date": "2026-11-17T16:52:17+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Scientists tracked kids for 8 years. What they found about screen time was surprising",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261116014725.htm",
-      "summary": "A surprising Finnish study found that children who spent more time using screens tended to have better cognitive processing abilities as teenagers, challenging the assumption that screen time is always harmful. Researchers suggest that what children do on screens may matter more ",
-      "date": "2026-11-17T12:03:58+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
-      "summary": "Scientists have developed a new way to determine whether quantum simulations can be trusted, solving a growing problem as quantum computers become too powerful for conventional machines to check. Demonstrated on a 51-qubit system, the technique measures uncertainty and provides v",
-      "date": "2026-11-17T00:20:40+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
-      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spen",
-      "date": "2026-11-16T17:01:35+00:00",
-      "image": "",
-      "source": "Microsoft Research"
-    },
-    {
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively ",
-      "date": "2026-11-16T14:01:15+00:00",
-      "image": "",
-      "source": "Import AI"
-    },
-    {
-      "title": "AI discovers a hidden heart signal that could predict sudden death",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
-      "summary": "Scientists have uncovered a hidden warning sign in routine heart scans that could predict sudden cardiac death before it strikes. The AI-powered discovery outperformed conventional screening methods, potentially revealing thousands of people at risk of a fatal heart malfunction t",
-      "date": "2026-11-15T01:05:10+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Open-source AI without Jensen",
-      "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-      "summary": "A decapitation. It’s time to rebuild.",
-      "date": "2026-11-14T12:23:15+00:00",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png",
-      "source": "Interconnects"
-    },
-    {
-      "title": "Advancing science & engineering with Antigravity’s /teamwork",
-      "link": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-      "summary": "Education Innovation",
-      "date": "2026-11-13T20:47:18+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
-      "source": "Google Research"
-    },
-    {
-      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
-      "summary": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature. The breakthrough has already revealed promising new quantum building blocks that could help unlock computing capabilities far beyond tho",
-      "date": "2026-11-13T05:26:41+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Microsoft Research Focus – Edition #98",
-      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
-      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #",
-      "date": "2026-11-12T21:31:57+00:00",
-      "image": "",
-      "source": "Microsoft Research"
-    },
-    {
-      "title": "Introducing Gemini 4 Hydrogen",
-      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "summary": "",
-      "date": "2026-11-12T18:00:50+00:00",
-      "image": "",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "AI-powered bionic eye breakthrough could help the blind see again",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261110042553.htm",
-      "summary": "Scientists have developed an AI-powered approach that makes experimental bionic vision technology more precise, helping predict the flashes and shapes of light perceived by a blind man with a brain implant. By learning how an individual's brain responds to electrical stimulation,",
-      "date": "2026-11-12T11:55:55+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Inside this quantum computer, memory vibrates like a guitar string",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261109205416.htm",
-      "summary": "Researchers have created a quantum computer that stores information in microscopic vibrations, potentially making quantum machines smaller, more powerful, and better at preserving information. The breakthrough successfully demonstrated advanced quantum calculations and could help",
-      "date": "2026-11-12T02:35:20+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
-    },
-    {
-      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-      "link": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-      "summary": "Health & Bioscience",
-      "date": "2026-11-11T19:54:00+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png",
-      "source": "Google Research"
-    },
-    {
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "date": "2026-11-11T15:00:15+00:00",
-      "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
-      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
-      "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
-      "date": "2026-11-11T14:21:42+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!N5MW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ea61f46-93d0-4d43-a74b-5751a649daba_1720x980.png",
-      "source": "Last Week in AI"
-    },
-    {
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "link": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
-      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or t",
-      "date": "2026-11-10T20:52:56+00:00",
-      "image": "",
-      "source": "Microsoft Research"
-    },
-    {
-      "title": "Gemini 4 Carbon is now available",
-      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "summary": "",
-      "date": "2026-11-10T16:03:47+00:00",
-      "image": "",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "link": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "date": "2026-11-10T12:02:28+00:00",
-      "image": "https://lh3.googleusercontent.com/hn6AiI6lYFo6chi1mL6uJ9nOW9UXfsAKnSyOApiie2urHNU2tmSPUmGn0hNfWyYLRcsWCGjCIrBZSCt1ihZmvW-LDJPfyolsr5w-yvzlknZVzmaH=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Opening the datasets behind our AI weather models",
-      "link": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "date": "2026-11-10T11:13:04+00:00",
-      "image": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
-      "source": "Google DeepMind"
-    },
-    {
-      "title": "Exploring the world's languages with Language Explorer",
-      "link": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-      "summary": "Natural Language Processing",
-      "date": "2026-11-09T20:29:39+00:00",
-      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/LanguageExplorer-hero.png",
-      "source": "Google Research"
     }
   ]
 }
