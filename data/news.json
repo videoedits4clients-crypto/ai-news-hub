@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:06:53.199693+00:00",
+  "updated": "2026-12-25T08:20:36.498497+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -149,6 +149,22 @@
   ],
   "items": [
     {
+      "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+      "link": "https://ravens.run/",
+      "summary": "I built ravens.run because I kept switching between Claude Code, Codex, Antigravity, and sometimes Muse. It makes it easy for an AI to send information about what you're working on to ravens.run, which can then be picked up by a different AI elsewhere (\"send a raven\", \"run raven ",
+      "date": "2026-12-25T08:06:54+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Meta employees knew AI answers might 'drive traffic away from publishers'",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes Comments URL: https://news.ycombinator.com/item?id=51047225 Points: 3 # Comments: 1",
+      "date": "2026-12-25T07:54:57+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "How do you run your AI agents?",
       "link": "https://news.ycombinator.com/item?id=51046999",
       "summary": "Just out of curiosity: - Are you running the agent as-is, or inside a microVM or a sandbox? - What kind of access control are you putting in place for your agent? Be it your local or a deployed one - And one final one, do you trust it with your credentials and session IDs? Commen",
@@ -223,7 +239,7 @@
     {
       "title": "Show HN: Quarry – an open-source native database client with an AI helper",
       "link": "https://github.com/Dipendra-creator/quarry",
-      "summary": "Article URL: https://github.com/Dipendra-creator/quarry Comments URL: https://news.ycombinator.com/item?id=51046113 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/Dipendra-creator/quarry Comments URL: https://news.ycombinator.com/item?id=51046113 Points: 2 # Comments: 0",
       "date": "2026-12-25T04:24:18+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -381,22 +397,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Create an AI clone of yourself that uses your computer and answers video calls",
-      "link": "https://github.com/dominikbraun/antitype",
-      "summary": "Article URL: https://github.com/dominikbraun/antitype Comments URL: https://news.ycombinator.com/item?id=51043912 Points: 1 # Comments: 2",
-      "date": "2026-12-24T23:01:09+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI agents look a lot like malware [video]",
-      "link": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
-      "summary": "Article URL: https://www.youtube.com/watch?v=YgsgyhA4LpU Comments URL: https://news.ycombinator.com/item?id=51043905 Points: 1 # Comments: 0",
-      "date": "2026-12-24T23:00:28+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with",
@@ -539,14 +539,6 @@
       "date": "2026-12-24T13:18:16+00:00",
       "image": "https://image.theregister.com/?imageId=5318396&width=800",
       "source": "The Register"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the be",
-      "date": "2026-12-24T13:08:03+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
@@ -3347,6 +3339,14 @@
       "date": "2026-11-15T01:05:10+00:00",
       "image": "",
       "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Open-source AI without Jensen",
+      "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "summary": "A decapitation. It’s time to rebuild.",
+      "date": "2026-11-14T12:23:15+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png",
+      "source": "Interconnects"
     }
   ]
 }
