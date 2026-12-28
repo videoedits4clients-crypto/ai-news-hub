@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:51:42.772813+00:00",
+  "updated": "2026-12-28T17:07:18.138523+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -152,6 +152,38 @@
     }
   ],
   "items": [
+    {
+      "title": "Astryx: Building a Design System With the Community",
+      "link": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astr",
+      "date": "2026-12-28T17:00:17+00:00",
+      "image": "",
+      "source": "Meta AI Engineering"
+    },
+    {
+      "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+      "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+      "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPos",
+      "date": "2026-12-28T16:51:35+00:00",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+      "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+      "date": "2026-12-28T16:39:30+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is ne",
+      "date": "2026-12-28T16:33:04+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
@@ -969,14 +1001,6 @@
       "source": "Simon Willison"
     },
     {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is ne",
-      "date": "2026-12-23T23:19:16+00:00",
-      "image": "",
-      "source": "The Verge AI"
-    },
-    {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -1261,14 +1285,6 @@
       "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
       "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
       "date": "2026-12-23T04:45:19+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
-      "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-      "link": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-      "date": "2026-12-23T00:08:53+00:00",
       "image": "",
       "source": "CNBC Technology"
     },
@@ -1663,14 +1679,6 @@
       "date": "2026-12-21T04:55:00+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
-      "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
-      "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared",
-      "date": "2026-12-21T04:24:45+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
@@ -2687,14 +2695,6 @@
       "date": "2026-12-07T00:00:00+00:00",
       "image": "",
       "source": "Hugging Face"
-    },
-    {
-      "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "link": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-      "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques ",
-      "date": "2026-12-04T18:56:54+00:00",
-      "image": "",
-      "source": "Meta AI Engineering"
     },
     {
       "title": "Commitment tuning: Training reasoning models without annotated rationales",
