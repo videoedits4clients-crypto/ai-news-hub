@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T09:36:35.759773+00:00",
+  "updated": "2026-12-28T09:50:24.096241+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,27 @@
           "source": "Simon Willison",
           "title": "The Web Component (Datasette Advent Day 20)",
           "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Indian courts have more than 50M pending cases – can AI help?",
+      "date": "2026-12-28T09:23:24+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Indian courts have more than 50M pending cases – can AI help?",
+          "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Indian courts have more than 50 million pending cases - can AI help?",
+          "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -128,9 +149,41 @@
   ],
   "items": [
     {
+      "title": "Show HN: Fabr AI Memory 98% Aggregated Accuracy on LongMemEval-S",
+      "link": "https://team-fabr.github.io",
+      "summary": "Article URL: https://team-fabr.github.io Comments URL: https://news.ycombinator.com/item?id=51084579 Points: 1 # Comments: 0",
+      "date": "2026-12-28T09:33:45+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Indian courts have more than 50M pending cases – can AI help?",
+      "link": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+      "summary": "Article URL: https://www.bbc.com/news/articles/cj93rx4wy4dro Comments URL: https://news.ycombinator.com/item?id=51084482 Points: 1 # Comments: 0",
+      "date": "2026-12-28T09:23:24+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Openweights.club – Build your own AI at home",
+      "link": "https://openweights.club/",
+      "summary": "Article URL: https://openweights.club/ Comments URL: https://news.ycombinator.com/item?id=51084471 Points: 1 # Comments: 0",
+      "date": "2026-12-28T09:22:21+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI Adoption and Inequality (2025)",
+      "link": "https://www.imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729",
+      "summary": "Article URL: https://www.imf.org/en/publications/wp/issues/2025/04/04/ai-adoption-and-inequality-565729 Comments URL: https://news.ycombinator.com/item?id=51084452 Points: 1 # Comments: 0",
+      "date": "2026-12-28T09:20:29+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Abolish AI: There're many who reject the logic of the machine. You are not alone",
       "link": "https://abolish-ai.net/",
-      "summary": "Article URL: https://abolish-ai.net/ Comments URL: https://news.ycombinator.com/item?id=51084437 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://abolish-ai.net/ Comments URL: https://news.ycombinator.com/item?id=51084437 Points: 2 # Comments: 0",
       "date": "2026-12-28T09:19:16+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -146,7 +199,7 @@
     {
       "title": "The Fault Lines Under the AI Boom",
       "link": "https://www.innerkore.com/blog/ai-boom-fault-lines/",
-      "summary": "Article URL: https://www.innerkore.com/blog/ai-boom-fault-lines/ Comments URL: https://news.ycombinator.com/item?id=51084404 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.innerkore.com/blog/ai-boom-fault-lines/ Comments URL: https://news.ycombinator.com/item?id=51084404 Points: 2 # Comments: 0",
       "date": "2026-12-28T09:15:47+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -312,14 +365,6 @@
       "source": "Hacker News AI"
     },
     {
-      "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
-      "link": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
-      "summary": "Article URL: https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off Comments URL: https://news.ycombinator.com/item?id=51081490 Poin",
-      "date": "2026-12-28T03:46:30+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
       "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
       "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
@@ -328,36 +373,12 @@
       "source": "BBC Technology"
     },
     {
-      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
-      "link": "https://news.ycombinator.com/item?id=51081334",
-      "summary": "I am interested in trying out Google's AI offerings for development purposes, but I've seen too many instances of peoples' Google accounts being frozen or nuked for running afoul of the terms of service, and with companies adding more restrictions to models, I feel like inadverte",
-      "date": "2026-12-28T03:30:28+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-      "link": "https://www.youtube.com/shorts/1iT2IlCkCE8",
-      "summary": "Article URL: https://www.youtube.com/shorts/1iT2IlCkCE8 Comments URL: https://news.ycombinator.com/item?id=51081299 Points: 6 # Comments: 1",
-      "date": "2026-12-28T03:25:45+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
       "link": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
       "summary": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian journalist Michael Sa",
       "date": "2026-12-28T03:00:08+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Ask HN: Forward AI Deploy Engineer. How to Get Ready?",
-      "link": "https://news.ycombinator.com/item?id=51080572",
-      "summary": "Hey, im interested in some positions on fwd ai deploy engineering jobs, but i don’t know to what extent i should prepare my programming skills (coding/data structures/algorithms…) so leet code problems, are they still a must today? Will they assess me on them? Do i need to spend ",
-      "date": "2026-12-28T02:00:00+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
