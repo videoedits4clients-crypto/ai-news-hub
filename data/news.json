@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:36:54.728747+00:00",
+  "updated": "2026-12-29T01:51:29.312644+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -148,6 +148,38 @@
   ],
   "items": [
     {
+      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html Comments URL: https://news.ycombinator.com/item?id=51097660 Points: 2 # Comments: 1",
+      "date": "2026-12-29T01:46:38+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+      "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+      "date": "2026-12-29T01:44:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/566d/live/72dc7640-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Who Let the Dogs Out? Why Every AI Agent Needs Someone to Answer for It",
+      "link": "https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/",
+      "summary": "Article URL: https://www.techdirt.com/2026/12/28/who-let-the-dogs-out-why-every-ai-agent-needs-someone-to-answer-for-it/ Comments URL: https://news.ycombinator.com/item?id=51097594 Points: 3 # Comments: 0",
+      "date": "2026-12-29T01:38:07+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Cryptographic execution receipts and post-quantum guardrails for AI agents",
+      "link": "https://github.com/cxp-oss/cxp",
+      "summary": "Article URL: https://github.com/cxp-oss/cxp Comments URL: https://news.ycombinator.com/item?id=51097581 Points: 1 # Comments: 0",
+      "date": "2026-12-29T01:36:56+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Holobase: a Rust k-v store for apps. Easy for humans, hard for AI to misuse",
       "link": "https://shelbyjenkins.github.io/holobase/",
       "summary": "Article URL: https://shelbyjenkins.github.io/holobase/ Comments URL: https://news.ycombinator.com/item?id=51097290 Points: 3 # Comments: 0",
@@ -198,7 +230,7 @@
     {
       "title": "American companies must protect 'open-weight' AI from regulatory capture",
       "link": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 15 # Comments: 2",
+      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 18 # Comments: 2",
       "date": "2026-12-28T23:38:45+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -372,36 +404,12 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "RedClaw, an open-source red team for AI agents",
-      "link": "https://github.com/1clawAI/redclaw",
-      "summary": "Article URL: https://github.com/1clawAI/redclaw Comments URL: https://news.ycombinator.com/item?id=51093775 Points: 12 # Comments: 3",
-      "date": "2026-12-28T20:32:51+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 29 # Comments: 1",
-      "date": "2026-12-28T20:15:36+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
       "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
       "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
       "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
       "date": "2026-12-28T20:06:10+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "AI-OFFICE, a test gate and subagent limit for Claude Code",
-      "link": "https://github.com/SOCRAMbt/AI-OFFICE",
-      "summary": "Article URL: https://github.com/SOCRAMbt/AI-OFFICE Comments URL: https://news.ycombinator.com/item?id=51093298 Points: 1 # Comments: 0",
-      "date": "2026-12-28T20:02:54+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
@@ -1730,14 +1738,6 @@
       "date": "2026-12-21T23:47:39+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "date": "2026-12-21T22:46:57+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "source": "BBC Technology"
     },
     {
       "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
