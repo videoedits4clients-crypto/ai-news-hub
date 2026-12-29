@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T16:20:42.469611+00:00",
+  "updated": "2026-12-29T16:36:34.773843+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -121,6 +121,27 @@
     },
     {
       "count": 2,
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+      "date": "2026-12-29T16:12:23+00:00",
+      "sources": [
+        "CNBC Technology",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "The Top 5 AI Stories of 2026",
       "date": "2026-12-29T14:00:03+00:00",
       "sources": [
@@ -159,29 +180,33 @@
           "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "date": "2026-12-25T00:22:25+00:00",
-      "sources": [
-        "CNBC Technology"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-          "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html"
-        },
-        {
-          "source": "CNBC Technology",
-          "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-          "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
-        }
-      ]
     }
   ],
   "items": [
+    {
+      "title": "Big tech backlash, and even more datacenters: predictions for 2027",
+      "link": "https://www.theguardian.com/global/2026/dec/28/big-tech-predictions-2027",
+      "summary": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how technology shapes our lives. Sign up to receive it here . Today in tech, we’re talking about what might ",
+      "date": "2026-12-29T16:29:11+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "date": "2026-12-29T16:16:00+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "date": "2026-12-29T16:12:58+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
     {
       "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
       "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
@@ -189,6 +214,14 @@
       "date": "2026-12-29T16:12:23+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "date": "2026-12-29T16:11:44+00:00",
+      "image": "",
+      "source": "CNBC Technology"
     },
     {
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -847,14 +880,6 @@
       "source": "Towards Data Science"
     },
     {
-      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
-      "link": "https://www.theguardian.com/technology/2026/dec/26/tech-bros-buying-their-way-into-fashion-film-silicon-valley",
-      "summary": "As Silicon Valley moguls bankroll cash-poor creative industries, are they hoping a mastery of fashion can buy legitimacy amid AI disruption? The tech moguls of Silicon Valley already have unimaginable wealth and unprecedented political influence. Now they want to be the beautiful",
-      "date": "2026-12-26T11:00:22+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
@@ -1231,14 +1256,6 @@
       "source": "The Verge AI"
     },
     {
-      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-      "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-      "summary": "Claude Opus 5.6 and Sonnet 5.6 cost the same per token as their predecessors. Analysts are watching whether stronger models will lift paid usage.",
-      "date": "2026-12-23T17:38:57+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's o",
@@ -1287,14 +1304,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "summary": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-      "date": "2026-12-23T16:40:33+00:00",
-      "image": "",
-      "source": "CNBC Technology"
-    },
-    {
       "title": "US AI regulations, from principles to (a lack of) actions",
       "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
@@ -1333,14 +1342,6 @@
       "date": "2026-12-23T12:17:45+00:00",
       "image": "https://spectrum.ieee.org/media-library/row-of-illuminated-server-racks-in-a-modern-blue-lit-data-center.jpg?id=68941052&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-      "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-      "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-      "date": "2026-12-23T12:00:01+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
