@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:20:29.608184+00:00",
+  "updated": "2026-12-29T22:36:51.044391+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -41,6 +41,38 @@
   "trending": [
     {
       "count": 4,
+      "title": "Google says attacker stole code of two Gemini AI models",
+      "date": "2026-12-29T22:24:25+00:00",
+      "sources": [
+        "CNBC Technology",
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Google says attacker stole code of two Gemini AI models",
+          "link": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
+    {
+      "count": 4,
       "title": "Black Box: The Chatbots | 14 Days | Episode 2",
       "date": "2026-12-29T14:00:53+00:00",
       "sources": [
@@ -66,33 +98,6 @@
           "source": "The Guardian AI",
           "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
           "link": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast"
-        }
-      ]
-    },
-    {
-      "count": 3,
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "date": "2026-12-29T22:11:37+00:00",
-      "sources": [
-        "CNBC Technology",
-        "Hacker News AI",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "Hacker News AI",
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
-        },
-        {
-          "source": "CNBC Technology",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
         }
       ]
     },
@@ -185,6 +190,38 @@
   ],
   "items": [
     {
+      "title": "Open Problems for AI Evaluations",
+      "link": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+      "summary": "Article URL: https://www.argmin.net/p/open-problems-for-ai-evaluations Comments URL: https://news.ycombinator.com/item?id=51111144 Points: 1 # Comments: 0",
+      "date": "2026-12-29T22:27:29+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+      "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech Recognition Model appeared first on MarkTech",
+      "date": "2026-12-29T22:26:25+00:00",
+      "image": "",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+      "date": "2026-12-29T22:24:58+00:00",
+      "image": "",
+      "source": "CNBC Technology"
+    },
+    {
+      "title": "Google says attacker stole code of two Gemini AI models",
+      "link": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
+      "summary": "Article URL: https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51111106 Points: 1 # Comments: 1",
+      "date": "2026-12-29T22:24:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
       "summary": "Article URL: https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach Comments URL: https://news.ycombinator.com/item?id=51110943 Points: 3 # Comments: 0",
@@ -211,7 +248,7 @@
     {
       "title": "'They could pull the plug on us': The European firms dropping American AI",
       "link": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
-      "summary": "Article URL: https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12 Comments URL: https://news.ycombinator.com/item?id=51110775 Points: 4 # Comments: 3",
+      "summary": "Article URL: https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12 Comments URL: https://news.ycombinator.com/item?id=51110775 Points: 6 # Comments: 3",
       "date": "2026-12-29T21:58:48+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -379,7 +416,7 @@
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "link": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
-      "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai Comments URL: https://news.ycombinator.com/item?id=51109415 Points: 27 # Comments: 6",
+      "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai Comments URL: https://news.ycombinator.com/item?id=51109415 Points: 28 # Comments: 6",
       "date": "2026-12-29T20:25:42+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -395,7 +432,7 @@
     {
       "title": "The Real AI Misalignment Problem Is Capitalism",
       "link": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
-      "summary": "Article URL: https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation Comments URL: https://news.ycombinator.com/item?id=51109385 Points: 12 # Comments: 2",
+      "summary": "Article URL: https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation Comments URL: https://news.ycombinator.com/item?id=51109385 Points: 13 # Comments: 2",
       "date": "2026-12-29T20:24:02+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -403,7 +440,7 @@
     {
       "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
       "link": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-      "summary": "Article URL: https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/ Comments URL: https://news.ycombinator.com/item?id=51109302 Points: 9 # Comments: 0",
+      "summary": "Article URL: https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/ Comments URL: https://news.ycombinator.com/item?id=51109302 Points: 11 # Comments: 0",
       "date": "2026-12-29T20:17:43+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -421,7 +458,7 @@
       "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
       "summary": "Plus it has a whole new family of LLM-assisted forks",
       "date": "2026-12-29T19:58:57+00:00",
-      "image": "https://image.theregister.com/?imageId=5318558&width=800",
+      "image": "https://image.theregister.com/?imageId=5318576&width=800",
       "source": "The Register"
     },
     {
@@ -437,22 +474,6 @@
       "link": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
       "summary": "Article URL: https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/ Comments URL: https://news.ycombinator.com/item?id=51108993 Points: 10 # Comments: 1",
       "date": "2026-12-29T19:56:54+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Photobooth website using MagicHour AI",
-      "link": "https://lovable.dev/share-preview/d9ea81e8-f18b-50bc-b506-e7eb1be09059#preview_url=https%3A%2F%2Fid-preview--d9ea81e8-f18b-50bc-b506-e7eb1be09059.lovable.app%3F__lovable_token%3DeyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9qZWN0X2lkIjoiZDllYTgxZTgtZjE4Yi01MGJjLWI1MDYtZTdlYjFiZTA5MDU5IiwiYWNjZXNzX3R5cGUiOiJ2aWV3ZXIiLCJpc3MiOiJsb3ZhYmxlLWFwaSIsInN1YiI6ImQ5ZWE4MWU4LWYxOGItNTBiYy1iNTA2LWU3ZWIxYmUwOTA1OSIsImF1ZCI6WyJsb3ZhYmxlLWFwcCJdLCJleHAiOjE3OTkxNzgxNTEsIm5iZiI6MTc5ODU3NDEwNiwiaWF0IjoxNzk4NTc0MTA2LCJqdGkiOiJmZjAzYzJiMi1jYjU3LTQwN2UtOTUzZi04MDcxNWE5MTM3ZWQifQ.BRRBQ7zY7v4wfVC337tvQUQFD3CoAICOxY2juh66wlEIKHNVFu6vlY17DsnU5C1TKdayg801tvzybzfxy418BXguwzZjliB5U_CNccPWKjuXHJyj5DVuDIv1bsFiYjNEiIijqTxwnQvgue1R3t-YsEkQ5OTeRn3LZ3jdvFdvJn5NSlN57lBCQalO3SueX5eNPFqrOyddouKJMNEOuUcPzX6kx4-uMyg3oKNjA36Aoxgd1WiVIN_sbTtTiq0vakMiPbrEyc-6Ce2Dexr5taHMSKL0Dkcv339TvKvpj-OT4zixRfwfKRPmFpUlyq3rrBB-rhbfFWmK0ByWd1GNs8wPI-vLLB4R3u2IzdUSY8ywuGmG0NByarJNBdHSXlsG5TabVIMKpP1y7JNRGQjUDmL7nYGeKFvPMcjN-DXiOsL9zpCyEQRRu13JymZ1-daECd5-WSCTMEUNSUk-My8VkN9Yo2UOwDi_A2h5iqovk2o3RyCk_s1z2fXqS14Ed8U0cQM2",
-      "summary": "Article URL: https://lovable.dev/share-preview/d9ea81e8-f18b-50bc-b506-e7eb1be09059#preview_url=https%3A%2F%2Fid-preview--d9ea81e8-f18b-50bc-b506-e7eb1be09059.lovable.app%3F__lovable_token%3DeyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJwcm9qZWN0X2lkIjoiZDllYTgxZTgtZjE4Yi01MGJjLWI1MDYt",
-      "date": "2026-12-29T19:55:10+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
-      "link": "https://github.com/ameesme/fiche",
-      "summary": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It supports all major formats of data exports, including Anthropic (both Claude Code a",
-      "date": "2026-12-29T19:53:18+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -527,14 +548,6 @@
       "date": "2026-12-29T16:05:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
-      "date": "2026-12-29T15:55:32+00:00",
-      "image": "",
-      "source": "CNBC Technology"
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -1343,14 +1356,6 @@
       "date": "2026-12-24T14:18:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-      "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-      "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents B",
-      "date": "2026-12-24T13:59:18+00:00",
-      "image": "",
-      "source": "MarkTechPost"
     },
     {
       "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
