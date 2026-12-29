@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:05:57.365265+00:00",
+  "updated": "2026-12-29T22:20:29.608184+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -71,6 +71,33 @@
     },
     {
       "count": 3,
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "date": "2026-12-29T22:11:37+00:00",
+      "sources": [
+        "CNBC Technology",
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
+    {
+      "count": 3,
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "date": "2026-12-23T23:55:15+00:00",
       "sources": [
@@ -91,27 +118,6 @@
           "source": "Simon Willison",
           "title": "The Web Component (Datasette Advent Day 20)",
           "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "date": "2026-12-29T21:08:46+00:00",
-      "sources": [
-        "CNBC Technology",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
         }
       ]
     },
@@ -179,9 +185,33 @@
   ],
   "items": [
     {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+      "summary": "Article URL: https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach Comments URL: https://news.ycombinator.com/item?id=51110943 Points: 3 # Comments: 0",
+      "date": "2026-12-29T22:11:37+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Signup-free AI Editor for your writing",
+      "link": "https://news.ycombinator.com/item?id=51110923",
+      "summary": "Share a Google Doc with review [at] owleditor.com, get margin comments, fact check, and actually good writing feedback. I don't like using AI to write for me but I do find it useful as an editor - catches my mistakes, makes my prose more readable, etc. Finally was able to build i",
+      "date": "2026-12-29T22:10:22+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and ",
+      "date": "2026-12-29T22:09:49+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
       "title": "'They could pull the plug on us': The European firms dropping American AI",
       "link": "https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12",
-      "summary": "Article URL: https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12 Comments URL: https://news.ycombinator.com/item?id=51110775 Points: 3 # Comments: 1",
+      "summary": "Article URL: https://www.businessinsider.com/european-ai-firms-drop-american-models-mistral-2026-12 Comments URL: https://news.ycombinator.com/item?id=51110775 Points: 4 # Comments: 3",
       "date": "2026-12-29T21:58:48+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -205,7 +235,7 @@
     {
       "title": "Agents are users too: What AI agents love and hate about my library",
       "link": "https://lackofimagination.org/2026/12/agents-are-users-too/",
-      "summary": "Article URL: https://lackofimagination.org/2026/12/agents-are-users-too/ Comments URL: https://news.ycombinator.com/item?id=51110669 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://lackofimagination.org/2026/12/agents-are-users-too/ Comments URL: https://news.ycombinator.com/item?id=51110669 Points: 2 # Comments: 0",
       "date": "2026-12-29T21:51:06+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -349,7 +379,7 @@
     {
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
       "link": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
-      "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai Comments URL: https://news.ycombinator.com/item?id=51109415 Points: 26 # Comments: 4",
+      "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai Comments URL: https://news.ycombinator.com/item?id=51109415 Points: 27 # Comments: 6",
       "date": "2026-12-29T20:25:42+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -365,7 +395,7 @@
     {
       "title": "The Real AI Misalignment Problem Is Capitalism",
       "link": "https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation",
-      "summary": "Article URL: https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation Comments URL: https://news.ycombinator.com/item?id=51109385 Points: 11 # Comments: 2",
+      "summary": "Article URL: https://jacobin.com/2026/11/ai-anthropic-openai-alignment-capitalism-exploitation Comments URL: https://news.ycombinator.com/item?id=51109385 Points: 12 # Comments: 2",
       "date": "2026-12-29T20:24:02+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -423,22 +453,6 @@
       "link": "https://github.com/ameesme/fiche",
       "summary": "For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable. It supports all major formats of data exports, including Anthropic (both Claude Code a",
       "date": "2026-12-29T19:53:18+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "2027 AI Inference Benchmark: OpenRouter vs. Baseten, Modal, Cloudflare, Keln",
-      "link": "https://keln.ai/blog/ai-inference-provider-benchmark-2027",
-      "summary": "Article URL: https://keln.ai/blog/ai-inference-provider-benchmark-2027 Comments URL: https://news.ycombinator.com/item?id=51108907 Points: 1 # Comments: 0",
-      "date": "2026-12-29T19:50:42+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Signal's Meredith Whittaker warns AI could end private messaging within 2 years",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "summary": "Article URL: https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption Comments URL: https://news.ycombinator.com/item?id=51108782 Points: 2 # Comments: 0",
-      "date": "2026-12-29T19:42:39+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -985,14 +999,6 @@
       "date": "2026-12-27T17:00:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Britain’s safeguards against AI attacks are too weak | Letters",
-      "link": "https://www.theguardian.com/technology/2026/dec/27/britains-safeguards-against-ai-attacks-are-too-weak",
-      "summary": "Patrick Cosgrove , Stuart Harrington and Raj Parkash respond to articles on the growing risks of AI and cyber-attacks Your report ( Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown, 18 December ) focuses on the AI laboratories. But if such ",
-      "date": "2026-12-27T16:03:10+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
