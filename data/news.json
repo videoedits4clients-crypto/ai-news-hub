@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:20:52.981900+00:00",
+  "updated": "2026-12-29T00:36:30.330218+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -148,6 +148,22 @@
   ],
   "items": [
     {
+      "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "link": "https://omalled.com/projects/apps/uncraq/",
+      "summary": "I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks. Despite being a small model, it works pretty well. On the Mona Lisa and the Girl with the Pearl Earring, it even outperforms models like OpenAI's Image 2.6 models, w",
+      "date": "2026-12-29T00:28:19+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN:Projects First Agent Skills–Cryptographic HITL Gates for AI Agents",
+      "link": "https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4",
+      "summary": "Article URL: https://github.com/ekanatha-urivakili/projects-first-agent-skills/blob/main/docs/demo-profiles-terminal.mp4 Comments URL: https://news.ycombinator.com/item?id=51096889 Points: 1 # Comments: 0",
+      "date": "2026-12-29T00:22:40+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "AI Is the Internet on Steroids",
       "link": "https://woodfromeden.substack.com/p/ai-is-the-internet-on-steroids",
       "summary": "Article URL: https://woodfromeden.substack.com/p/ai-is-the-internet-on-steroids Comments URL: https://news.ycombinator.com/item?id=51096626 Points: 1 # Comments: 0",
@@ -166,7 +182,7 @@
     {
       "title": "American companies must protect 'open-weight' AI from regulatory capture",
       "link": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 9 # Comments: 0",
+      "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 10 # Comments: 2",
       "date": "2026-12-28T23:38:45+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -350,7 +366,7 @@
     {
       "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
       "link": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 20 # Comments: 1",
+      "summary": "Article URL: https://github.com/Aligned-Institute/owasp-llm-procurement-checklist Comments URL: https://news.ycombinator.com/item?id=51093486 Points: 23 # Comments: 1",
       "date": "2026-12-28T20:15:36+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -384,22 +400,6 @@
       "link": "https://news.ycombinator.com/item?id=51093231",
       "summary": "If you are an AI folk working on AI x Bio, what’s the #1 thing bio folks don’t get about AI? PS: The opposite was discussed here: https://x.com/brandonhli/status/2136225948441653716?WB=tA7ieX74OCM76-mrTxw&s=20 Comments URL: https://news.ycombinator.com/item?id=51093231 Points: 1 ",
       "date": "2026-12-28T19:58:27+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Are biological systems more intelligent than AI?",
-      "link": "https://arxiv.org/abs/2405.02325",
-      "summary": "Article URL: https://arxiv.org/abs/2405.02325 Comments URL: https://news.ycombinator.com/item?id=51092940 Points: 1 # Comments: 0",
-      "date": "2026-12-28T19:37:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "2026 was the year that AI changed security forever",
-      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "summary": "Article URL: https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/ Comments URL: https://news.ycombinator.com/item?id=51092547 Points: 2 # Comments: 0",
-      "date": "2026-12-28T19:08:57+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -506,6 +506,14 @@
       "date": "2026-12-28T13:41:11+00:00",
       "image": "",
       "source": "The Guardian AI"
+    },
+    {
+      "title": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "date": "2026-12-28T13:00:38+00:00",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+      "source": "Ars Technica AI"
     },
     {
       "title": "Bakers bemoan impossible cake designs inspired by AI",
@@ -3338,14 +3346,6 @@
       "date": "2026-11-16T14:01:15+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "AI discovers a hidden heart signal that could predict sudden death",
-      "link": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
-      "summary": "Scientists have uncovered a hidden warning sign in routine heart scans that could predict sudden cardiac death before it strikes. The AI-powered discovery outperformed conventional screening methods, potentially revealing thousands of people at risk of a fatal heart malfunction t",
-      "date": "2026-11-15T01:05:10+00:00",
-      "image": "",
-      "source": "ScienceDaily AI"
     }
   ]
 }
