@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:20:42.769940+00:00",
+  "updated": "2026-12-29T20:36:27.679024+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -183,6 +183,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent cal",
+      "date": "2026-12-29T20:24:35+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
     {
       "title": "Google says attacker stole code of Gemini AI models in cyber breach",
       "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
@@ -1878,14 +1886,6 @@
       "date": "2026-12-18T17:59:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like t",
-      "date": "2026-12-18T17:30:39+00:00",
-      "image": "",
-      "source": "Simon Willison"
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists’ help.",
