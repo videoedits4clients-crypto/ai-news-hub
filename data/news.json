@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T15:45:43.043447+00:00",
+  "updated": "2026-12-30T15:50:27.504920+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,39 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 4,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "date": "2026-12-30T14:28:47+00:00",
+      "sources": [
+        "CNBC Technology",
+        "Hacker News AI",
+        "The Guardian AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "The Verge AI",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "source": "Hacker News AI",
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "link": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
     {
       "count": 3,
       "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
@@ -261,6 +294,14 @@
       "source": "Hacker News AI"
     },
     {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "date": "2026-12-30T15:27:00+00:00",
+      "image": "",
+      "source": "TechCrunch AI"
+    },
+    {
       "title": "AI Beats Pokemon Platinum",
       "link": "https://normanponte.io/30e3710b",
       "summary": "Article URL: https://normanponte.io/30e3710b Comments URL: https://news.ycombinator.com/item?id=51119956 Points: 2 # Comments: 2",
@@ -315,6 +356,38 @@
       "date": "2026-12-30T14:40:59+00:00",
       "image": "https://image.theregister.com/?imageId=5318598&width=800",
       "source": "The Register"
+    },
+    {
+      "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans",
+      "link": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "summary": "Article URL: https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk Comments URL: https://news.ycombinator.com/item?id=51119267 Points: 5 # Comments: 0",
+      "date": "2026-12-30T14:27:24+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "FlowReplay – Record and replay AI agent tool calls",
+      "link": "https://github.com/Gonzaa21/flowreplay",
+      "summary": "Article URL: https://github.com/Gonzaa21/flowreplay Comments URL: https://news.ycombinator.com/item?id=51119039 Points: 2 # Comments: 0",
+      "date": "2026-12-30T14:06:50+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: AI wrote it, the checksum checked it",
+      "link": "https://github.com/richtoy/EtherLark",
+      "summary": "Article URL: https://github.com/richtoy/EtherLark Comments URL: https://news.ycombinator.com/item?id=51119008 Points: 1 # Comments: 0",
+      "date": "2026-12-30T14:03:32+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Agent Deck: control deck for AI coding agents (queue, tokens, verified)",
+      "link": "https://github.com/may215/agent-deck",
+      "summary": "Article URL: https://github.com/may215/agent-deck Comments URL: https://news.ycombinator.com/item?id=51118998 Points: 2 # Comments: 0",
+      "date": "2026-12-30T14:02:37+00:00",
+      "image": "",
+      "source": "Hacker News AI"
     },
     {
       "title": "Meta AI chief apologizes after using a slur to describe 'stupid' humans",
@@ -1667,14 +1740,6 @@
       "date": "2026-12-23T18:30:32+00:00",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
       "source": "Ars Technica AI"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "date": "2026-12-23T18:12:10+00:00",
-      "image": "",
-      "source": "TechCrunch AI"
     },
     {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
