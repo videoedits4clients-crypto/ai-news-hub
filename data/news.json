@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T14:36:39.373290+00:00",
+  "updated": "2026-12-30T14:50:29.496641+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,33 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 3,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "date": "2026-12-30T14:28:47+00:00",
+      "sources": [
+        "CNBC Technology",
+        "The Guardian AI",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "The Verge AI",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+        }
+      ]
+    },
     {
       "count": 3,
       "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
@@ -136,27 +163,6 @@
     },
     {
       "count": 2,
-      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "date": "2026-12-29T21:08:46+00:00",
-      "sources": [
-        "CNBC Technology",
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "CNBC Technology",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "The Top 5 AI Stories of 2026",
       "date": "2026-12-29T14:00:03+00:00",
       "sources": [
@@ -198,6 +204,22 @@
     }
   ],
   "items": [
+    {
+      "title": "Airport departure board has lost the GPS plot",
+      "link": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+      "summary": "Chrome wants Windows services while passengers just want to get away",
+      "date": "2026-12-30T14:40:59+00:00",
+      "image": "https://image.theregister.com/?imageId=5318598&width=800",
+      "source": "The Register"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the inciden",
+      "date": "2026-12-30T14:28:47+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
     {
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
       "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
@@ -853,14 +875,6 @@
       "date": "2026-12-28T16:51:35+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "I’m ready to hand my inbox over to AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is ne",
-      "date": "2026-12-28T16:33:04+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
@@ -3389,14 +3403,6 @@
       "date": "2026-11-04T18:07:05+00:00",
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AgileDeliberation1_Thumbnail.png",
       "source": "Google Research"
-    },
-    {
-      "title": "How big is the open model economy today?",
-      "link": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-      "summary": "Our first open model economy research note for paid subscribers.",
-      "date": "2026-11-04T16:35:44+00:00",
-      "image": "https://substackcdn.com/image/fetch/$s_!hFZ7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c5f2798-10bc-487a-8932-5f851ad61b24_1600x840.svg",
-      "source": "Interconnects"
     }
   ]
 }
