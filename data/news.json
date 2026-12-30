@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:50:23.309285+00:00",
+  "updated": "2026-12-30T11:05:55.443577+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,26 @@
           "source": "Simon Willison",
           "title": "The Web Component (Datasette Advent Day 20)",
           "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "date": "2026-12-30T10:56:04+00:00",
+      "sources": [
+        "MarkTechPost"
+      ],
+      "links": [
+        {
+          "source": "MarkTechPost",
+          "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+          "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/"
+        },
+        {
+          "source": "MarkTechPost",
+          "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+          "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/"
         }
       ]
     },
@@ -189,6 +209,38 @@
   ],
   "items": [
     {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 ",
+      "date": "2026-12-30T11:00:48+00:00",
+      "image": "",
+      "source": "The Verge AI"
+    },
+    {
+      "title": "The $600B Lesson AI Developers Should Learn",
+      "link": "https://www.youtube.com/watch?v=8Tm5ezSV0cA",
+      "summary": "Article URL: https://www.youtube.com/watch?v=8Tm5ezSV0cA Comments URL: https://news.ycombinator.com/item?id=51117368 Points: 1 # Comments: 0",
+      "date": "2026-12-30T10:59:46+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+      "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+      "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post What Is an Agent Harness? How It Works, Wh",
+      "date": "2026-12-30T10:56:04+00:00",
+      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning-150x150.png",
+      "source": "MarkTechPost"
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "date": "2026-12-30T10:47:35+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "source": "BBC Technology"
+    },
+    {
       "title": "My bold AI prediction for 2027",
       "link": "https://vgnotepad.blogspot.com/2026/12/my-bold-ai-prediction-for-2027.html",
       "summary": "Article URL: https://vgnotepad.blogspot.com/2026/12/my-bold-ai-prediction-for-2027.html Comments URL: https://news.ycombinator.com/item?id=51117260 Points: 1 # Comments: 1",
@@ -203,6 +255,14 @@
       "date": "2026-12-30T10:44:56+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+      "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post Alibaba Qwen Releases Qwen-Image-3.5 for",
+      "date": "2026-12-30T10:43:15+00:00",
+      "image": "",
+      "source": "MarkTechPost"
     },
     {
       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -263,16 +323,8 @@
     {
       "title": "If AI Killed Coding, Why Am I So Busy?",
       "link": "https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy",
-      "summary": "Article URL: https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy Comments URL: https://news.ycombinator.com/item?id=51116277 Points: 5 # Comments: 5",
+      "summary": "Article URL: https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy Comments URL: https://news.ycombinator.com/item?id=51116277 Points: 5 # Comments: 6",
       "date": "2026-12-30T08:47:52+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-      "summary": "Article URL: https://www.bbc.co.uk/news/articles/cw3dd82971jgo Comments URL: https://news.ycombinator.com/item?id=51116077 Points: 9 # Comments: 2",
-      "date": "2026-12-30T08:22:38+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -457,14 +509,6 @@
       "link": "https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us",
       "summary": "Article URL: https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us Comments URL: https://news.ycombinator.com/item?id=51114338 Points: 3 # Comments: 0",
       "date": "2026-12-30T04:23:40+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Fincept – open-source finance terminal operated by AI agents",
-      "link": "https://github.com/Fincept-Corporation/FinceptTerminal",
-      "summary": "Fincept Terminal is not a new project. I have been running it for the last 2 years. The main reason for sharing the project again is that when I started, the frontier models were not very good at operating the terminal through chat, but in recent times everything has changed, and",
-      "date": "2026-12-30T04:22:46+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1197,14 +1241,6 @@
       "source": "MarkTechPost"
     },
     {
-      "title": "Meet Orion: A New Superhuman Optimization Software",
-      "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
-      "summary": "Orion is a mathematical optimization solver from SLAI and AutoKernel that does not rely on LLMs. Its self-reported charts show a lead over 2 unnamed commercial solvers, widest early on linear problems. The post Meet Orion: A New Superhuman Optimization Software appeared first on ",
-      "date": "2026-12-27T05:43:54+00:00",
-      "image": "",
-      "source": "MarkTechPost"
-    },
-    {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
@@ -1227,14 +1263,6 @@
       "date": "2026-12-26T15:00:02+00:00",
       "image": "https://spectrum.ieee.org/media-library/abstract-colored-waves-and-translucent-rectangles-on-a-dark-textured-background.png?id=68935925&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-      "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-      "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI Technologies of 2026 appeared first on MarkTe",
-      "date": "2026-12-26T11:16:24+00:00",
-      "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-technologies-2026-01-decision-models-150x150.png",
-      "source": "MarkTechPost"
     },
     {
       "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
@@ -1267,14 +1295,6 @@
       "date": "2026-12-26T05:10:47+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning",
-      "date": "2026-12-26T02:00:37+00:00",
-      "image": "",
-      "source": "The Verge AI"
     },
     {
       "title": "German voice actors who fear being dubbed out of existence by AI",
