@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:50:22.978561+00:00",
+  "updated": "2026-12-30T00:06:30.052196+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,15 +40,21 @@
   ],
   "trending": [
     {
-      "count": 4,
-      "title": "Google says attacker stole code of two Gemini AI models",
-      "date": "2026-12-29T22:24:25+00:00",
+      "count": 5,
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "date": "2026-12-29T23:24:30+00:00",
       "sources": [
         "CNBC Technology",
         "Hacker News AI",
-        "The Guardian AI"
+        "The Guardian AI",
+        "The Register"
       ],
       "links": [
+        {
+          "source": "The Register",
+          "title": "Google cries thief as attacker steals code from two AI models",
+          "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+        },
         {
           "source": "Hacker News AI",
           "title": "Google says attacker stole code of two Gemini AI models",
@@ -190,12 +196,44 @@
   ],
   "items": [
     {
+      "title": "Show HN: OpenFigma MCP – Let any AI agent read and edit your Figma designs",
+      "link": "https://github.com/mishafyi/OpenFigma-MCP",
+      "summary": "Article URL: https://github.com/mishafyi/OpenFigma-MCP Comments URL: https://news.ycombinator.com/item?id=51112264 Points: 2 # Comments: 0",
+      "date": "2026-12-30T00:04:17+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "We tested 1,140 AI search checklists. Every one missed a change",
+      "link": "https://strideinnovate.com/guides/ai-search-robots-txt-checklist",
+      "summary": "Article URL: https://strideinnovate.com/guides/ai-search-robots-txt-checklist Comments URL: https://news.ycombinator.com/item?id=51112187 Points: 1 # Comments: 0",
+      "date": "2026-12-29T23:56:52+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI Transformation in Manufacturing 2027",
+      "link": "https://noelpaliath.com/reports/ground-truth/",
+      "summary": "Article URL: https://noelpaliath.com/reports/ground-truth/ Comments URL: https://news.ycombinator.com/item?id=51112163 Points: 1 # Comments: 1",
+      "date": "2026-12-29T23:55:14+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Ohio State's Risky Bet on an 'AI-First' Education",
       "link": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
-      "summary": "Article URL: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22 Comments URL: https://news.ycombinator.com/item?id=51111869 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22 Comments URL: https://news.ycombinator.com/item?id=51111869 Points: 2 # Comments: 0",
       "date": "2026-12-29T23:29:26+00:00",
       "image": "",
       "source": "Hacker News AI"
+    },
+    {
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+      "summary": "The FBI is reportedly on the case",
+      "date": "2026-12-29T23:24:30+00:00",
+      "image": "https://image.theregister.com/?imageId=5318585&width=800",
+      "source": "The Register"
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -240,7 +278,7 @@
     {
       "title": "AI-free Haiku OS seeing lots of AI-related activity",
       "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553 Comments URL: https://news.ycombinator.com/item?id=51111307 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553 Comments URL: https://news.ycombinator.com/item?id=51111307 Points: 2 # Comments: 0",
       "date": "2026-12-29T22:39:51+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -272,7 +310,7 @@
     {
       "title": "Google says attacker stole code of two Gemini AI models",
       "link": "https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html",
-      "summary": "Article URL: https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51111106 Points: 1 # Comments: 1",
+      "summary": "Article URL: https://www.cnbc.com/video/2026/12/29/google-says-attacker-stole-code-of-two-gemini-ai-models.html Comments URL: https://news.ycombinator.com/item?id=51111106 Points: 2 # Comments: 1",
       "date": "2026-12-29T22:24:25+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -280,7 +318,7 @@
     {
       "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "link": "https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
-      "summary": "Article URL: https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach Comments URL: https://news.ycombinator.com/item?id=51110943 Points: 5 # Comments: 1",
+      "summary": "Article URL: https://www.rnz.co.nz/news/world/3382946/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach Comments URL: https://news.ycombinator.com/item?id=51110943 Points: 6 # Comments: 1",
       "date": "2026-12-29T22:11:37+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -452,30 +490,6 @@
       "date": "2026-12-29T20:30:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
       "source": "BBC Technology"
-    },
-    {
-      "title": "AI is influencing our language",
-      "link": "https://europeancorrespondent.com/en/r/ai-is-influencing-our-language",
-      "summary": "Article URL: https://europeancorrespondent.com/en/r/ai-is-influencing-our-language Comments URL: https://news.ycombinator.com/item?id=51109484 Points: 2 # Comments: 1",
-      "date": "2026-12-29T20:29:32+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Compiling a 2k-Year-Old Algorithm to Survive Corporate AI Psychosis",
-      "link": "https://suggger.substack.com/p/compiling-a-2000-year-old-algorithm",
-      "summary": "Article URL: https://suggger.substack.com/p/compiling-a-2000-year-old-algorithm Comments URL: https://news.ycombinator.com/item?id=51109440 Points: 2 # Comments: 1",
-      "date": "2026-12-29T20:27:08+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "link": "https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai",
-      "summary": "Article URL: https://www.youngpostclub.com/yp/news/asia/article/3379229/japans-word-year-gyurareru-term-losing-your-job-ai Comments URL: https://news.ycombinator.com/item?id=51109415 Points: 28 # Comments: 6",
-      "date": "2026-12-29T20:25:42+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Datasette video advent calendar retrospective",
@@ -3380,14 +3394,6 @@
       "date": "2026-11-16T17:01:35+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively ",
-      "date": "2026-11-16T14:01:15+00:00",
-      "image": "",
-      "source": "Import AI"
     }
   ]
 }
