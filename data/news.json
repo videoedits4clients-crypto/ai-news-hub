@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T01:36:24.812392+00:00",
+  "updated": "2026-12-31T01:51:26.262627+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,33 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 3,
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "date": "2026-12-31T01:32:55+00:00",
+      "sources": [
+        "BBC Technology",
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+          "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
+        },
+        {
+          "source": "BBC Technology",
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
     {
       "count": 3,
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -195,6 +222,22 @@
   ],
   "items": [
     {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "date": "2026-12-31T01:38:59+00:00",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "source": "BBC Technology"
+    },
+    {
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "summary": "Article URL: https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047 Comments URL: https://news.ycombinator.com/item?id=51127319 Points: 1 # Comments: 0",
+      "date": "2026-12-31T01:32:55+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
       "link": "https://github.com/Hilo-Inc/ai-cli-usage",
       "summary": "Article URL: https://github.com/Hilo-Inc/ai-cli-usage Comments URL: https://news.ycombinator.com/item?id=51127221 Points: 1 # Comments: 1",
@@ -229,7 +272,7 @@
     {
       "title": "What Are Humans Worth in a Post-AI World?",
       "link": "https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai",
-      "summary": "Article URL: https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai Comments URL: https://news.ycombinator.com/item?id=51126332 Points: 11 # Comments: 2",
+      "summary": "Article URL: https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai Comments URL: https://news.ycombinator.com/item?id=51126332 Points: 11 # Comments: 3",
       "date": "2026-12-30T23:47:53+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -245,7 +288,7 @@
     {
       "title": "The Most Important Question of the Post-AI Era",
       "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 33 # Comments: 18",
+      "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 42 # Comments: 38",
       "date": "2026-12-30T23:16:43+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -277,7 +320,7 @@
     {
       "title": "Contextual Copyleft AI License",
       "link": "https://arxiv.org/abs/2507.12713",
-      "summary": "Article URL: https://arxiv.org/abs/2507.12713 Comments URL: https://news.ycombinator.com/item?id=51125639 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://arxiv.org/abs/2507.12713 Comments URL: https://news.ycombinator.com/item?id=51125639 Points: 2 # Comments: 1",
       "date": "2026-12-30T22:39:32+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -293,7 +336,7 @@
     {
       "title": "Meta AI chief: Humans are 'retards' and tech will replace them",
       "link": "https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g",
-      "summary": "Article URL: https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g Comments URL: https://news.ycombinator.com/item?id=51125536 Points: 24 # Comments: 1",
+      "summary": "Article URL: https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g Comments URL: https://news.ycombinator.com/item?id=51125536 Points: 28 # Comments: 1",
       "date": "2026-12-30T22:32:15+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -309,7 +352,7 @@
     {
       "title": "Artist Aims to Stop AI Slop with Faux Violation Stickers, and They're Taking Off",
       "link": "https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/",
-      "summary": "Article URL: https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/ Comments URL: https://news.ycombinator.com/item?id=51125424 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://blockclubchicago.org/2026/12/30/artist-aims-to-stop-ai-slop-with-violation-stickers-and-theyre-taking-off/ Comments URL: https://news.ycombinator.com/item?id=51125424 Points: 5 # Comments: 0",
       "date": "2026-12-30T22:24:38+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -407,14 +450,6 @@
       "link": "https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/",
       "summary": "Article URL: https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/ Comments URL: https://news.ycombinator.com/item?id=51123756 Points: 3 # Comments: 0",
       "date": "2026-12-30T20:15:45+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Netflix Cuts Widely Ridiculed AI Scene from New David Fincher Film",
-      "link": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
-      "summary": "Article URL: https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/ Comments URL: https://news.ycombinator.com/item?id=51123741 Points: 3 # Comments: 1",
-      "date": "2026-12-30T20:14:22+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1752,14 +1787,6 @@
       "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
       "date": "2026-12-23T09:57:01+00:00",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-      "source": "BBC Technology"
-    },
-    {
-      "title": "Why TV prices are beating inflation",
-      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "date": "2026-12-23T00:01:37+00:00",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
       "source": "BBC Technology"
     },
     {
