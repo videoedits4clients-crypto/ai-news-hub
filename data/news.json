@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:51:25.164353+00:00",
+  "updated": "2026-12-31T06:05:53.943708+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,33 +39,6 @@
     "Towards Data Science"
   ],
   "trending": [
-    {
-      "count": 3,
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "date": "2026-12-30T14:28:47+00:00",
-      "sources": [
-        "CNBC Technology",
-        "The Guardian AI",
-        "The Verge AI"
-      ],
-      "links": [
-        {
-          "source": "The Verge AI",
-          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-        },
-        {
-          "source": "CNBC Technology",
-          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-          "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
-        }
-      ]
-    },
     {
       "count": 3,
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -138,6 +111,27 @@
     },
     {
       "count": 2,
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "date": "2026-12-30T14:28:47+00:00",
+      "sources": [
+        "CNBC Technology",
+        "The Verge AI"
+      ],
+      "links": [
+        {
+          "source": "The Verge AI",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+        },
+        {
+          "source": "CNBC Technology",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
       "date": "2026-12-30T10:56:04+00:00",
       "sources": [
@@ -199,6 +193,14 @@
     }
   ],
   "items": [
+    {
+      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
+      "summary": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others s",
+      "date": "2026-12-31T06:00:42+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
     {
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
@@ -734,14 +736,6 @@
       "date": "2026-12-29T18:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a ",
-      "date": "2026-12-29T17:50:11+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
