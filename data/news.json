@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:05:55.271526+00:00",
+  "updated": "2026-12-31T10:21:26.410893+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,31 @@
           "source": "Simon Willison",
           "title": "The Web Component (Datasette Advent Day 20)",
           "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ]
+    },
+    {
+      "count": 3,
+      "title": "Introducing Gemini Helium",
+      "date": "2026-12-08T14:20:38+00:00",
+      "sources": [
+        "Google DeepMind"
+      ],
+      "links": [
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini Helium",
+          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Neon",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+        },
+        {
+          "source": "Google DeepMind",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
         }
       ]
     },
@@ -165,26 +190,6 @@
           "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
         }
       ]
-    },
-    {
-      "count": 2,
-      "title": "Introducing Gemini Helium",
-      "date": "2026-12-08T14:20:38+00:00",
-      "sources": [
-        "Google DeepMind"
-      ],
-      "links": [
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini Helium",
-          "link": "https://deepmind.google/blog/introducing-gemini-helium/"
-        },
-        {
-          "source": "Google DeepMind",
-          "title": "Introducing Gemini 4 Neon",
-          "link": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-        }
-      ]
     }
   ],
   "items": [
@@ -219,14 +224,6 @@
       "date": "2026-12-31T09:16:33+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "Airbus wings it to French cloud, but leaves plenty of baggage at AWS",
-      "link": "https://www.theregister.com/paas-and-iaas/2026/12/31/airbus-wings-it-to-french-cloud-but-leaves-plenty-of-baggage-at-aws/5316442",
-      "summary": "Planemaker lays groundwork to shift sensitive workloads off US provider by end of 2028",
-      "date": "2026-12-31T09:15:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5316470&width=800",
-      "source": "The Register"
     },
     {
       "title": "15 Predictions for AI in 2027",
@@ -565,14 +562,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "Airport departure board has lost the GPS plot",
-      "link": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
-      "summary": "Chrome wants Windows services while passengers just want to get away",
-      "date": "2026-12-30T14:40:59+00:00",
-      "image": "https://image.theregister.com/?imageId=5318598&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
       "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the inciden",
@@ -621,14 +610,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
-      "link": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
-      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia's co-packaged optical switching tech",
-      "date": "2026-12-30T13:11:00+00:00",
-      "image": "https://image.theregister.com/?imageId=1683874&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Quoting Helen Toner",
       "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , respon",
@@ -643,14 +624,6 @@
       "date": "2026-12-30T12:00:20+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
-      "link": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
-      "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
-      "date": "2026-12-30T11:59:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5317053&width=800",
-      "source": "The Register"
     },
     {
       "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
@@ -715,14 +688,6 @@
       "date": "2026-12-30T10:31:09+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
-      "link": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
-      "summary": "Take a number and put your name on the list – yes, it'll be a long wait",
-      "date": "2026-12-30T09:26:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313444&width=800",
-      "source": "The Register"
     },
     {
       "title": "AI agents could be tasked with running disinformation drives, experts warn",
@@ -811,14 +776,6 @@
       "date": "2026-12-30T00:02:26+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Google cries thief as attacker steals code from two AI models",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-      "summary": "The FBI is reportedly on the case",
-      "date": "2026-12-29T23:24:30+00:00",
-      "image": "https://image.theregister.com/?imageId=5318585&width=800",
-      "source": "The Register"
     },
     {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -925,14 +882,6 @@
       "source": "TechCrunch AI"
     },
     {
-      "title": "AI-free Haiku OS seeing lots of AI-related activity",
-      "link": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
-      "summary": "Plus it has a whole new family of LLM-assisted forks",
-      "date": "2026-12-29T19:58:57+00:00",
-      "image": "https://image.theregister.com/?imageId=5318576&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
       "link": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
       "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats ",
@@ -979,14 +928,6 @@
       "date": "2026-12-29T15:45:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
-      "summary": "CEO Antonio Neri sees strong demand through 2030, provided someone keeps paying for it",
-      "date": "2026-12-29T14:47:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5317470&width=800",
-      "source": "The Register"
     },
     {
       "title": "A guide to Congress’ big plans for Big Tech",
@@ -1037,14 +978,6 @@
       "source": "Wired AI"
     },
     {
-      "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
-      "link": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
-      "summary": "Supply chains and vendors need plentiful standards and flexible access to several technologies",
-      "date": "2026-12-29T09:28:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5312493&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Even a broken link can trigger a dangerous AI “meltdown”",
       "link": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
       "summary": "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission. Nearly 65% of tests involving simulated errors resulted in unsafe behavior, mu",
@@ -1085,14 +1018,6 @@
       "source": "BBC Technology"
     },
     {
-      "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
-      "link": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
-      "summary": "How many ineligible services fit on the head of a pin?",
-      "date": "2026-12-29T01:28:51+00:00",
-      "image": "https://image.theregister.com/?imageId=5318539&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -1115,14 +1040,6 @@
       "date": "2026-12-28T21:27:00+00:00",
       "image": "",
       "source": "TechCrunch AI"
-    },
-    {
-      "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
-      "link": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
-      "summary": "Researchers gained full control of the device without needing physical access",
-      "date": "2026-12-28T20:40:38+00:00",
-      "image": "https://image.theregister.com/?imageId=243874&width=800",
-      "source": "The Register"
     },
     {
       "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -1213,14 +1130,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-      "link": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
-      "summary": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
-      "date": "2026-12-28T14:01:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5318372&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "2026 was the year that AI changed security forever",
       "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
       "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
@@ -1235,14 +1144,6 @@
       "date": "2026-12-28T12:00:00+00:00",
       "image": "",
       "source": "Towards Data Science"
-    },
-    {
-      "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-      "link": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-      "summary": "Planemaker aims to land at around 30 apps on S/4 HANA, and HR gets to board early",
-      "date": "2026-12-28T11:42:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5274151&width=800",
-      "source": "The Register"
     },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
@@ -1267,14 +1168,6 @@
       "date": "2026-12-28T09:55:58+00:00",
       "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
       "source": "MarkTechPost"
-    },
-    {
-      "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
-      "link": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
-      "summary": "Researchers are learning to trace models' inner workings. Can we please call it something better than mechanistic interpretability?",
-      "date": "2026-12-28T08:24:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5316962&width=800",
-      "source": "The Register"
     },
     {
       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
@@ -1325,14 +1218,6 @@
       "source": "Google DeepMind"
     },
     {
-      "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-      "link": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-      "summary": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
-      "date": "2026-12-27T14:28:00+00:00",
-      "image": "https://image.theregister.com/?imageId=254867&width=800",
-      "source": "The Register"
-    },
-    {
       "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
       "link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
       "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
@@ -1363,14 +1248,6 @@
       "date": "2026-12-27T11:54:04+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-      "link": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-      "summary": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
-      "date": "2026-12-27T11:41:00+00:00",
-      "image": "https://image.theregister.com/?imageId=5313346&width=800",
-      "source": "The Register"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -3387,6 +3264,134 @@
       "date": "2026-11-17T16:52:17+00:00",
       "image": "",
       "source": "Microsoft Research"
+    },
+    {
+      "title": "Scientists tracked kids for 8 years. What they found about screen time was surprising",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261116014725.htm",
+      "summary": "A surprising Finnish study found that children who spent more time using screens tended to have better cognitive processing abilities as teenagers, challenging the assumption that screen time is always harmful. Researchers suggest that what children do on screens may matter more ",
+      "date": "2026-11-17T12:03:58+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Quantum computers are getting too powerful to check. Scientists have a solution",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
+      "summary": "Scientists have developed a new way to determine whether quantum simulations can be trusted, solving a growing problem as quantum computers become too powerful for conventional machines to check. Demonstrated on a 51-qubit system, the technique measures uncertainty and provides v",
+      "date": "2026-11-17T00:20:40+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
+      "link": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/",
+      "summary": "AI coding agents can waste time and tokens relearning the same lessons. TokenEconomizer is an open-source plugin that builds on past sessions to cut costs while maintaining task success. It’s a path toward coding agents that learn not only how to solve tasks, but also how to spen",
+      "date": "2026-11-16T17:01:35+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively ",
+      "date": "2026-11-16T14:01:15+00:00",
+      "image": "",
+      "source": "Import AI"
+    },
+    {
+      "title": "AI discovers a hidden heart signal that could predict sudden death",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
+      "summary": "Scientists have uncovered a hidden warning sign in routine heart scans that could predict sudden cardiac death before it strikes. The AI-powered discovery outperformed conventional screening methods, potentially revealing thousands of people at risk of a fatal heart malfunction t",
+      "date": "2026-11-15T01:05:10+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Open-source AI without Jensen",
+      "link": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+      "summary": "A decapitation. It’s time to rebuild.",
+      "date": "2026-11-14T12:23:15+00:00",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/ecd978b1-9b6a-4a7d-9324-356397d10839_3182x1790.png",
+      "source": "Interconnects"
+    },
+    {
+      "title": "Advancing science & engineering with Antigravity’s /teamwork",
+      "link": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+      "summary": "Education Innovation",
+      "date": "2026-11-13T20:47:18+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AntigravityTeamwork_HeroFinal.jpg",
+      "source": "Google Research"
+    },
+    {
+      "title": "Tiny flaws in diamonds could unlock a quantum computing revolution",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261111005855.htm",
+      "summary": "Scientists have discovered a faster way to identify diamond-based materials that could power quantum computers and sensors at room temperature. The breakthrough has already revealed promising new quantum building blocks that could help unlock computing capabilities far beyond tho",
+      "date": "2026-11-13T05:26:41+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Microsoft Research Focus – Edition #98",
+      "link": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98/",
+      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #",
+      "date": "2026-11-12T21:31:57+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Introducing Gemini 4 Hydrogen",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+      "summary": "",
+      "date": "2026-11-12T18:00:50+00:00",
+      "image": "",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "AI-powered bionic eye breakthrough could help the blind see again",
+      "link": "https://www.sciencedaily.com/releases/2026/11/261110042553.htm",
+      "summary": "Scientists have developed an AI-powered approach that makes experimental bionic vision technology more precise, helping predict the flashes and shapes of light perceived by a blind man with a brain implant. By learning how an individual's brain responds to electrical stimulation,",
+      "date": "2026-11-12T11:55:55+00:00",
+      "image": "",
+      "source": "ScienceDaily AI"
+    },
+    {
+      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+      "link": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+      "summary": "Health & Bioscience",
+      "date": "2026-11-11T19:54:00+00:00",
+      "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CKMHealthHero.png",
+      "source": "Google Research"
+    },
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "link": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "date": "2026-11-11T15:00:15+00:00",
+      "image": "https://lh3.googleusercontent.com/VPOhADdGu1T7kK_gWBiGzyVawQbKCjpL3-B0L0wxpYCyr8cHxviYmo9Hghy4f1laeIo2YKwuz8E07TR9HWWk2b0EONi0uvju-8TDLHX6YWHG4dXe3w=w528-h297-n-nu-rw-lo",
+      "source": "Google DeepMind"
+    },
+    {
+      "title": "Last Week (Month) in AI #347 - Nvidia's spy, Anthropic's $1.4T IPO, AI's blue wave",
+      "link": "https://lastweekin.ai/p/last-week-month-in-ai-347-nvidias",
+      "summary": "Catching up on five weeks: Huang under investigation, Anthropic and OpenAI priced at $1.4T and $1.25T as spending stalls, Anthropic warns it may be nearing recursive self-improvement, Gemini 4 Carbon",
+      "date": "2026-11-11T14:21:42+00:00",
+      "image": "https://substackcdn.com/image/fetch/$s_!N5MW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ea61f46-93d0-4d43-a74b-5751a649daba_1720x980.png",
+      "source": "Last Week in AI"
+    },
+    {
+      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+      "link": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/",
+      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or t",
+      "date": "2026-11-10T20:52:56+00:00",
+      "image": "",
+      "source": "Microsoft Research"
+    },
+    {
+      "title": "Gemini 4 Carbon is now available",
+      "link": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "summary": "",
+      "date": "2026-11-10T16:03:47+00:00",
+      "image": "",
+      "source": "Google DeepMind"
     }
   ]
 }
