@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:36:35.933325+00:00",
+  "updated": "2026-12-31T11:51:07.374434+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -61,6 +61,27 @@
           "source": "Simon Willison",
           "title": "The Web Component (Datasette Advent Day 20)",
           "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "title": "Meta AI chief apologizes for using a slur at a private event",
+      "date": "2026-12-31T11:37:12+00:00",
+      "sources": [
+        "Hacker News AI",
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "Hacker News AI",
+          "title": "Meta AI chief apologizes for using a slur at a private event",
+          "link": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+          "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
         }
       ]
     },
@@ -189,9 +210,17 @@
   ],
   "items": [
     {
+      "title": "Meta AI chief apologizes for using a slur at a private event",
+      "link": "https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6",
+      "summary": "Article URL: https://apnews.com/article/meta-slur-apology-alexandr-wang-3f0b8c36c831a234ffcac6d7232b4bb6 Comments URL: https://news.ycombinator.com/item?id=51131470 Points: 1 # Comments: 1",
+      "date": "2026-12-31T11:37:12+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "NSA names cryptographic algorithms at risk from AI advances",
       "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
-      "summary": "Article URL: https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances Comments URL: https://news.ycombinator.com/item?id=51131210 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances Comments URL: https://news.ycombinator.com/item?id=51131210 Points: 3 # Comments: 0",
       "date": "2026-12-31T11:04:10+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -263,7 +292,7 @@
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 135 # Comments: 81",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 164 # Comments: 120",
       "date": "2026-12-31T09:16:33+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -303,7 +332,7 @@
     {
       "title": "California outlaws free AI tools that won't tag your pictures",
       "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 105 # Comments: 30",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 112 # Comments: 33",
       "date": "2026-12-31T08:00:01+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -451,14 +480,6 @@
       "date": "2026-12-31T05:00:41+00:00",
       "image": "",
       "source": "The Guardian AI"
-    },
-    {
-      "title": "Recursive game decision-making, moral dilemmas, and AI that learns how you think",
-      "link": "https://sekor.eu.org/vibe-ml/",
-      "summary": "Article URL: https://sekor.eu.org/vibe-ml/ Comments URL: https://news.ycombinator.com/item?id=51128768 Points: 1 # Comments: 1",
-      "date": "2026-12-31T04:45:25+00:00",
-      "image": "",
-      "source": "Hacker News AI"
     },
     {
       "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
