@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:50:55.680065+00:00",
+  "updated": "2026-12-31T14:06:10.144599+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -39,6 +39,36 @@
     "Towards Data Science"
   ],
   "trending": [
+    {
+      "count": 4,
+      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "date": "2026-12-31T14:00:53+00:00",
+      "sources": [
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+          "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+          "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | Happy Accident | Episode 3",
+          "link": "https://www.theguardian.com/technology/video/2026/dec/30/black-box-the-chatbots-happy-accident-episode-3"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
+          "link": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast"
+        }
+      ]
+    },
     {
       "count": 3,
       "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -82,26 +112,6 @@
           "source": "The Guardian AI",
           "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
           "link": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments"
-        }
-      ]
-    },
-    {
-      "count": 2,
-      "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
-      "date": "2026-12-31T03:00:38+00:00",
-      "sources": [
-        "The Guardian AI"
-      ],
-      "links": [
-        {
-          "source": "The Guardian AI",
-          "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Black Box: The Chatbots | Happy Accident | Ep 3 – podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/30/black-box-the-chatbots-happy-accident-ep-3-podcast"
         }
       ]
     },
@@ -189,9 +199,41 @@
   ],
   "items": [
     {
-      "title": "Spark – A self-hosted workshop for humans and AI agents",
+      "title": "Binary Mind: What happens when superhuman AI becomes free or is fenced off first",
+      "link": "https://readbinarymind.com/",
+      "summary": "Article URL: https://readbinarymind.com/ Comments URL: https://news.ycombinator.com/item?id=51132893 Points: 1 # Comments: 1",
+      "date": "2026-12-31T14:05:03+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Black Box: The Chatbots | Life Raft | Episode 4",
+      "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4",
+      "summary": "More than a billion people are suddenly talking to AI chatbots designed to connect with us. We are sharing with them our deepest secrets, trusting them with our wellbeing and acting on their advice. Across two powerful stories – a woman who was struggling to leave a relationship,",
+      "date": "2026-12-31T14:00:53+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "Here’s to a Year of Innovating Interestingly",
+      "link": "https://spectrum.ieee.org/weird-times-in-tech",
+      "summary": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-",
+      "date": "2026-12-31T14:00:03+00:00",
+      "image": "https://spectrum.ieee.org/media-library/photo-illustration-of-a-glass-of-water-overlaid-with-a-graph-showing-levels-of-optimism-from-2025-to-2027.png?id=68993448&width=980",
+      "source": "IEEE Spectrum AI"
+    },
+    {
+      "title": "Let the People Set the Pace of Frontier AI",
+      "link": "https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/",
+      "summary": "Article URL: https://www.noemamag.com/let-the-people-decide-the-pace-of-frontier-ai/ Comments URL: https://news.ycombinator.com/item?id=51132721 Points: 1 # Comments: 0",
+      "date": "2026-12-31T13:53:38+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "Show HN: Spark – A self-hosted workshop for humans and AI agents",
       "link": "https://github.com/sime443/Spark",
-      "summary": "Article URL: https://github.com/sime443/Spark Comments URL: https://news.ycombinator.com/item?id=51132611 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/sime443/Spark Comments URL: https://news.ycombinator.com/item?id=51132611 Points: 2 # Comments: 0",
       "date": "2026-12-31T13:44:41+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -207,7 +249,7 @@
     {
       "title": "Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff",
       "link": "https://github.com/Githarold/beeherd",
-      "summary": "Article URL: https://github.com/Githarold/beeherd Comments URL: https://news.ycombinator.com/item?id=51132561 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/Githarold/beeherd Comments URL: https://news.ycombinator.com/item?id=51132561 Points: 2 # Comments: 0",
       "date": "2026-12-31T13:40:25+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -375,7 +417,7 @@
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 295 # Comments: 291",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 301 # Comments: 310",
       "date": "2026-12-31T09:16:33+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -415,7 +457,7 @@
     {
       "title": "California outlaws free AI tools that won't tag your pictures",
       "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 144 # Comments: 45",
+      "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 150 # Comments: 49",
       "date": "2026-12-31T08:00:01+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -441,22 +483,6 @@
       "link": "https://www.morningbrew.com/stories/some-ways-ai-use-may-be-stunting-your-growth",
       "summary": "Article URL: https://www.morningbrew.com/stories/some-ways-ai-use-may-be-stunting-your-growth Comments URL: https://news.ycombinator.com/item?id=51129710 Points: 4 # Comments: 1",
       "date": "2026-12-31T07:32:00+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Show HN: Scrim UI – 197 React motion, shader, and AI UI components",
-      "link": "https://scrimui.dev",
-      "summary": "Article URL: https://scrimui.dev Comments URL: https://news.ycombinator.com/item?id=51129709 Points: 1 # Comments: 0",
-      "date": "2026-12-31T07:31:57+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "FLEY AI Terminal Windows or Linux",
-      "link": "https://fleyaiterminal.netlify.app",
-      "summary": "Article URL: https://fleyaiterminal.netlify.app Comments URL: https://news.ycombinator.com/item?id=51129704 Points: 1 # Comments: 0",
-      "date": "2026-12-31T07:31:26+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -915,14 +941,6 @@
       "date": "2026-12-29T22:24:58+00:00",
       "image": "",
       "source": "CNBC Technology"
-    },
-    {
-      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and ",
-      "date": "2026-12-29T22:09:49+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
@@ -3251,14 +3269,6 @@
       "date": "2026-11-30T13:31:36+00:00",
       "image": "",
       "source": "Import AI"
-    },
-    {
-      "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
-      "link": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
-      "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world.",
-      "date": "2026-11-28T14:00:01+00:00",
-      "image": "https://spectrum.ieee.org/media-library/an-ancient-greek-vase-featuring-an-oracle-and-a-robed-man-the-man-s-face-is-covered-by-a-speech-bubble-from-the-oracle-that-is.png?id=68731315&width=980",
-      "source": "IEEE Spectrum AI"
     },
     {
       "title": "Verifiable Social Reasoning for LLM Assistants",
