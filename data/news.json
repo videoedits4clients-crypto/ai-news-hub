@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:51:07.729939+00:00",
+  "updated": "2027-01-01T09:06:33.405670+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -229,7 +229,7 @@
     {
       "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
       "link": "https://news.ycombinator.com/item?id=51143616",
-      "summary": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt Comments URL: https://news.ycombinator.com/item?id=51143616 Points: 4 # Co",
+      "summary": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt Comments URL: https://news.ycombinator.com/item?id=51143616 Points: 5 # Co",
       "date": "2027-01-01T06:32:03+00:00",
       "image": "",
       "source": "Hacker News AI"
