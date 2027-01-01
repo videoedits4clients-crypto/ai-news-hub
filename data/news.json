@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:50:52.967349+00:00",
+  "updated": "2027-01-01T12:06:25.842541+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -168,9 +168,33 @@
   ],
   "items": [
     {
+      "title": "‘We demand accountability’: how a wave of lawsuits took on AI chatbots’ harms in 2026",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+      "summary": "Dozens of lawsuits – from individuals, state attorneys general and more – over the last year have alleged chatbots cause real-world harm to people Cheryl Gates was looking for answers. Her 10-year marriage had become strained, and in 2025 she increasingly took solace in ChatGPT, ",
+      "date": "2027-01-01T12:00:19+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "US school group that educates children using AI prepares to open London branch",
+      "link": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+      "summary": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a Lond",
+      "date": "2027-01-01T12:00:19+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
+    {
+      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "link": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+      "summary": "A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits. The post 3 Claude Skills Every Data Scientist Needs in 2027 appeared first on Towards Data Science .",
+      "date": "2027-01-01T12:00:00+00:00",
+      "image": "",
+      "source": "Towards Data Science"
+    },
+    {
       "title": "How bad a disaster will it take to slow down AI development?",
       "link": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
-      "summary": "Article URL: https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development Comments URL: https://news.ycombinator.com/item?id=51145591 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development Comments URL: https://news.ycombinator.com/item?id=51145591 Points: 3 # Comments: 0",
       "date": "2027-01-01T11:34:32+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -290,7 +314,7 @@
     {
       "title": "Apodex Flash – AI Foundation Model for Scientific Discovery",
       "link": "https://www.apodex.com/flash",
-      "summary": "Article URL: https://www.apodex.com/flash Comments URL: https://news.ycombinator.com/item?id=51144539 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://www.apodex.com/flash Comments URL: https://news.ycombinator.com/item?id=51144539 Points: 5 # Comments: 0",
       "date": "2027-01-01T09:11:08+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -370,7 +394,7 @@
     {
       "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
       "link": "https://news.ycombinator.com/item?id=51143616",
-      "summary": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt Comments URL: https://news.ycombinator.com/item?id=51143616 Points: 6 # Co",
+      "summary": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt Comments URL: https://news.ycombinator.com/item?id=51143616 Points: 8 # Co",
       "date": "2027-01-01T06:32:03+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -782,22 +806,6 @@
       "date": "2026-12-30T12:44:22+00:00",
       "image": "",
       "source": "Simon Willison"
-    },
-    {
-      "title": "Gigs, AI and the hellish job hunt in today’s San Francisco",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/job-hunt-ai-san-francisco",
-      "summary": "The AI boom has completely changed life in San Francisco, especially for job seekers Recently, responding to a Craigslist ad, I picked up a job training a humanoid robot to complete physical tasks that previously only humans could do. Through the same job board, I signed up to ha",
-      "date": "2026-12-30T12:00:20+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
-      "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
-      "link": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
-      "summary": "Microsoft AI CEO Mustafa Suleyman predicts major ‘loss of control’ incident as advanced agents start operating from laptops Next year will bring “magical” AI-enabled leaps in biological research with a decade’s worth of breakthroughs in a single year, but there will also be a “se",
-      "date": "2026-12-30T11:46:55+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Affine Transformations and Homography, Explained",
@@ -1974,14 +1982,6 @@
       "date": "2026-12-19T14:00:01+00:00",
       "image": "https://spectrum.ieee.org/media-library/abstract-portrait-of-a-bespectacled-person-fragmented-by-digital-glitch-blocks.png?id=68899479&width=980",
       "source": "IEEE Spectrum AI"
-    },
-    {
-      "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
-      "link": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
-      "summary": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first. The post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science .",
-      "date": "2026-12-19T13:00:00+00:00",
-      "image": "",
-      "source": "Towards Data Science"
     },
     {
       "title": "Tech Now",
