@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:03:24.155399+00:00",
+  "updated": "2027-01-01T03:08:55.918934+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -40,7 +40,27 @@
   ],
   "trending": [
     {
-      "count": 3,
+      "count": 2,
+      "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+      "date": "2027-01-01T03:00:07+00:00",
+      "sources": [
+        "The Guardian AI"
+      ],
+      "links": [
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+          "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast"
+        },
+        {
+          "source": "The Guardian AI",
+          "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
+          "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast"
+        }
+      ]
+    },
+    {
+      "count": 2,
       "title": "Black Box: The Chatbots | Life Raft | Episode 4",
       "date": "2026-12-31T14:00:53+00:00",
       "sources": [
@@ -51,11 +71,6 @@
           "source": "The Guardian AI",
           "title": "Black Box: The Chatbots | Life Raft | Episode 4",
           "link": "https://www.theguardian.com/technology/video/2026/dec/31/black-box-the-chatbots-life-raft-episode-4"
-        },
-        {
-          "source": "The Guardian AI",
-          "title": "Black Box: The Chatbots | Life Raft | Ep 4 – podcast",
-          "link": "https://www.theguardian.com/news/audio/2026/dec/31/black-box-the-chatbots-life-raft-podcast"
         },
         {
           "source": "The Guardian AI",
@@ -147,6 +162,14 @@
     }
   ],
   "items": [
+    {
+      "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+      "link": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
+      "summary": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Today in Focus episodes will resume on",
+      "date": "2027-01-01T03:00:07+00:00",
+      "image": "",
+      "source": "The Guardian AI"
+    },
     {
       "title": "A Review of the 2026 AI Predictions",
       "link": "https://jonathannen.com/2026-ai-predictions-review/",
@@ -900,14 +923,6 @@
       "source": "CNBC Technology"
     },
     {
-      "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-      "link": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-      "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow Larry Elliott: 2027 looks like a straight choice between boom and bust Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle ",
-      "date": "2026-12-30T06:00:13+00:00",
-      "image": "",
-      "source": "The Guardian AI"
-    },
-    {
       "title": "Jarvis",
       "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
@@ -1013,7 +1028,7 @@
     },
     {
       "title": "Tech Life",
-      "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
       "summary": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
       "date": "2026-12-29T20:30:00+00:00",
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptck8v.jpg",
