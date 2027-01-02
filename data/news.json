@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T08:51:01.792029+00:00",
+  "updated": "2027-01-02T09:06:59.586978+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -107,26 +107,6 @@
     },
     {
       "count": 2,
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "date": "2026-12-23T23:55:15+00:00",
-      "sources": [
-        "Simon Willison"
-      ],
-      "links": [
-        {
-          "source": "Simon Willison",
-          "title": "Datasette Edit (Datasette Advent Day 23)",
-          "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
-        },
-        {
-          "source": "Simon Willison",
-          "title": "Datasette Files (Datasette Advent Day 21)",
-          "link": "https://simonwillison.net/2026/Dec/21/datasette-files/"
-        }
-      ]
-    },
-    {
-      "count": 2,
       "title": "Introducing Gemini Helium",
       "date": "2026-12-08T14:20:38+00:00",
       "sources": [
@@ -147,6 +127,30 @@
     }
   ],
   "items": [
+    {
+      "title": "No more trivial problems",
+      "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "summary": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that",
+      "date": "2027-01-02T09:01:52+00:00",
+      "image": "",
+      "source": "Simon Willison"
+    },
+    {
+      "title": "An AI-native business stack with Rust, WASM and deterministic workflows",
+      "link": "https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f",
+      "summary": "Article URL: https://mectors.medium.com/stop-building-ai-chatbots-start-building-ai-native-businesses-2acbb028bc9f Comments URL: https://news.ycombinator.com/item?id=51157931 Points: 1 # Comments: 0",
+      "date": "2027-01-02T08:54:25+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI mob bosses and first kill by a robot: 2027's most troubling tech predictions",
+      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
+      "summary": "Article URL: https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027 Comments URL: https://news.ycombinator.com/item?id=51157895 Points: 1 # Comments: 0",
+      "date": "2027-01-02T08:49:48+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
     {
       "title": "OpenAgentForum: Open coordination protocol for AI agents",
       "link": "https://openagentforum.com/",
@@ -214,7 +218,7 @@
     {
       "title": "ProjectDiscovery's AI agents shipped a signed credential stealer in 3 hours",
       "link": "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
-      "summary": "Article URL: https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident Comments URL: https://news.ycombinator.com/item?id=51156914 Points: 2 # Comments: 0",
+      "summary": "Article URL: https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident Comments URL: https://news.ycombinator.com/item?id=51156914 Points: 3 # Comments: 0",
       "date": "2027-01-02T06:09:53+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -234,14 +238,6 @@
       "date": "2027-01-02T06:06:32+00:00",
       "image": "",
       "source": "Hacker News AI"
-    },
-    {
-      "title": "AI mob bosses and the first kill by a robot: 2027’s most troubling tech predictions",
-      "link": "https://www.theguardian.com/news/2027/jan/02/ai-mob-bosses-first-kill-by-robot-technology-predictions-2027",
-      "summary": "From credit card outages to life losing meaning, experts are forecasting a turbulent year – but it could also bring breakthroughs in medicine and ethical AI The rise of the first AI mob boss; major drug breakthroughs; incessant cyber-attacks; AI agents that book your summer holid",
-      "date": "2027-01-02T06:00:43+00:00",
-      "image": "",
-      "source": "The Guardian AI"
     },
     {
       "title": "Paul Krugman talking with Gary Gensler about the economic risks of AI and more",
@@ -286,7 +282,7 @@
     {
       "title": "Show HN: Wardori – Fail-closed AppSec brake for AI agents (Go, Apache-2.0)",
       "link": "https://github.com/Nguyenybin2015/wardori",
-      "summary": "Article URL: https://github.com/Nguyenybin2015/wardori Comments URL: https://news.ycombinator.com/item?id=51156522 Points: 1 # Comments: 0",
+      "summary": "Article URL: https://github.com/Nguyenybin2015/wardori Comments URL: https://news.ycombinator.com/item?id=51156522 Points: 2 # Comments: 0",
       "date": "2027-01-02T05:08:50+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -334,7 +330,7 @@
     {
       "title": "This permit, common for dry cleaners, is now being used to build AI power plants",
       "link": "https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/",
-      "summary": "Article URL: https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/ Comments URL: https://news.ycombinator.com/item?id=51156058 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/ Comments URL: https://news.ycombinator.com/item?id=51156058 Points: 5 # Comments: 0",
       "date": "2027-01-02T03:52:02+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -360,22 +356,6 @@
       "link": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
       "summary": "Article URL: https://www.seangoedecke.com/reasons-to-be-optimistic/ Comments URL: https://news.ycombinator.com/item?id=51155421 Points: 3 # Comments: 0",
       "date": "2027-01-02T02:28:11+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI Has Dehumanized Me",
-      "link": "https://news.ycombinator.com/item?id=51154938",
-      "summary": "For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically. The pace of technological progress was slow. In the past couple of centuries, it sped up dramatically. My grandfather's life (cars, tractors, early TV) was consi",
-      "date": "2027-01-02T01:28:29+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "A Brief History of Modern AI Systems",
-      "link": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
-      "summary": "Article URL: https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems Comments URL: https://news.ycombinator.com/item?id=51154559 Points: 2 # Comments: 0",
-      "date": "2027-01-02T00:45:13+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1940,14 +1920,6 @@
       "source": "Ars Technica AI"
     },
     {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows",
-      "date": "2026-12-21T20:27:51+00:00",
-      "image": "",
-      "source": "Simon Willison"
-    },
-    {
       "title": "Why biologists sense an AI reckoning ahead",
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseas",
@@ -3346,6 +3318,14 @@
       "date": "2026-11-16T17:01:35+00:00",
       "image": "",
       "source": "Microsoft Research"
+    },
+    {
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
+      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively ",
+      "date": "2026-11-16T14:01:15+00:00",
+      "image": "",
+      "source": "Import AI"
     }
   ]
 }
