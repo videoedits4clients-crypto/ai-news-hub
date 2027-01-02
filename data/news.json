@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:51:17.972228+00:00",
+  "updated": "2027-01-02T04:05:57.261371+00:00",
   "count": 400,
   "sources": [
     "TechCrunch AI",
@@ -148,6 +148,30 @@
   ],
   "items": [
     {
+      "title": "Impacts of AI on Labor Markets: Not Widespread Layoffs but Reduced Hiring",
+      "link": "https://www.everycrsreport.com/reports/IN12772.html",
+      "summary": "Article URL: https://www.everycrsreport.com/reports/IN12772.html Comments URL: https://news.ycombinator.com/item?id=51156094 Points: 1 # Comments: 0",
+      "date": "2027-01-02T03:57:01+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "AI threats hit close to home: 5 states have declared emergencies",
+      "link": "https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/",
+      "summary": "Article URL: https://thehill.com/policy/technology/6310606-ai-states-of-emergency-cyberattacks-virginia-wyoming-kansas/ Comments URL: https://news.ycombinator.com/item?id=51156087 Points: 1 # Comments: 0",
+      "date": "2027-01-02T03:56:12+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
+      "title": "This permit, common for dry cleaners, is now being used to build AI power plants",
+      "link": "https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/",
+      "summary": "Article URL: https://floodlightnews.org/ai-data-centers-texas-pollution-loophole/ Comments URL: https://news.ycombinator.com/item?id=51156058 Points: 2 # Comments: 0",
+      "date": "2027-01-02T03:52:02+00:00",
+      "image": "",
+      "source": "Hacker News AI"
+    },
+    {
       "title": "Stripping PNG and JPEG AI metadata losslessly in pure Node.js (zero deps)",
       "link": "https://github.com/dtxc0546/ai-label-eraser",
       "summary": "Article URL: https://github.com/dtxc0546/ai-label-eraser Comments URL: https://news.ycombinator.com/item?id=51155989 Points: 1 # Comments: 0",
@@ -294,7 +318,7 @@
     {
       "title": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
       "link": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
-      "summary": "Article URL: https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/ Comments URL: https://news.ycombinator.com/item?id=51152761 Points: 5 # Comments: 1",
+      "summary": "Article URL: https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/ Comments URL: https://news.ycombinator.com/item?id=51152761 Points: 6 # Comments: 1",
       "date": "2027-01-01T21:59:08+00:00",
       "image": "",
       "source": "Hacker News AI"
@@ -344,30 +368,6 @@
       "link": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
       "summary": "Article URL: https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/ Comments URL: https://news.ycombinator.com/item?id=51152138 Points: 4 # Comments: 0",
       "date": "2027-01-01T21:02:07+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "AI for Scientific Discovery: How Researchers Use Claude",
-      "link": "https://www.nber.org/papers/w36184",
-      "summary": "Article URL: https://www.nber.org/papers/w36184 Comments URL: https://news.ycombinator.com/item?id=51152137 Points: 1 # Comments: 0",
-      "date": "2027-01-01T21:01:57+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "How Many Scientific Discoveries Are Our AI Agents Missing?",
-      "link": "https://arxiv.org/abs/2612.50532",
-      "summary": "Article URL: https://arxiv.org/abs/2612.50532 Comments URL: https://news.ycombinator.com/item?id=51152134 Points: 1 # Comments: 0",
-      "date": "2027-01-01T21:01:31+00:00",
-      "image": "",
-      "source": "Hacker News AI"
-    },
-    {
-      "title": "Tiny Neuromorphic Gadgets Unlock Long-Lasting Edge AI",
-      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
-      "summary": "Article URL: https://spectrum.ieee.org/neuromorphic-gadgets Comments URL: https://news.ycombinator.com/item?id=51152098 Points: 1 # Comments: 0",
-      "date": "2027-01-01T20:59:10+00:00",
       "image": "",
       "source": "Hacker News AI"
     },
@@ -1306,6 +1306,14 @@
       "date": "2026-12-28T17:00:17+00:00",
       "image": "",
       "source": "Meta AI Engineering"
+    },
+    {
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "link": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach ",
+      "date": "2026-12-28T15:00:03+00:00",
+      "image": "https://spectrum.ieee.org/media-library/stylized-pink-microchip-with-organic-neuron-like-pattern-on-dark-blue-background.png?id=68941512&width=980",
+      "source": "IEEE Spectrum AI"
     },
     {
       "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
@@ -3338,14 +3346,6 @@
       "date": "2026-11-16T17:01:35+00:00",
       "image": "",
       "source": "Microsoft Research"
-    },
-    {
-      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/",
-      "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. If you’d like to support this, please subscribe. Subscribe now AI systems are getting good at sub-contracting to make themselves better:…AI can now productively ",
-      "date": "2026-11-16T14:01:15+00:00",
-      "image": "",
-      "source": "Import AI"
     }
   ]
 }
